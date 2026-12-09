@@ -600,9 +600,10 @@
     "title": "Domination and total domination in graphs",
     "program": "TÜBİTAK 1001",
     "grant": "118E799",
-    "period": "2019–2021",
+    "period": "March 2019 – March 2021",
     "description": [
-      "This project studied structural and algorithmic questions about domination in graphs. A total dominating set requires every vertex, including each member of the set, to have a neighbor in the set. The project examined graphs whose minimal total dominating sets or total dominating sequences all have the same size, as well as related uniformity properties of matchings."
+      "The project studied how graph structure affects domination. A dominating set covers every vertex outside the set through an edge. A total dominating set must also give every member of the set a neighbor within the set.",
+      "The work compared minimum and inclusion-minimal sets, studied the order in which vertices can be chosen in a total dominating sequence, and investigated a parallel question about graphs in which all maximal matchings have the same size."
     ],
     "leads": [
       {
@@ -616,6 +617,11 @@
         "name": "Prof. Dr. Tınaz Ekim",
         "role": "Researcher · Boğaziçi University",
         "url": "https://academics.bogazici.edu.tr/public/tinaz.ekim/grants-and-awards"
+      },
+      {
+        "name": "Selim Bahadır",
+        "role": "Project team · Ankara Yıldırım Beyazıt University",
+        "url": "https://avesis.aybu.edu.tr/project/details/bb6d1571-3ddf-4cf6-9397-89ec32b5c3c8/cizgelerde-baskinlik-ve-total-baskinlik"
       },
       {
         "name": "Dr. Yasemin Büyükçolak",
@@ -646,6 +652,18 @@
           "authors": "Tınaz Ekim, Arthur M. Farley, Andrzej Proskurowski, Mordechai Shalom",
           "year": 2023,
           "venue": "Discrete Applied Mathematics",
+          "topic": "Graph theory"
+        }
+      },
+      {
+        "title": "On total domination and minimum maximal matchings in graphs",
+        "url": "https://doi.org/10.2989/16073606.2022.2057879",
+        "type": "Journal article",
+        "venue": "Quaestiones Mathematicae · 2023",
+        "bibliography": {
+          "authors": "Selim Bahadır",
+          "year": 2023,
+          "venue": "Quaestiones Mathematicae",
           "topic": "Graph theory"
         }
       },
@@ -717,7 +735,16 @@
       {
         "label": "Tınaz Ekim’s academic grant record",
         "url": "https://academics.bogazici.edu.tr/public/tinaz.ekim/grants-and-awards"
+      },
+      {
+        "label": "AYBU project record",
+        "url": "https://avesis.aybu.edu.tr/project/details/bb6d1571-3ddf-4cf6-9397-89ec32b5c3c8/cizgelerde-baskinlik-ve-total-baskinlik"
       }
+    ],
+    "findings": [
+      "For graphs with bounded total domination number, the project’s recognition algorithm decides in polynomial time whether all inclusion-minimal total dominating sets have the same size.",
+      "In a graph without isolated vertices, if all total dominating sequences have the same length, that length is even. The work also characterized connected chordal graphs with this property.",
+      "The matching study characterized bipartite graphs in which every maximal matching has the same size. A separate study gave a linear-time algorithm for minimum k-defensive domination in proper interval graphs for each fixed k."
     ]
   },
   {
@@ -729,7 +756,8 @@
     "grant": "114E731",
     "period": "May 2015–May 2017",
     "description": [
-      "This bilateral Türkiye–France project studied the cost of switching between edge types as a route passes through a vertex. The model represents transitions such as transferring cargo between transport modes. The resulting optimization problems include minimum-cost cycle covers and spanning structures in edge-colored graphs."
+      "This bilateral Türkiye–France project modeled transfers between transport modes or communication technologies as costs attached to consecutive edges. An edge color can represent a mode, and the cost of a walk depends on the pairs of colors it uses in succession.",
+      "The project studied minimum-cost cycle covers and spanning trees. A cycle cover visits every vertex exactly once across its disjoint cycles. In a spanning tree, the reload-cost diameter is the largest reload cost of a path between two vertices."
     ],
     "leads": [
       {
@@ -762,25 +790,29 @@
         "title": "Parameterized complexity of finding a spanning tree with minimum reload cost diameter",
         "type": "Journal article",
         "venue": "Networks · 2020",
-        "url": "https://doi.org/10.1002/net.21923"
-      },
-      {
-        "title": "Parameterized Complexity of Finding a Spanning Tree with Minimum Reload Cost Diameter",
-        "type": "Conference paper",
-        "venue": "IPEC 2017",
-        "url": "https://doi.org/10.4230/LIPIcs.IPEC.2017.3"
+        "url": "https://doi.org/10.1002/net.21923",
+        "related": [
+          {
+            "label": "IPEC 2017 conference version",
+            "url": "https://doi.org/10.4230/LIPIcs.IPEC.2017.3"
+          }
+        ]
       },
       {
         "title": "Minimum reload cost cycle cover in complete graphs",
         "type": "Journal article",
         "venue": "Networks · 2019",
-        "url": "https://doi.org/10.1002/net.21884"
-      },
-      {
-        "title": "Minimum reload cost cycle cover in complete graphs",
-        "type": "Workshop presentation",
-        "venue": "3rd İstanbul Design Theory, Graph Theory and Combinatorics Workshop · 2016",
-        "url": "https://web.archive.org/web/20160616202406id_/http://home.ku.edu.tr/~eyazici/Research/Design2016/conference-program.htm"
+        "url": "https://doi.org/10.1002/net.21884",
+        "related": [
+          {
+            "label": "Open-access copy",
+            "url": "https://aperta.ulakbim.gov.tr/records/112038"
+          },
+          {
+            "label": "3rd İstanbul Design Theory, Graph Theory and Combinatorics Workshop · 2016",
+            "url": "https://web.archive.org/web/20160616202406id_/http://home.ku.edu.tr/~eyazici/Research/Design2016/conference-program.htm"
+          }
+        ]
       },
       {
         "title": "On one extension of Dirac’s theorem on Hamiltonicity",
@@ -789,17 +821,24 @@
         "url": "https://doi.org/10.1016/j.dam.2017.01.011"
       },
       {
+        "title": "On a class of graphs with large total domination number",
+        "url": "https://doi.org/10.23638/DMTCS-20-1-23",
+        "type": "Journal article",
+        "venue": "Discrete Mathematics & Theoretical Computer Science · 2018",
+        "publicationUrl": "https://bilmuh.gtu.edu.tr/~dgozupek/Gozupek_DMTCS_LargeTotal_18.pdf"
+      },
+      {
         "title": "Parameterized complexity of the MINCCA problem on graphs of bounded decomposability",
         "type": "Journal article",
         "venue": "Theoretical Computer Science · 2017",
-        "url": "https://doi.org/10.1016/j.tcs.2017.06.013"
-      },
-      {
-        "title": "Parameterized Complexity of the MINCCA Problem on Graphs of Bounded Decomposability",
-        "type": "Conference paper",
-        "venue": "WG 2016 · preliminary version",
-        "url": "https://doi.org/10.1007/978-3-662-53536-3_17",
-        "publicationUrl": "https://bilmuh.gtu.edu.tr/~dgozupek/Gozupek_WG16.pdf"
+        "url": "https://doi.org/10.1016/j.tcs.2017.06.013",
+        "related": [
+          {
+            "label": "WG 2016 conference version",
+            "url": "https://doi.org/10.1007/978-3-662-53536-3_17",
+            "publicationUrl": "https://bilmuh.gtu.edu.tr/~dgozupek/Gozupek_WG16.pdf"
+          }
+        ]
       }
     ],
     "sources": [
@@ -811,6 +850,11 @@
         "label": "CNRS-side coordination and project collaborators (PDF)",
         "url": "https://www.lirmm.fr/~sau/HDR_Ignasi_Sau.pdf#page=16"
       }
+    ],
+    "findings": [
+      "For complete graphs with an equitable two-edge-coloring and with the four-vertex case excluded, a zero-cost cycle cover can be found in polynomial time.",
+      "The minimum reload-cost diameter spanning-tree problem admits a polynomial-time algorithm on cactus graphs. The study also gives a fixed-parameter algorithm using the target diameter, treewidth and maximum degree together.",
+      "The study of minimum changeover-cost rooted trees established NP-hardness on certain restricted planar instances."
     ]
   },
   {
@@ -822,7 +866,8 @@
     "grant": "114E245",
     "period": "2014–2017",
     "description": [
-      "The project explored energy-aware resource allocation when software-defined networks operate across multiple administrative domains. One strand maps virtual requests onto physical infrastructure while meeting bandwidth and CPU constraints. Another strand studies routing policies that distribute energy savings across the participating domains."
+      "In a federated software-defined network, different controllers manage different domains. A request for a virtual network specifies computing capacities at its nodes and bandwidth on its links. The controllers must decide where to place the virtual resources and how to carry the resulting traffic between domains.",
+      "The project studied both total energy use and the distribution of energy savings across the domains. These objectives can lead to different decisions when traffic can be shifted between operators."
     ],
     "leads": [
       {
@@ -836,28 +881,47 @@
         "name": "Dr. Yasemin Büyükçolak",
         "role": "Project scholarship recipient",
         "url": "../people.html#yasemin-buyukcolak"
+      },
+      {
+        "name": "Mohamed Haji Dahir",
+        "role": "Publication coauthor and master’s researcher",
+        "url": "https://acikerisim.gtu.edu.tr/items/289d6022-7e35-4e83-b980-26acc85b1481"
+      },
+      {
+        "name": "Hadi Alizadeh",
+        "role": "Publication coauthor",
+        "url": "https://www.gtu.edu.tr/personel/573/10214130/display.aspx"
       }
     ],
-    "teamNote": "The public project listing gives the principal investigator. The scholarship role is recorded in Yasemin Büyükçolak’s project history.",
     "outputs": [
       {
         "title": "Energy efficient virtual network embedding for federated software-defined networks",
         "type": "Journal article",
         "venue": "International Journal of Communication Systems · 2019",
-        "url": "https://doi.org/10.1002/dac.3912"
+        "url": "https://doi.org/10.1002/dac.3912",
+        "related": [
+          {
+            "label": "Open-access copy",
+            "url": "https://bilmuh.gtu.edu.tr/~dgozupek/Gozupek_IJCS18.pdf"
+          },
+          {
+            "label": "Related conference paper · SIU 2017",
+            "url": "https://doi.org/10.1109/SIU.2017.7960206"
+          }
+        ]
       },
       {
         "title": "Energy-fair and flexible bandwidth-based routing in multi-domain green networks",
         "type": "Journal article",
         "venue": "IET Communications · 2019",
-        "url": "https://doi.org/10.1049/iet-com.2018.5122"
-      },
-      {
-        "title": "Energy-fair routing in multi-domain green networks",
-        "type": "Conference paper",
-        "venue": "IEEE SoftCOM 2015",
-        "url": "https://doi.org/10.1109/SOFTCOM.2015.7314090",
-        "publicationUrl": "https://bilmuh.gtu.edu.tr/~dgozupek/Gozupek_SoftCOM15.pdf"
+        "url": "https://doi.org/10.1049/iet-com.2018.5122",
+        "related": [
+          {
+            "label": "IEEE SoftCOM 2015 conference version",
+            "url": "https://doi.org/10.1109/SOFTCOM.2015.7314090",
+            "publicationUrl": "https://bilmuh.gtu.edu.tr/~dgozupek/Gozupek_SoftCOM15.pdf"
+          }
+        ]
       },
       {
         "title": "A survey on energy efficiency in software defined networks",
@@ -875,8 +939,18 @@
       {
         "label": "Principal investigator’s project list",
         "url": "https://bilmuh.gtu.edu.tr/~dgozupek/projects.html"
+      },
+      {
+        "label": "GTU project catalogue (PDF)",
+        "url": "https://www.gtu.edu.tr/Files/01-Information_Technology_Project_Catalog.pdf#page=13"
       }
-    ]
+    ],
+    "findings": [
+      "A mathematical model minimized link energy use under processor and bandwidth constraints. A three-stage heuristic chooses whether to keep a request in one domain or split it, places the request within each chosen domain, and routes traffic between them.",
+      "In the reported simulations, the embedding heuristic achieved results close to those obtained by solving the integer programming model with CPLEX.",
+      "The fair-routing work maximized the savings of the domain with the smallest saving while respecting per-domain energy limits. The reported experiments found Jain fairness index values close to one."
+    ],
+    "teamTitle": "Project team and publication contributors"
   },
   {
     "group": "completed",
@@ -887,7 +961,8 @@
     "grant": "113E567",
     "period": "2014–2017",
     "description": [
-      "The project studied routing and resource allocation models that account for the energy used by network links and relay nodes. Its outputs address the trade-off between energy savings and path diversity in overlay routing, signalling overhead in software-defined networks, and the cost of switching channels in cognitive radio networks."
+      "The project studied how communication networks could meet traffic demands while keeping fewer transmission resources active. The models account for energy used by links and relay nodes, and for the overhead of changing frequencies or updating routing rules.",
+      "It addressed related decisions at several scales, including where to place relays in overlay networks, how to choose routes when a software-defined switch has limited rule capacity, and how a radio with a single transceiver can switch among channels."
     ],
     "leads": [
       {
@@ -911,10 +986,23 @@
     "teamNote": "The project listing gives the principal investigator. The additional roles are documented in a project history and a funded master’s thesis.",
     "outputs": [
       {
+        "title": "Switching Cost-Aware Joint Frequency Assignment and Scheduling for Industrial Cognitive Radio Networks",
+        "type": "Journal article",
+        "venue": "IEEE Transactions on Industrial Informatics · 2020",
+        "url": "https://doi.org/10.1109/TII.2019.2950563"
+      },
+      {
         "title": "Signalling cost-aware routing for green networks",
         "type": "Journal article",
         "venue": "IET Communications · 2020",
-        "url": "https://doi.org/10.1049/iet-com.2019.1210"
+        "url": "https://doi.org/10.1049/iet-com.2019.1210",
+        "related": [
+          {
+            "label": "Minimizing signaling cost in green routing for software defined networks · IEEE ISCC 2015",
+            "url": "https://doi.org/10.1109/ISCC.2015.7405546",
+            "publicationUrl": "https://bilmuh.gtu.edu.tr/~dgozupek/Gozupek_ISCC15.pdf"
+          }
+        ]
       },
       {
         "title": "Complexity of edge coloring with minimum reload/changeover costs",
@@ -926,13 +1014,13 @@
         "title": "Constructing minimum changeover cost arborescences in bounded treewidth graphs",
         "type": "Journal article",
         "venue": "Theoretical Computer Science · 2016",
-        "url": "https://doi.org/10.1016/j.tcs.2016.01.022"
-      },
-      {
-        "title": "Constructing minimum changeover cost arborescences in bounded treewidth graphs",
-        "type": "Workshop paper",
-        "venue": "Cologne-Twente Workshop on Graphs and Combinatorial Optimization · 2015",
-        "url": "https://bilmuh.gtu.edu.tr/~dgozupek/Gozupek_CTW15_Treewidth.pdf"
+        "url": "https://doi.org/10.1016/j.tcs.2016.01.022",
+        "related": [
+          {
+            "label": "Cologne–Twente 2015 workshop paper",
+            "url": "https://bilmuh.gtu.edu.tr/~dgozupek/Gozupek_CTW15_Treewidth.pdf"
+          }
+        ]
       },
       {
         "title": "Joint overlay routing and relay assignment for green networks",
@@ -946,6 +1034,18 @@
         "venue": "ADHOCNETS 2014",
         "url": "https://doi.org/10.1007/978-3-319-13329-4_14",
         "publicationUrl": "https://bilmuh.gtu.edu.tr/~dgozupek/Gozupek_ADHOCNETS14.pdf"
+      },
+      {
+        "title": "Minimizing signaling cost in green routing for software defined networks",
+        "url": "https://tezara.org/theses/422122",
+        "type": "Master’s thesis",
+        "venue": "Istanbul Technical University · 2015",
+        "bibliography": {
+          "authors": "Hadi Alizadeh",
+          "year": 2015,
+          "venue": "Istanbul Technical University",
+          "topic": "Network optimization"
+        }
       }
     ],
     "sources": [
@@ -956,7 +1056,16 @@
       {
         "label": "Principal investigator’s project list",
         "url": "https://bilmuh.gtu.edu.tr/~dgozupek/projects.html"
+      },
+      {
+        "label": "GTU project catalogue (PDF)",
+        "url": "https://www.gtu.edu.tr/Files/01-Information_Technology_Project_Catalog.pdf#page=14"
       }
+    ],
+    "findings": [
+      "A joint routing and relay-assignment study proved NP-hardness and APX-hardness in certain restricted cases. It also gave a 2-approximation algorithm for another special case.",
+      "For software-defined networks, the routing model minimized control-plane signalling under a network power cap and respected the limited space for forwarding rules at each switch.",
+      "The radio-network study formulated channel and time-slot allocation with explicit energy costs for switching frequencies."
     ]
   },
   {
@@ -968,7 +1077,9 @@
     "grant": "2014 A27",
     "period": "2014–2016",
     "description": [
-      "The project studied how to route traffic across independently managed network domains while accounting for energy use. Its fairness question was how to share energy savings across domains with different demands and operating constraints."
+      "This GTU project investigated energy fairness when a traffic demand can cross several independently managed network domains. Each domain controls its own links and can have a different energy budget.",
+      "Consolidating traffic onto fewer links can reduce total energy consumption while concentrating the load in one domain. An energy-fair formulation increases the savings of the domain that saves the least while respecting a separate energy limit for each domain.",
+      "In this setting, the choice of routes must also respect the capacity of the links and the traffic demand between sources and destinations. This makes route choice and the distribution of energy savings part of the same optimization problem."
     ],
     "leads": [
       {
@@ -978,14 +1089,18 @@
       }
     ],
     "team": [],
-    "teamNote": "The public project records identify the principal investigator. A team roster is unavailable in those records.",
     "outputs": [],
     "sources": [
       {
         "label": "Principal investigator’s project list",
         "url": "https://bilmuh.gtu.edu.tr/~dgozupek/projects.html"
       }
-    ]
+    ],
+    "relatedResearch": {
+      "description": "Publications on integer programming and routing heuristics for interdomain energy fairness acknowledge TÜBİTAK project 114E245.",
+      "label": "114E245 · Publications on energy-fair routing",
+      "url": "114E245.html#grant-outputs"
+    }
   },
   {
     "group": "completed",
@@ -996,7 +1111,8 @@
     "grant": null,
     "period": "2014–2015",
     "description": [
-      "This university–industry project studied how software-defined control can allocate shared infrastructure to virtual networks. Virtual links and nodes must be placed on physical resources while respecting the capacity available to each network."
+      "This GTU–Argela collaboration studied how to place virtual networks from several operators on a shared physical infrastructure. Each virtual node needs a physical host, while each virtual link needs a route with sufficient capacity.",
+      "The research addressed two practical decisions. A provider can offer several bandwidth and price options for a virtual link. It can also require operators with incompatible requests to use distinct physical nodes and links."
     ],
     "leads": [
       {
@@ -1005,9 +1121,43 @@
         "url": "https://bilmuh.gtu.edu.tr/~dgozupek/"
       }
     ],
-    "team": [],
-    "teamNote": "The university records identify the principal investigator and industry funder. A team roster is unavailable in those records.",
-    "outputs": [],
+    "team": [
+      {
+        "name": "Cihangir Beşiktaş",
+        "role": "Publication coauthor · GTU"
+      },
+      {
+        "name": "Aydın Ulaş",
+        "role": "Publication coauthor · Argela"
+      },
+      {
+        "name": "Erhan Lokman",
+        "role": "Publication coauthor · Argela"
+      },
+      {
+        "name": "Özcan Özyurt",
+        "role": "Publication coauthor · Argela"
+      },
+      {
+        "name": "Kazım Ulusoy",
+        "role": "Publication coauthor · Argela"
+      }
+    ],
+    "outputs": [
+      {
+        "title": "Secure virtual network embedding with flexible bandwidth-based revenue maximization",
+        "url": "https://doi.org/10.1016/j.comnet.2017.04.020",
+        "type": "Journal article",
+        "venue": "Computer Networks · 2017 · Argela (MILAT)",
+        "publicationUrl": "https://bilmuh.gtu.edu.tr/~dgozupek/Gozupek_COMNET17_VNE.pdf",
+        "related": [
+          {
+            "label": "Flexible bandwidth-based virtual network embedding · IEEE/IFIP NOMS 2016",
+            "url": "https://bilmuh.gtu.edu.tr/~dgozupek/Gozupek_NOMS16.pdf"
+          }
+        ]
+      }
+    ],
     "sources": [
       {
         "label": "GTU laboratory record",
@@ -1017,7 +1167,13 @@
         "label": "Principal investigator’s project list",
         "url": "https://bilmuh.gtu.edu.tr/~dgozupek/projects.html"
       }
-    ]
+    ],
+    "findings": [
+      "The published work gives an integer programming model that chooses the physical placement and bandwidth options together, maximizing the provider’s revenue under capacity and separation constraints.",
+      "The journal article also proposes a heuristic for finding placements. In the reported simulations, models with flexible bandwidth options generated more revenue than the fixed-bandwidth comparison."
+    ],
+    "shortTitle": "Argela",
+    "teamTitle": "Project lead and publication coauthors"
   },
   {
     "group": "completed",
@@ -1028,7 +1184,8 @@
     "grant": "2013 A24",
     "period": "2013–2015",
     "description": [
-      "The project studied graph optimization problems in which transitioning between edges can incur a cost depending on their colors. For a rooted spanning tree, a particular transition may be used by several root-to-leaf paths. In the changeover cost model, that transition is charged once. The funded article studies when minimum-cost trees are hard to find and gives algorithms for restricted cases."
+      "The project studied how to choose a rooted spanning tree in an edge-colored graph when the cost of a route depends on pairs of successive edge colors.",
+      "In the changeover-cost model, a transition between the same two edges is charged once even if several paths from the root use it. The objective is to minimize the total charge over the chosen tree."
     ],
     "leads": [
       {
@@ -1056,6 +1213,11 @@
         "label": "Article funding acknowledgment (PDF)",
         "url": "https://bilmuh.gtu.edu.tr/~dgozupek/Gozupek_TCS14.pdf#page=1"
       }
+    ],
+    "findings": [
+      "The funded article established approximation hardness for certain instances with two colors and bounded vertex degree.",
+      "It gave exact polynomial-time algorithms when each biconnected block is monochromatic, and when no vertex belongs to more than one cycle.",
+      "The article acknowledges GTU project 2013 A24, TÜBİTAK project 113E567 and Israel Science Foundation grant 1249/08."
     ]
   }
 ]

@@ -18,7 +18,7 @@ const labels = {
     projectNavigation: 'Project navigation', allProjects: 'All projects', onPage: 'On this page',
     projectTeam: 'Project team', projectOutputs: 'Publications and presentations', projectInformation: 'Project information',
     projectNumber: 'Project number', noNumber: 'Not stated in the public record', funding: 'Funding program',
-    period: 'Project period', overview: 'Overview',
+    period: 'Project period', overview: 'Overview', findings: 'Research findings', relatedResearch: 'Related research',
     noOutputs: 'No publications or presentations are listed in the available project records.',
     groups: { active: 'Active lab projects', 'collaborator-led': 'Collaborator-led projects', completed: 'Completed lab projects' },
     profileNavigation: 'Profile navigation', researchCollaborators: 'Research collaborators',
@@ -33,7 +33,7 @@ const labels = {
     projectNavigation: 'Proje menüsü', allProjects: 'Tüm projeler', onPage: 'Bu sayfada',
     projectTeam: 'Proje ekibi', projectOutputs: 'Yayınlar ve bildiriler', projectInformation: 'Proje bilgileri',
     projectNumber: 'Proje numarası', noNumber: 'Kamuya açık kayıtta belirtilmemiş', funding: 'Destek programı',
-    period: 'Proje dönemi', overview: 'Proje özeti',
+    period: 'Proje dönemi', overview: 'Proje özeti', findings: 'Araştırma sonuçları', relatedResearch: 'Bağlantılı araştırma',
     noOutputs: 'Erişilebilir proje kayıtlarında yayın veya bildiri bilgisi yer almıyor.',
     groups: { active: 'Süren laboratuvar projeleri', 'collaborator-led': 'İş birliği yaptığımız araştırmacıların projeleri', completed: 'Tamamlanan laboratuvar projeleri' },
     profileNavigation: 'Profil menüsü', researchCollaborators: 'İş birliği yaptığımız araştırmacılar',
@@ -187,6 +187,10 @@ const projectCovers = {
 function projectMain(project, lang, t) {
   const assetRoot = lang === 'tr' ? '../../' : '../';
   const coverName = '<strong>C</strong>ombinatorial <strong>O</strong>ptimisation for <strong>V</strong>ersatile Applications to <strong>E</strong>merging u<strong>r</strong>ban Problems';
+  const findings = project.findings ?? [];
+  const related = project.relatedResearch;
+  const teamLabel = escapeHtml(project.teamTitle ?? t.projectTeam);
+  const outputLabel = related && !project.outputs.length ? t.relatedResearch : t.projectOutputs;
   return `  <main id="main" tabindex="-1">
     <section class="page-intro grant-intro" aria-labelledby="grant-title">
       <img class="grant-hero-photo" src="${assetRoot}assets/project-covers/${projectCovers[project.slug]}.webp" alt="" fetchpriority="high">
@@ -200,8 +204,9 @@ function projectMain(project, lang, t) {
         <p class="grant-subtitle" lang="en">${coverName}</p>` : ''}${project.slug === 'cover' && lang === 'tr' ? '\n        <p class="grant-title-translation">Yeni kent sorunlarına yönelik kombinatorik optimizasyon</p>' : ''}
         <p>${escapeHtml([project.program, project.grant].filter(Boolean).join(' · '))}</p>
         <nav class="section-jumps" aria-label="${t.onPage}">
-          <a href="#grant-team-title">${t.projectTeam}</a>
-          <a href="#grant-outputs">${t.projectOutputs}</a>
+          <a href="#grant-team-title">${teamLabel}</a>${findings.length ? `
+          <a href="#grant-findings">${t.findings}</a>` : ''}
+          <a href="#grant-outputs">${outputLabel}</a>
         </nav>
       </div>
     </section>
@@ -217,7 +222,7 @@ function projectMain(project, lang, t) {
           </dl>
         </section>
         <section class="grant-team" aria-labelledby="grant-team-title">
-          <h2 id="grant-team-title">${t.projectTeam}</h2>
+          <h2 id="grant-team-title">${teamLabel}</h2>
           <ul class="grant-team-list">
             ${[...project.leads, ...project.team].map(personRow).join('\n            ')}
           </ul>${project.teamNote ? `
@@ -229,11 +234,19 @@ function projectMain(project, lang, t) {
         <section aria-labelledby="grant-overview">
           <h2 id="grant-overview">${t.overview}</h2>
           ${project.description.map(paragraph => `<p>${escapeHtml(paragraph)}</p>`).join('\n          ')}
-        </section>
+        </section>${findings.length ? `
+
+        <section aria-labelledby="grant-findings">
+          <h2 id="grant-findings">${t.findings}</h2>
+          <ul class="grant-findings">
+            ${findings.map(finding => `<li>${escapeHtml(finding)}</li>`).join('\n            ')}
+          </ul>
+        </section>` : ''}
 
         <section aria-labelledby="grant-outputs">
-          <h2 id="grant-outputs">${t.projectOutputs}</h2>
-          ${project.outputs.length ? `<ul class="grant-output-list">\n            ${project.outputs.map(outputRow).join('\n            ')}\n          </ul>` : `<p>${t.noOutputs}</p>`}
+          <h2 id="grant-outputs">${outputLabel}</h2>
+          ${project.outputs.length ? `<ul class="grant-output-list">\n            ${project.outputs.map(outputRow).join('\n            ')}\n          </ul>` : related ? `<p>${escapeHtml(related.description)}</p>
+          <p><a class="text-link" href="${escapeHtml(related.url)}">${escapeHtml(related.label)}</a></p>` : `<p>${t.noOutputs}</p>`}
         </section>
       </div>
     </div>

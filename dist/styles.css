@@ -238,6 +238,8 @@ p { margin: 0; }
 .grant-content h2 { font-size: clamp(1.9rem, 3.7vw, 2.75rem); letter-spacing: -.012em; }
 .grant-main > section + section { margin-top: clamp(2rem, 4.5vw, 3.75rem); }
 .grant-main p { margin-top: .85rem; max-width: 70ch; }
+.grant-findings { display: grid; gap: .65rem; max-width: 70ch; margin: .85rem 0 0; padding-inline-start: 1.2rem; }
+.grant-findings li::marker { color: var(--rust); }
 .grant-output-list, .grant-team-list { list-style: none; padding: 0; margin: .85rem 0 0; }
 .grant-output-list li { border-top: 1px solid var(--line); padding: .8rem 0; }
 .grant-output-list li:last-child { border-bottom: 1px solid var(--line); }

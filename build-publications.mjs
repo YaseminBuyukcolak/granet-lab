@@ -38,11 +38,13 @@ export function buildPublications(profiles, projects, translatedProjects, direct
         };
         catalog.set(key, record);
       }
-      if (!record) continue;
-      if (!record.collections.includes(collection)) record.collections.push(collection);
-      if (!record.project) {
-        record.project = project.slug;
-        record.projectName = project.slug === 'cover' ? project.title : project.grant || project.title;
+      const linkedRecords = (output.related ?? []).map(reference => catalog.get(publicationKey(reference.publicationUrl ?? reference.url)));
+      for (const entry of [record, ...linkedRecords].filter(Boolean)) {
+        if (!entry.collections.includes(collection)) entry.collections.push(collection);
+        if (!entry.project) {
+          entry.project = project.slug;
+          entry.projectName = project.shortTitle ?? (project.slug === 'cover' ? project.title : project.grant || project.title);
+        }
       }
     }
   }

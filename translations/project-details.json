@@ -576,9 +576,10 @@
     "title": "Çizgelerde baskınlık ve tam baskınlık",
     "program": "TÜBİTAK 1001",
     "grant": "118E799",
-    "period": "2019–2021",
+    "period": "Mart 2019 – Mart 2021",
     "description": [
-      "Projede çizgelerde baskınlığa ilişkin yapısal ve algoritmik sorular incelendi. Bir tam baskın kümede, kümenin kendi üyeleri de dahil olmak üzere her köşenin küme içinde bir komşusu bulunmalıdır. Minimal tam baskın kümelerinin veya tam baskın dizilerinin hepsi aynı büyüklükte olan çizgeler ile eşlemelerin benzer tekbiçimlilik özellikleri araştırıldı."
+      "Proje, çizge yapısının baskınlık özelliklerini nasıl belirlediğini inceledi. Bir baskın küme, küme dışındaki her köşeye bir kenar üzerinden ulaşır. Tam baskın kümede, kümenin üyelerinin de küme içinde birer komşusu bulunur.",
+      "Çalışmada en küçük baskın kümeler ile içerme bakımından minimal baskın kümeler karşılaştırıldı. Tam baskın dizilerinde köşelerin hangi sırayla seçilebileceği ve bütün maksimal eşlemeleri eş büyüklükte olan çizgelerin yapısı da araştırıldı."
     ],
     "leads": [
       {
@@ -592,6 +593,11 @@
         "name": "Prof. Dr. Tınaz Ekim",
         "role": "Araştırmacı · Boğaziçi Üniversitesi",
         "url": "https://academics.bogazici.edu.tr/public/tinaz.ekim/grants-and-awards"
+      },
+      {
+        "name": "Selim Bahadır",
+        "role": "Proje ekibi · Ankara Yıldırım Beyazıt Üniversitesi",
+        "url": "https://avesis.aybu.edu.tr/project/details/bb6d1571-3ddf-4cf6-9397-89ec32b5c3c8/cizgelerde-baskinlik-ve-total-baskinlik"
       },
       {
         "name": "Dr. Yasemin Büyükçolak",
@@ -618,6 +624,12 @@
         "type": "Dergi makalesi",
         "venue": "Discrete Applied Mathematics · 2023",
         "url": "https://doi.org/10.1016/j.dam.2023.01.016"
+      },
+      {
+        "title": "On total domination and minimum maximal matchings in graphs",
+        "url": "https://doi.org/10.2989/16073606.2022.2057879",
+        "type": "Dergi makalesi",
+        "venue": "Quaestiones Mathematicae · 2023"
       },
       {
         "title": "Triangle-free equimatchable graphs",
@@ -680,7 +692,16 @@
       {
         "label": "Tınaz Ekim’in akademik proje kaydı",
         "url": "https://academics.bogazici.edu.tr/public/tinaz.ekim/grants-and-awards"
+      },
+      {
+        "label": "AYBÜ proje kaydı",
+        "url": "https://avesis.aybu.edu.tr/project/details/bb6d1571-3ddf-4cf6-9397-89ec32b5c3c8/cizgelerde-baskinlik-ve-total-baskinlik"
       }
+    ],
+    "findings": [
+      "Tam baskınlık sayısı sınırlı çizgelerde, içerme bakımından minimal tam baskın kümelerin hepsinin eş büyüklükte olup olmadığı polinom zamanda belirlenebiliyor.",
+      "Yalıtık köşesi olmayan bir çizgede bütün tam baskın dizileri eş uzunluktaysa ortak uzunluk çifttir. Bu özelliğe sahip bağlantılı kirişli çizgeler de karakterize edildi.",
+      "Bütün maksimal eşlemeleri eş büyüklükte olan iki parçalı çizgeler karakterize edildi. Bir başka çalışmada, düzgün aralık çizgelerinde sabit k için en küçük k-savunmalı baskın kümeyi bulan doğrusal zamanlı bir algoritma verildi."
     ]
   },
   {
@@ -692,7 +713,8 @@
     "grant": "114E731",
     "period": "Mayıs 2015 – Mayıs 2017",
     "description": [
-      "Bu Türkiye–Fransa iş birliği projesi, bir rota bir köşeden geçerken farklı kenar türleri arasındaki geçişin maliyetini inceledi. Model, yükün bir taşıma türünden diğerine aktarılması gibi durumları temsil eder. Kenarları renkli çizgelerde en düşük maliyetli döngü örtülerini ve kapsayan yapıları bulmak bu optimizasyon problemlerine örnektir."
+      "Bu Türkiye–Fransa ortak projesi, ulaşım türleri veya iletişim teknolojileri arasındaki geçişleri ardışık kenar çiftlerine atanan maliyetlerle modelledi. Kenar rengi bir ulaşım türünü temsil edebilir. Bir yürüyüşün maliyeti, art arda kullanılan renk çiftlerine bağlıdır.",
+      "Proje, en düşük maliyetli çevrim örtülerini ve kapsayan ağaçları inceledi. Bir çevrim örtüsünde, köşe-ayrık çevrimler birlikte her köşeden bir kez geçer. Bir kapsayan ağacın yeniden yükleme maliyetine göre çapı, iki köşe arasındaki yolların en yüksek maliyetidir."
     ],
     "leads": [
       {
@@ -725,25 +747,29 @@
         "title": "Parameterized complexity of finding a spanning tree with minimum reload cost diameter",
         "type": "Dergi makalesi",
         "venue": "Networks · 2020",
-        "url": "https://doi.org/10.1002/net.21923"
-      },
-      {
-        "title": "Parameterized Complexity of Finding a Spanning Tree with Minimum Reload Cost Diameter",
-        "type": "Konferans bildirisi",
-        "venue": "IPEC 2017",
-        "url": "https://doi.org/10.4230/LIPIcs.IPEC.2017.3"
+        "url": "https://doi.org/10.1002/net.21923",
+        "related": [
+          {
+            "label": "IPEC 2017 bildiri sürümü",
+            "url": "https://doi.org/10.4230/LIPIcs.IPEC.2017.3"
+          }
+        ]
       },
       {
         "title": "Minimum reload cost cycle cover in complete graphs",
         "type": "Dergi makalesi",
         "venue": "Networks · 2019",
-        "url": "https://doi.org/10.1002/net.21884"
-      },
-      {
-        "title": "Minimum reload cost cycle cover in complete graphs",
-        "type": "Çalıştay sunumu",
-        "venue": "3rd İstanbul Design Theory, Graph Theory and Combinatorics Workshop · 2016",
-        "url": "https://web.archive.org/web/20160616202406id_/http://home.ku.edu.tr/~eyazici/Research/Design2016/conference-program.htm"
+        "url": "https://doi.org/10.1002/net.21884",
+        "related": [
+          {
+            "label": "Açık erişim kopyası",
+            "url": "https://aperta.ulakbim.gov.tr/records/112038"
+          },
+          {
+            "label": "3. İstanbul Tasarım Kuramı, Çizge Kuramı ve Kombinatorik Çalıştayı · 2016",
+            "url": "https://web.archive.org/web/20160616202406id_/http://home.ku.edu.tr/~eyazici/Research/Design2016/conference-program.htm"
+          }
+        ]
       },
       {
         "title": "On one extension of Dirac’s theorem on Hamiltonicity",
@@ -752,16 +778,23 @@
         "url": "https://doi.org/10.1016/j.dam.2017.01.011"
       },
       {
+        "title": "On a class of graphs with large total domination number",
+        "url": "https://doi.org/10.23638/DMTCS-20-1-23",
+        "type": "Dergi makalesi",
+        "venue": "Discrete Mathematics & Theoretical Computer Science · 2018",
+        "publicationUrl": "https://bilmuh.gtu.edu.tr/~dgozupek/Gozupek_DMTCS_LargeTotal_18.pdf"
+      },
+      {
         "title": "Parameterized complexity of the MINCCA problem on graphs of bounded decomposability",
         "type": "Dergi makalesi",
         "venue": "Theoretical Computer Science · 2017",
-        "url": "https://doi.org/10.1016/j.tcs.2017.06.013"
-      },
-      {
-        "title": "Parameterized Complexity of the MINCCA Problem on Graphs of Bounded Decomposability",
-        "type": "Konferans bildirisi",
-        "venue": "WG 2016 · ilk sürüm",
-        "url": "https://doi.org/10.1007/978-3-662-53536-3_17"
+        "url": "https://doi.org/10.1016/j.tcs.2017.06.013",
+        "related": [
+          {
+            "label": "WG 2016 bildiri sürümü",
+            "url": "https://doi.org/10.1007/978-3-662-53536-3_17"
+          }
+        ]
       }
     ],
     "sources": [
@@ -773,6 +806,11 @@
         "label": "CNRS koordinasyonu ve proje ortakları (PDF)",
         "url": "https://www.lirmm.fr/~sau/HDR_Ignasi_Sau.pdf#page=16"
       }
+    ],
+    "findings": [
+      "Kenarları iki renkle dengeli biçimde renklendirilmiş tam çizgelerde, dört köşeli durum hariç, sıfır yeniden yükleme maliyetli bir çevrim örtüsü polinom zamanda bulunabiliyor.",
+      "En küçük yeniden yükleme maliyeti çapına sahip kapsayan ağaç kaktüs çizgelerde polinom zamanda bulunabiliyor. Çalışma, hedef çapı, ağaç genişliğini ve en büyük dereceyi birlikte parametre alan bir algoritma da veriyor.",
+      "En düşük geçiş maliyetli köklü yönlü ağaç probleminin bazı kısıtlı düzlemsel örneklerde bile NP-zor olduğu gösterildi."
     ]
   },
   {
@@ -784,7 +822,8 @@
     "grant": "114E245",
     "period": "2014–2017",
     "description": [
-      "Projede, birden çok yönetim alanında çalışan yazılım tanımlı ağlar için enerji kullanımını dikkate alan kaynak tahsisi incelendi. Bir araştırma kolu, bant genişliği ve işlemci kapasitesi kısıtları altında sanal ağ isteklerini fiziksel altyapıya yerleştirmeyi ele aldı. Diğer kol ise enerji tasarrufunun katılımcı alanlar arasında paylaşımını gözeten yönlendirme politikalarını inceledi."
+      "Federe yazılım tanımlı ağlarda farklı alanları ayrı denetleyiciler yönetir. Bir sanal ağ talebi, düğümler için işlemci kapasitesini ve bağlantılar için gerekli bant genişliğini belirtir. Denetleyiciler bu kaynakların nerede karşılanacağına ve alanlar arasındaki trafiğin nasıl yönlendirileceğine karar verir.",
+      "Proje hem toplam enerji tüketimini hem de enerji tasarrufunun alanlar arasında nasıl paylaşıldığını inceledi. Trafik işletmeciler arasında kaydırılabildiğinde, bu iki hedef farklı yönlendirme kararlarına yol açabilir."
     ],
     "leads": [
       {
@@ -798,27 +837,46 @@
         "name": "Dr. Yasemin Büyükçolak",
         "role": "Proje bursiyeri",
         "url": "../people.html#yasemin-buyukcolak"
+      },
+      {
+        "name": "Mohamed Haji Dahir",
+        "role": "Yayın ortak yazarı ve yüksek lisans araştırmacısı",
+        "url": "https://acikerisim.gtu.edu.tr/items/289d6022-7e35-4e83-b980-26acc85b1481"
+      },
+      {
+        "name": "Hadi Alizadeh",
+        "role": "Yayın ortak yazarı",
+        "url": "https://www.gtu.edu.tr/personel/573/10214130/display.aspx"
       }
     ],
-    "teamNote": "Kamuya açık proje listesinde yürütücünün adı yer alır. Bursiyerlik bilgisi Yasemin Büyükçolak’ın proje geçmişinde kayıtlıdır.",
     "outputs": [
       {
         "title": "Energy efficient virtual network embedding for federated software-defined networks",
         "type": "Dergi makalesi",
         "venue": "International Journal of Communication Systems · 2019",
-        "url": "https://doi.org/10.1002/dac.3912"
+        "url": "https://doi.org/10.1002/dac.3912",
+        "related": [
+          {
+            "label": "Açık erişim kopyası",
+            "url": "https://bilmuh.gtu.edu.tr/~dgozupek/Gozupek_IJCS18.pdf"
+          },
+          {
+            "label": "İlgili bildiri · SIU 2017",
+            "url": "https://doi.org/10.1109/SIU.2017.7960206"
+          }
+        ]
       },
       {
         "title": "Energy-fair and flexible bandwidth-based routing in multi-domain green networks",
         "type": "Dergi makalesi",
         "venue": "IET Communications · 2019",
-        "url": "https://doi.org/10.1049/iet-com.2018.5122"
-      },
-      {
-        "title": "Energy-fair routing in multi-domain green networks",
-        "type": "Konferans bildirisi",
-        "venue": "IEEE SoftCOM 2015",
-        "url": "https://doi.org/10.1109/SOFTCOM.2015.7314090"
+        "url": "https://doi.org/10.1049/iet-com.2018.5122",
+        "related": [
+          {
+            "label": "IEEE SoftCOM 2015 bildiri sürümü",
+            "url": "https://doi.org/10.1109/SOFTCOM.2015.7314090"
+          }
+        ]
       },
       {
         "title": "A survey on energy efficiency in software defined networks",
@@ -835,8 +893,18 @@
       {
         "label": "Yürütücünün proje listesi",
         "url": "https://bilmuh.gtu.edu.tr/~dgozupek/projects.html"
+      },
+      {
+        "label": "GTÜ proje kataloğu (PDF)",
+        "url": "https://www.gtu.edu.tr/Files/01-Information_Technology_Project_Catalog.pdf#page=13"
       }
-    ]
+    ],
+    "findings": [
+      "Tamsayılı programlama modeli, işlemci ve bant genişliği kısıtları altında bağlantıların enerji tüketimini en aza indirdi. Üç aşamalı sezgisel yöntem, talebi tek alana yerleştirme veya alanlara bölme kararını verir, alan içi kaynakları atar ve alanlar arası trafiği yönlendirir.",
+      "Sanal ağ yerleştirme yöntemi, raporlanan simülasyonlarda tamsayılı modelin CPLEX ile elde edilen çözümlerine yakın sonuçlar verdi.",
+      "Adil yönlendirme çalışması, alanların enerji sınırlarını gözeterek en az tasarruf eden alanın tasarrufunu artırdı. Raporlanan deneylerde Jain adalet indeksi 1’e yakın değerler aldı."
+    ],
+    "teamTitle": "Proje ekibi ve yayına katkı verenler"
   },
   {
     "group": "completed",
@@ -847,7 +915,8 @@
     "grant": "113E567",
     "period": "2014–2017",
     "description": [
-      "Projede ağ bağlantılarının ve aktarma düğümlerinin enerji tüketimini hesaba katan yönlendirme ve kaynak tahsisi modelleri incelendi. Proje çıktıları, örtü ağlarında enerji tasarrufu ile yol çeşitliliği arasındaki dengeyi, yazılım tanımlı ağlarda sinyalleşme yükünü ve bilişsel radyo ağlarında kanal değiştirme maliyetini ele alır."
+      "Proje, iletişim ağlarının trafik taleplerini daha az iletim kaynağını etkin tutarak nasıl karşılayabileceğini inceledi. Modeller, bağlantı ve aktarma düğümlerinin enerji tüketiminin yanı sıra frekans değiştirmenin ve yönlendirme kurallarını güncellemenin maliyetini de hesaba kattı.",
+      "Çalışma, üst katman ağlarında aktarma düğümlerini seçme, yazılım tanımlı anahtarların kural kapasitesi sınırlıyken yolları belirleme ve tek alıcı-vericili radyolarda kanallar arasında geçiş yapma gibi kararları ele aldı."
     ],
     "leads": [
       {
@@ -871,10 +940,23 @@
     "teamNote": "Proje listesinde yürütücünün adı yer alır. Diğer roller bir proje geçmişinde ve fonlanan bir yüksek lisans tezinde belgelenmiştir.",
     "outputs": [
       {
+        "title": "Switching Cost-Aware Joint Frequency Assignment and Scheduling for Industrial Cognitive Radio Networks",
+        "type": "Dergi makalesi",
+        "venue": "IEEE Transactions on Industrial Informatics · 2020",
+        "url": "https://doi.org/10.1109/TII.2019.2950563"
+      },
+      {
         "title": "Signalling cost-aware routing for green networks",
         "type": "Dergi makalesi",
         "venue": "IET Communications · 2020",
-        "url": "https://doi.org/10.1049/iet-com.2019.1210"
+        "url": "https://doi.org/10.1049/iet-com.2019.1210",
+        "related": [
+          {
+            "label": "Minimizing signaling cost in green routing for software defined networks · IEEE ISCC 2015",
+            "url": "https://doi.org/10.1109/ISCC.2015.7405546",
+            "publicationUrl": "https://bilmuh.gtu.edu.tr/~dgozupek/Gozupek_ISCC15.pdf"
+          }
+        ]
       },
       {
         "title": "Complexity of edge coloring with minimum reload/changeover costs",
@@ -886,13 +968,13 @@
         "title": "Constructing minimum changeover cost arborescences in bounded treewidth graphs",
         "type": "Dergi makalesi",
         "venue": "Theoretical Computer Science · 2016",
-        "url": "https://doi.org/10.1016/j.tcs.2016.01.022"
-      },
-      {
-        "title": "Constructing minimum changeover cost arborescences in bounded treewidth graphs",
-        "type": "Çalıştay bildirisi",
-        "venue": "Cologne-Twente Workshop on Graphs and Combinatorial Optimization · 2015",
-        "url": "https://bilmuh.gtu.edu.tr/~dgozupek/Gozupek_CTW15_Treewidth.pdf"
+        "url": "https://doi.org/10.1016/j.tcs.2016.01.022",
+        "related": [
+          {
+            "label": "Cologne–Twente 2015 çalıştay bildirisi",
+            "url": "https://bilmuh.gtu.edu.tr/~dgozupek/Gozupek_CTW15_Treewidth.pdf"
+          }
+        ]
       },
       {
         "title": "Joint overlay routing and relay assignment for green networks",
@@ -905,6 +987,12 @@
         "type": "Konferans bildirisi",
         "venue": "ADHOCNETS 2014",
         "url": "https://doi.org/10.1007/978-3-319-13329-4_14"
+      },
+      {
+        "title": "Minimizing signaling cost in green routing for software defined networks",
+        "url": "https://tezara.org/theses/422122",
+        "type": "Yüksek lisans tezi",
+        "venue": "İstanbul Teknik Üniversitesi · 2015"
       }
     ],
     "sources": [
@@ -915,7 +1003,16 @@
       {
         "label": "Yürütücünün proje listesi",
         "url": "https://bilmuh.gtu.edu.tr/~dgozupek/projects.html"
+      },
+      {
+        "label": "GTÜ proje kataloğu (PDF)",
+        "url": "https://www.gtu.edu.tr/Files/01-Information_Technology_Project_Catalog.pdf#page=14"
       }
+    ],
+    "findings": [
+      "Yönlendirme ve aktarma düğümü atamasını birlikte inceleyen çalışma, problemin bazı kısıtlı durumlarda NP-zor ve APX-zor olduğunu gösterdi. Başka bir özel durum için 2-yaklaştırma algoritması verildi.",
+      "Yazılım tanımlı ağlarda geliştirilen model, ağın güç tüketimini bir üst sınırda tutarken denetim düzlemindeki sinyalleşmeyi en aza indirdi ve anahtarların kural kapasitesini gözetti.",
+      "Radyo ağları için kanal ve zaman dilimi ataması, frekans değişimlerinin enerji maliyetini de içeren bir optimizasyon problemi olarak modellendi."
     ]
   },
   {
@@ -927,7 +1024,9 @@
     "grant": "2014 A27",
     "period": "2014–2016",
     "description": [
-      "Projede, enerji kullanımını dikkate alarak bağımsız yönetilen ağ alanları arasında trafiğin nasıl yönlendirilebileceği incelendi. Adalet sorusu, farklı talep ve işletim kısıtlarına sahip alanlar arasında enerji tasarrufunun nasıl paylaşılacağıydı."
+      "Bu GTÜ projesi, bir trafik talebi farklı işletmecilerin yönettiği birden fazla ağ alanından geçtiğinde enerji tasarrufunun nasıl paylaşılacağını inceledi. Her alan kendi bağlantılarını yönetir ve farklı bir enerji bütçesine sahip olabilir.",
+      "Trafiği daha az bağlantı üzerinde toplamak toplam tüketimi düşürebilir, ancak yükü bir alan üzerinde yoğunlaştırabilir. Enerji adaletini gözeten bir model, her alanın tüketim sınırına uyarak en az tasarruf eden alanın tasarrufunu artırmayı hedefler.",
+      "Yol seçimi, bağlantı kapasitelerini ve kaynak ile hedef arasındaki trafik talebini de karşılamalıdır. Böylece yönlendirme ve enerji tasarrufunun alanlara dağılımı aynı optimizasyon probleminde ele alınır."
     ],
     "leads": [
       {
@@ -937,14 +1036,18 @@
       }
     ],
     "team": [],
-    "teamNote": "Kamuya açık proje kayıtlarında yürütücünün adı yer alır. Bu kayıtlarda proje ekibi listelenmemiştir.",
     "outputs": [],
     "sources": [
       {
         "label": "Yürütücünün proje listesi",
         "url": "https://bilmuh.gtu.edu.tr/~dgozupek/projects.html"
       }
-    ]
+    ],
+    "relatedResearch": {
+      "description": "Alanlar arası enerji adaleti için geliştirilen tamsayılı programlama ve sezgisel yönlendirme yöntemlerinin yayınları TÜBİTAK 114E245 desteğini belirtiyor.",
+      "label": "114E245 · Enerji adaletine ilişkin yayınlar",
+      "url": "114E245.html#grant-outputs"
+    }
   },
   {
     "group": "completed",
@@ -955,7 +1058,8 @@
     "grant": null,
     "period": "2014–2015",
     "description": [
-      "Bu üniversite-sanayi projesinde, yazılım tanımlı denetimle ortak altyapının sanal ağlara nasıl tahsis edilebileceği incelendi. Sanal bağlantılar ve düğümler, her ağın kullanabileceği kapasiteye uyularak fiziksel kaynaklara yerleştirilmelidir."
+      "GTÜ ile Argela’nın ortak yürüttüğü proje, farklı işletmecilerin sanal ağlarını paylaşılan fiziksel altyapıya yerleştirmeyi inceledi. Her sanal düğüme fiziksel bir konum, her sanal bağlantıya da yeterli kapasiteye sahip bir yol atanır.",
+      "Çalışma iki uygulama kararına odaklandı. Altyapı sağlayıcısı bir sanal bağlantı için farklı bant genişliği ve fiyat seçenekleri sunabilir. Birbiriyle uyumsuz taleplere sahip işletmecilerin ayrı fiziksel düğüm ve bağlantıları kullanmasını da isteyebilir."
     ],
     "leads": [
       {
@@ -964,9 +1068,43 @@
         "url": "https://bilmuh.gtu.edu.tr/~dgozupek/"
       }
     ],
-    "team": [],
-    "teamNote": "Üniversite kayıtları yürütücüyü ve projeyi fonlayan şirketi belirtir. Bu kayıtlarda proje ekibi listelenmemiştir.",
-    "outputs": [],
+    "team": [
+      {
+        "name": "Cihangir Beşiktaş",
+        "role": "Yayın ortak yazarı · GTÜ"
+      },
+      {
+        "name": "Aydın Ulaş",
+        "role": "Yayın ortak yazarı · Argela"
+      },
+      {
+        "name": "Erhan Lokman",
+        "role": "Yayın ortak yazarı · Argela"
+      },
+      {
+        "name": "Özcan Özyurt",
+        "role": "Yayın ortak yazarı · Argela"
+      },
+      {
+        "name": "Kazım Ulusoy",
+        "role": "Yayın ortak yazarı · Argela"
+      }
+    ],
+    "outputs": [
+      {
+        "title": "Secure virtual network embedding with flexible bandwidth-based revenue maximization",
+        "url": "https://doi.org/10.1016/j.comnet.2017.04.020",
+        "type": "Dergi makalesi",
+        "venue": "Computer Networks · 2017 · Argela (MILAT)",
+        "publicationUrl": "https://bilmuh.gtu.edu.tr/~dgozupek/Gozupek_COMNET17_VNE.pdf",
+        "related": [
+          {
+            "label": "Flexible bandwidth-based virtual network embedding · IEEE/IFIP NOMS 2016",
+            "url": "https://bilmuh.gtu.edu.tr/~dgozupek/Gozupek_NOMS16.pdf"
+          }
+        ]
+      }
+    ],
     "sources": [
       {
         "label": "GTÜ laboratuvar kaydı",
@@ -976,7 +1114,13 @@
         "label": "Yürütücünün proje listesi",
         "url": "https://bilmuh.gtu.edu.tr/~dgozupek/projects.html"
       }
-    ]
+    ],
+    "findings": [
+      "Yayındaki tamsayılı programlama modeli, fiziksel yerleşim ile bant genişliği seçeneklerini birlikte belirleyerek kapasite ve ayrılık kısıtları altında sağlayıcının gelirini en yükseğe çıkarmayı hedefliyor.",
+      "Dergi makalesi yerleştirme kararları için sezgisel bir yöntem de sunuyor. Raporlanan simülasyonlarda esnek bant genişliği seçenekleri, sabit bant genişliği kullanılan karşılaştırma modelinden daha yüksek gelir getirdi."
+    ],
+    "shortTitle": "Argela",
+    "teamTitle": "Proje yürütücüsü ve yayın ortak yazarları"
   },
   {
     "group": "completed",
@@ -987,7 +1131,8 @@
     "grant": "2013 A24",
     "period": "2013–2015",
     "description": [
-      "Projede, kenarlar arasındaki geçişlerin renklerine bağlı bir maliyet doğurduğu çizge optimizasyonu problemleri incelendi. Köklü bir kapsayan ağaçta aynı geçiş, kökten yaprağa giden birden çok yolda kullanılabilir. Geçiş maliyeti modelinde o geçişin maliyeti bir kez hesaplanır. Proje kapsamında yayımlanan makale, en düşük maliyetli ağaçları bulmanın hangi durumlarda zor olduğunu inceler ve kısıtlı durumlar için algoritmalar sunar."
+      "Proje, kenarları renkli bir çizgede, yol üzerindeki ardışık kenarların renk çiftlerine bağlı maliyetlerle köklü bir kapsayan ağacın nasıl seçileceğini araştırdı.",
+      "Geçiş maliyeti modelinde aynı iki kenar arasındaki geçişi birden fazla kök-köşe yolu kullansa da geçişin maliyeti yalnızca bir kez sayılır. Amaç, seçilen ağaçtaki bu maliyetlerin toplamını en aza indirmektir."
     ],
     "leads": [
       {
@@ -1015,6 +1160,11 @@
         "label": "Makalenin fon desteği beyanı (PDF)",
         "url": "https://bilmuh.gtu.edu.tr/~dgozupek/Gozupek_TCS14.pdf#page=1"
       }
+    ],
+    "findings": [
+      "Desteklenen makale, iki renkli ve köşe dereceleri sınırlı bazı örneklerde bile problemin yaklaştırma açısından zor olduğunu gösterdi.",
+      "Her iki-bağlantılı bloğun tek renkli olduğu çizgeler ve hiçbir köşenin birden fazla çevrimde bulunmadığı çizgeler için polinom zamanlı kesin algoritmalar verildi.",
+      "Makale, GTÜ BAP 2013 A24 ile birlikte TÜBİTAK 113E567 ve İsrail Bilim Vakfı 1249/08 desteğini belirtiyor."
     ]
   }
 ]

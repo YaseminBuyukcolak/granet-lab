@@ -636,6 +636,24 @@ window.granetPublications = [
     "related": []
   },
   {
+    "authors": "Selim Bahadır",
+    "year": 2023,
+    "venue": "Quaestiones Mathematicae",
+    "topic": "Graph theory",
+    "title": "On total domination and minimum maximal matchings in graphs",
+    "url": "https://doi.org/10.2989/16073606.2022.2057879",
+    "type": {
+      "en": "Journal article",
+      "tr": "Dergi makalesi"
+    },
+    "collections": [
+      "lab"
+    ],
+    "related": [],
+    "project": "118E799",
+    "projectName": "118E799"
+  },
+  {
     "title": "(C₃, C₄, C₅, C₇)-free almost well-dominated graphs",
     "year": 2022,
     "venue": "Discussiones Mathematicae Graph Theory",
@@ -950,7 +968,9 @@ window.granetPublications = [
     "collections": [
       "lab"
     ],
-    "related": []
+    "related": [],
+    "project": "118E799",
+    "projectName": "118E799"
   },
   {
     "title": "Mind the independence gap",
@@ -1018,7 +1038,9 @@ window.granetPublications = [
     "collections": [
       "lab"
     ],
-    "related": []
+    "related": [],
+    "project": "113E567",
+    "projectName": "113E567"
   },
   {
     "title": "Complexity of edge coloring with minimum reload/changeover costs",
@@ -1236,7 +1258,9 @@ window.granetPublications = [
     "collections": [
       "lab"
     ],
-    "related": []
+    "related": [],
+    "project": "114E731",
+    "projectName": "114E731"
   },
   {
     "title": "On almost well-covered graphs of girth at least 6",
@@ -1450,7 +1474,9 @@ window.granetPublications = [
     "collections": [
       "lab"
     ],
-    "related": []
+    "related": [],
+    "project": "argela-virtual-networks",
+    "projectName": "Argela"
   },
   {
     "title": "Some New Inequalities on Generalization of Hermite-Hadamard and Bullen Type Inequalities",
@@ -1564,7 +1590,9 @@ window.granetPublications = [
     "collections": [
       "lab"
     ],
-    "related": []
+    "related": [],
+    "project": "argela-virtual-networks",
+    "projectName": "Argela"
   },
   {
     "title": "Güçlü konveks stokastik süreçlerin bazı karakterizasyonları",
@@ -1748,7 +1776,27 @@ window.granetPublications = [
     "collections": [
       "lab"
     ],
-    "related": []
+    "related": [],
+    "project": "113E567",
+    "projectName": "113E567"
+  },
+  {
+    "authors": "Hadi Alizadeh",
+    "year": 2015,
+    "venue": "Istanbul Technical University",
+    "topic": "Network optimization",
+    "title": "Minimizing signaling cost in green routing for software defined networks",
+    "url": "https://tezara.org/theses/422122",
+    "type": {
+      "en": "Master’s thesis",
+      "tr": "Yüksek lisans tezi"
+    },
+    "collections": [
+      "lab"
+    ],
+    "related": [],
+    "project": "113E567",
+    "projectName": "113E567"
   },
   {
     "title": "Channel switching cost-aware resource allocation for multi-hop cognitive radio networks with a single transceiver",
