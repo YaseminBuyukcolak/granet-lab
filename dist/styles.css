@@ -294,6 +294,7 @@ p { margin: 0; }
 .profile-portrait { width: clamp(8rem, 17vw, 14rem); box-shadow: 0 0 0 1px rgb(255 239 218 / 45%); }
 .profile-external { display: flex; flex-wrap: wrap; gap: .5rem 1.15rem; margin-top: 1rem; }
 .profile-external a { color: #ffda9d; font-size: .95rem; font-weight: 700; }
+.profile-link-pending { color: #f4deca; font-size: .95rem; }
 .profile-content { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr); gap: clamp(1.75rem, 6vw, 5.5rem); padding-block: clamp(2.5rem, 5.8vw, 5rem); }
 .profile-content h2 { font-size: clamp(1.85rem, 4vw, 2.85rem); }
 .profile-sidebar > section + section { margin-top: 2rem; }

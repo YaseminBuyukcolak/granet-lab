@@ -57,13 +57,13 @@ window.granetPeople = {
     {
       "id": "yasemin-buyukcolak",
       "name": "Dr. Yasemin Büyükçolak",
-      "role": "Research collaborator · GRANET alumna",
+      "role": "Research collaborator",
       "affiliation": "Department of Mathematics, Gebze Technical University",
       "focus": "Structural and algorithmic graph theory, with work on domination, isolation, and colorings of graphs.",
       "photo": "https://abl.gtu.edu.tr/resimler/219/t_14219019.jpg",
       "tr": {
         "name": "Dr. Yasemin Büyükçolak",
-        "role": "Araştırma iş birlikçisi · GRANET mezunu",
+        "role": "Araştırma iş birlikçisi",
         "affiliation": "Gebze Teknik Üniversitesi Matematik Bölümü",
         "focus": "Yapısal ve algoritmik çizge kuramı, baskınlık, yalıtım ve çizge renklendirmesi."
       }
@@ -84,6 +84,7 @@ window.granetPeople = {
     },
     {
       "id": "tulay-ayyildiz",
+      "labUrl": "https://alcyon-lab.github.io/",
       "name": "Asst. Prof. Dr. Tülay Ayyıldız",
       "role": "Collaborator",
       "affiliation": "Department of Computer Engineering, Gebze Technical University",

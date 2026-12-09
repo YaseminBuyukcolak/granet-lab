@@ -55,19 +55,37 @@
         "title": "Roman Domination in Weighted Graphs",
         "type": "Journal article",
         "venue": "Mathematics, 2026",
-        "url": "https://doi.org/10.3390/math14030466"
+        "url": "https://doi.org/10.3390/math14030466",
+        "bibliography": {
+          "authors": "Martín Cera, Pedro García-Vázquez, Juan Carlos Valenzuela-Tripodoro",
+          "year": 2026,
+          "venue": "Mathematics",
+          "topic": "Graph theory"
+        }
       },
       {
         "title": "A Benders Decomposition Approach for the k-Defensive Domination Problem",
         "type": "Preprint",
         "venue": "arXiv, 2026",
-        "url": "https://arxiv.org/abs/2605.17982"
+        "url": "https://arxiv.org/abs/2605.17982",
+        "bibliography": {
+          "authors": "Bilge Varol, Tınaz Ekim, Kübra Tanınmış",
+          "year": 2026,
+          "venue": "arXiv",
+          "topic": "Graph theory"
+        }
       },
       {
         "title": "A Benders Decomposition Framework for the k-Defensive Domination Problem",
         "type": "Conference extended abstract",
         "venue": "ISCO 2026",
-        "url": "https://isco2026.com.tr/ISCO2026_BookofExtendedAbstracts.pdf#page=39"
+        "url": "https://isco2026.com.tr/ISCO2026_BookofExtendedAbstracts.pdf#page=39",
+        "bibliography": {
+          "authors": "Bilge Varol, Tınaz Ekim, Kübra Tanınmış",
+          "year": 2026,
+          "venue": "ISCO 2026",
+          "topic": "Graph theory"
+        }
       },
       {
         "title": "A Graph Theoretic Approach to Spatial Modeling of Post Disaster Shelter Camps Using Rainbow and Roman Domination Parameters",
@@ -90,7 +108,13 @@
       {
         "title": "A Survey Report on Applications of Combinatorial Optimization Methods in Urban Planning and Relevant Mathematical Models",
         "type": "Project deliverable",
-        "url": "https://horizoncover.eu/wp-content/uploads/2026/02/Attachment_0-2.pdf"
+        "url": "https://horizoncover.eu/wp-content/uploads/2026/02/Attachment_0-2.pdf",
+        "bibliography": {
+          "authors": "COVER Consortium",
+          "year": 2025,
+          "venue": "COVER · Deliverable D2.1",
+          "topic": "Other optimization"
+        }
       }
     ],
     "sources": [
@@ -210,7 +234,7 @@
     "title": "A structural and algorithmic study of vertex–edge domination in graphs",
     "program": "TÜBİTAK 3501 Career Development Program",
     "grant": "126F284",
-    "period": "2026–2029",
+    "period": "15 August 2026 – 2029",
     "description": [
       "A vertex dominates every edge incident with it or with one of its neighbors. This project studies the structure and computational complexity of vertex–edge domination and related isolation parameters.",
       "The research seeks characterizations and efficient algorithms for subclasses of bipartite and chordal graphs, studies graphs whose minimal vertex–edge dominating sets all have the same size, and develops a framework for liar’s vertex–edge domination."
@@ -371,6 +395,46 @@
       {
         "label": "GTU Mathematics project team listing",
         "url": "https://www.gtu.edu.tr/en/kategori/4076/0/display.aspx"
+      }
+    ]
+  },
+  {
+    "group": "collaborator-led",
+    "summary": "Symbolic–numerical certificates for semidefinite programming and quantum games.",
+    "slug": "prestij-sdp",
+    "title": "Symbolic–Numerical Certificates for Semidefinite Programming and Quantum Games",
+    "program": "PRESTIJ Research Fellowships Program · Embassy of France in Türkiye",
+    "grant": "",
+    "period": "August–September 2026",
+    "description": [
+      "The project studies symbolic–numerical certificates for semidefinite programming problems and their applications to quantum games. Tülay Ayyıldız carried out the research during a visit to the Combinatorics and Optimization group at Sorbonne Université, hosted by Elias Tsigaridas."
+    ],
+    "leads": [
+      {
+        "name": "Asst. Prof. Dr. Tülay Ayyıldız",
+        "role": "PRESTIJ research fellow and visiting researcher · Paris Inria Centre, Sorbonne Université",
+        "url": "../people/tulay-ayyildiz.html"
+      }
+    ],
+    "team": [
+      {
+        "name": "Elias Tsigaridas",
+        "role": "Host researcher · Inria, Sorbonne Université"
+      }
+    ],
+    "outputs": [],
+    "sources": [
+      {
+        "label": "GTU fellowship announcement",
+        "url": "https://www.gtu.edu.tr/en/icerik/8/30375/display.aspx"
+      },
+      {
+        "label": "Tülay Ayyıldız’s academic website",
+        "url": "https://sites.google.com/view/tayyildiz/home"
+      },
+      {
+        "label": "ALCYON Lab",
+        "url": "https://alcyon-lab.github.io/"
       }
     ]
   },
@@ -577,7 +641,13 @@
         "title": "Defensive domination in proper interval graphs",
         "type": "Journal article",
         "venue": "Discrete Applied Mathematics · 2023",
-        "url": "https://doi.org/10.1016/j.dam.2023.01.016"
+        "url": "https://doi.org/10.1016/j.dam.2023.01.016",
+        "bibliography": {
+          "authors": "Tınaz Ekim, Arthur M. Farley, Andrzej Proskurowski, Mordechai Shalom",
+          "year": 2023,
+          "venue": "Discrete Applied Mathematics",
+          "topic": "Graph theory"
+        }
       },
       {
         "title": "Triangle-free equimatchable graphs",
@@ -619,13 +689,20 @@
         "title": "Upper paired domination versus upper domination",
         "type": "Journal article",
         "venue": "Discrete Mathematics & Theoretical Computer Science · 2021",
-        "url": "https://dmtcs.episciences.org/8823"
+        "url": "https://dmtcs.episciences.org/8823",
+        "publicationUrl": "https://doi.org/10.46298/dmtcs.7331"
       },
       {
         "title": "An algorithm to check the equality of total domination number and double of domination number in graphs",
         "type": "Journal article",
         "venue": "Turkish Journal of Mathematics · 2020",
-        "url": "https://journals.tubitak.gov.tr/math/vol44/iss5/13/"
+        "url": "https://journals.tubitak.gov.tr/math/vol44/iss5/13/",
+        "bibliography": {
+          "authors": "Selim Bahadır",
+          "year": 2020,
+          "venue": "Turkish Journal of Mathematics",
+          "topic": "Graph theory"
+        }
       }
     ],
     "sources": [
@@ -721,7 +798,8 @@
         "title": "Parameterized Complexity of the MINCCA Problem on Graphs of Bounded Decomposability",
         "type": "Conference paper",
         "venue": "WG 2016 · preliminary version",
-        "url": "https://doi.org/10.1007/978-3-662-53536-3_17"
+        "url": "https://doi.org/10.1007/978-3-662-53536-3_17",
+        "publicationUrl": "https://bilmuh.gtu.edu.tr/~dgozupek/Gozupek_WG16.pdf"
       }
     ],
     "sources": [
@@ -778,13 +856,15 @@
         "title": "Energy-fair routing in multi-domain green networks",
         "type": "Conference paper",
         "venue": "IEEE SoftCOM 2015",
-        "url": "https://doi.org/10.1109/SOFTCOM.2015.7314090"
+        "url": "https://doi.org/10.1109/SOFTCOM.2015.7314090",
+        "publicationUrl": "https://bilmuh.gtu.edu.tr/~dgozupek/Gozupek_SoftCOM15.pdf"
       },
       {
         "title": "A survey on energy efficiency in software defined networks",
         "type": "Review article",
         "venue": "Computer Networks · 2017",
-        "url": "https://doi.org/10.1016/j.comnet.2016.12.012"
+        "url": "https://doi.org/10.1016/j.comnet.2016.12.012",
+        "publicationUrl": "https://bilmuh.gtu.edu.tr/~dgozupek/Gozupek_COMNET17_Survey.pdf"
       }
     ],
     "sources": [
@@ -864,7 +944,8 @@
         "title": "Channel Switching Cost-Aware Resource Allocation for Multi-hop Cognitive Radio Networks with a Single Transceiver",
         "type": "Conference paper",
         "venue": "ADHOCNETS 2014",
-        "url": "https://doi.org/10.1007/978-3-319-13329-4_14"
+        "url": "https://doi.org/10.1007/978-3-319-13329-4_14",
+        "publicationUrl": "https://bilmuh.gtu.edu.tr/~dgozupek/Gozupek_ADHOCNETS14.pdf"
       }
     ],
     "sources": [

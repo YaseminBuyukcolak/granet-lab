@@ -226,7 +226,9 @@
         "type": {
           "en": "Preprint",
           "tr": "Ön baskı"
-        }
+        },
+        "authors": "Didem Gözüpek, Piotr Lange, Joanna Raczek",
+        "topic": "Graph theory"
       },
       {
         "title": "Optimization of Shelter Placement in Post-Disaster Management",
@@ -236,7 +238,9 @@
         "type": {
           "en": "Extended conference abstract",
           "tr": "Genişletilmiş konferans özeti"
-        }
+        },
+        "authors": "Mehmet Melikşah Çalışkan, Cemal Bolat, Didem Gözüpek",
+        "topic": "Other optimization"
       },
       {
         "title": "S-packing chromatic critical paths and cycles",
@@ -246,7 +250,9 @@
         "type": {
           "en": "Accepted manuscript",
           "tr": "Yayıma kabul edilen çalışma"
-        }
+        },
+        "authors": "Gülnaz Boruzanlı Ekinci, Csilla Bujtás, Didem Gözüpek, Aslıhan Gür",
+        "topic": "Graph theory"
       },
       {
         "title": "S-packing chromatic critical graphs",
@@ -256,7 +262,9 @@
         "type": {
           "en": "Journal article",
           "tr": "Dergi makalesi"
-        }
+        },
+        "authors": "G. Boruzanlı-Ekinci, C. Bujtas, D. Gözüpek, S. Klavzar",
+        "topic": "Graph theory"
       },
       {
         "title": "On the Packing Coloring Gap of Graphs",
@@ -266,7 +274,9 @@
         "type": {
           "en": "Preprint",
           "tr": "Ön baskı"
-        }
+        },
+        "authors": "Batoul Tarhini, Didem Gözüpek",
+        "topic": "Graph theory"
       },
       {
         "title": "Packing chromatic critical graphs with radius at most 2",
@@ -276,7 +286,9 @@
         "type": {
           "en": "Preprint",
           "tr": "Ön baskı"
-        }
+        },
+        "authors": "Aslıhan Gür, Didem Gözüpek, Hadi Alizadeh",
+        "topic": "Graph theory"
       },
       {
         "title": "Grundy packing coloring of graphs",
@@ -286,7 +298,9 @@
         "type": {
           "en": "Journal article",
           "tr": "Dergi makalesi"
-        }
+        },
+        "authors": "D. Gözüpek, I. Peterin",
+        "topic": "Graph theory"
       },
       {
         "title": "Well-indumatched Pseudoforests",
@@ -296,7 +310,9 @@
         "type": {
           "en": "Journal article",
           "tr": "Dergi makalesi"
-        }
+        },
+        "authors": "Y. Büyükçolak, D. Gözüpek, S. Özkan",
+        "topic": "Graph theory"
       },
       {
         "title": "Packing coloring of graphs with long paths",
@@ -306,7 +322,9 @@
         "type": {
           "en": "Preprint",
           "tr": "Ön baskı"
-        }
+        },
+        "authors": "Hanna Furmańczyk, Didem Gözüpek, Sibel Özkan",
+        "topic": "Graph theory"
       },
       {
         "title": "Paketleme Renklendirmesi ve Kenar-Kritik Çizgeler",
@@ -316,7 +334,9 @@
         "type": {
           "en": "Conference abstract",
           "tr": "Konferans özeti"
-        }
+        },
+        "authors": "Aslıhan Gür, Didem Gözüpek, Hadi Alizadeh",
+        "topic": "Graph theory"
       },
       {
         "title": "Triangle-free equimatchable graphs",
@@ -326,7 +346,9 @@
         "type": {
           "en": "Invited talk abstract",
           "tr": "Davetli konuşma özeti"
-        }
+        },
+        "authors": "Didem Gözüpek",
+        "topic": "Graph theory"
       },
       {
         "title": "Equimatchable bipartite graphs",
@@ -336,7 +358,9 @@
         "type": {
           "en": "Journal article",
           "tr": "Dergi makalesi"
-        }
+        },
+        "authors": "Y. Büyükçolak, D. Gözüpek, S. Özkan",
+        "topic": "Graph theory"
       },
       {
         "title": "Paired domination versus domination and packing number in graphs",
@@ -346,7 +370,9 @@
         "type": {
           "en": "Journal article",
           "tr": "Dergi makalesi"
-        }
+        },
+        "authors": "Magda Dettlaff, Didem Gözüpek, Joanna Raczek",
+        "topic": "Graph theory"
       },
       {
         "title": "Triangle-free equimatchable graphs",
@@ -356,7 +382,9 @@
         "type": {
           "en": "Journal article",
           "tr": "Dergi makalesi"
-        }
+        },
+        "authors": "Yasemin Büyükçolak, Sibel Özkan, Didem Gözüpek",
+        "topic": "Graph theory"
       },
       {
         "title": "(C₃, C₄, C₅, C₇)-free almost well-dominated graphs",
@@ -366,7 +394,9 @@
         "type": {
           "en": "Journal article",
           "tr": "Dergi makalesi"
-        }
+        },
+        "authors": "Hadi Alizadeh, Didem Gözüpek, Gülnaz Boruzanlı Ekinci",
+        "topic": "Graph theory"
       },
       {
         "title": "Well-Indumatched Pseudoforests",
@@ -376,7 +406,9 @@
         "type": {
           "en": "Conference abstract",
           "tr": "Konferans özeti"
-        }
+        },
+        "authors": "Yasemin Büyükçolak, Didem Gözüpek, Sibel Özkan",
+        "topic": "Graph theory"
       },
       {
         "title": "Upper paired domination versus upper domination",
@@ -386,7 +418,9 @@
         "type": {
           "en": "Journal article",
           "tr": "Dergi makalesi"
-        }
+        },
+        "authors": "Hadi Alizadeh, Didem Gözüpek",
+        "topic": "Graph theory"
       },
       {
         "title": "On graphs all of whose total dominating sequences have the same length",
@@ -396,7 +430,9 @@
         "type": {
           "en": "Journal article",
           "tr": "Dergi makalesi"
-        }
+        },
+        "authors": "Selim Bahadır, Didem Gözüpek, Oğuz Doğan",
+        "topic": "Graph theory"
       },
       {
         "title": "Well-totally-dominated graphs",
@@ -406,7 +442,9 @@
         "type": {
           "en": "Journal article",
           "tr": "Dergi makalesi"
-        }
+        },
+        "authors": "S. Bahadır, T. Ekim, D. Gözüpek",
+        "topic": "Graph theory"
       },
       {
         "title": "Minimum Reload Cost Graph Factors",
@@ -416,7 +454,9 @@
         "type": {
           "en": "Journal article",
           "tr": "Dergi makalesi"
-        }
+        },
+        "authors": "J. Baste, D. Gözüpek, M. Shalom, D.M. Thilikos",
+        "topic": "Graph theory"
       },
       {
         "title": "Almost well-dominated bipartite graphs with minimum degree at least two",
@@ -426,7 +466,9 @@
         "type": {
           "en": "Journal article",
           "tr": "Dergi makalesi"
-        }
+        },
+        "authors": "Hadi Alizadeh, Didem Gözüpek",
+        "topic": "Graph theory"
       },
       {
         "title": "Signalling cost-aware routing for green networks",
@@ -436,7 +478,9 @@
         "type": {
           "en": "Journal article",
           "tr": "Dergi makalesi"
-        }
+        },
+        "authors": "H. Alizadeh, D. Gözüpek",
+        "topic": "Network optimization"
       },
       {
         "title": "Mind the independence gap",
@@ -446,7 +490,9 @@
         "type": {
           "en": "Journal article",
           "tr": "Dergi makalesi"
-        }
+        },
+        "authors": "Tınaz Ekim, Didem Gözüpek, Ademir Hujdurović, Martin Milanič",
+        "topic": "Graph theory"
       },
       {
         "title": "Parameterized complexity of finding a spanning tree with minimum reload cost diameter",
@@ -456,7 +502,9 @@
         "type": {
           "en": "Journal article",
           "tr": "Dergi makalesi"
-        }
+        },
+        "authors": "Julien Baste, Didem Gözüpek, Christophe Paul, Ignasi Sau, Mordechai Shalom, Dimitrios M. Thilikos",
+        "topic": "Graph theory"
       },
       {
         "title": "Switching Cost-Aware Joint Frequency Assignment and Scheduling for Industrial Cognitive Radio Networks",
@@ -466,7 +514,9 @@
         "type": {
           "en": "Journal article",
           "tr": "Dergi makalesi"
-        }
+        },
+        "authors": "S. Demirci, D. Gözüpek",
+        "topic": "Network optimization"
       },
       {
         "title": "Edge-critical equimatchable bipartite graphs",
@@ -476,7 +526,9 @@
         "type": {
           "en": "Conference paper",
           "tr": "Konferans bildirisi"
-        }
+        },
+        "authors": "Yasemin Büyükçolak, Didem Gözüpek, Sibel Özkan",
+        "topic": "Graph theory"
       },
       {
         "title": "Energy-fair and flexible bandwidth-based routing in multi-domain green networks",
@@ -486,7 +538,9 @@
         "type": {
           "en": "Journal article",
           "tr": "Dergi makalesi"
-        }
+        },
+        "authors": "Uğur Odabaşı, Hadi Alizadeh, Didem Gözüpek",
+        "topic": "Network optimization"
       },
       {
         "title": "Minimum reload cost cycle cover in complete graphs",
@@ -496,7 +550,9 @@
         "type": {
           "en": "Journal article",
           "tr": "Dergi makalesi"
-        }
+        },
+        "authors": "Y. Büyükçolak, D. Gözüpek, S. Özkan",
+        "topic": "Network optimization"
       },
       {
         "title": "Energy efficient virtual network embedding for federated software-defined networks",
@@ -506,7 +562,9 @@
         "type": {
           "en": "Journal article",
           "tr": "Dergi makalesi"
-        }
+        },
+        "authors": "M.H. Dahir, H. Alizadeh, D. Gözüpek",
+        "topic": "Network optimization"
       },
       {
         "title": "Complexity of edge coloring with minimum reload/changeover costs",
@@ -516,7 +574,9 @@
         "type": {
           "en": "Journal article",
           "tr": "Dergi makalesi"
-        }
+        },
+        "authors": "D. Gözüpek, M. Shalom",
+        "topic": "Graph theory"
       },
       {
         "title": "On one extension of Dirac's theorem on Hamiltonicity",
@@ -526,7 +586,9 @@
         "type": {
           "en": "Journal article",
           "tr": "Dergi makalesi"
-        }
+        },
+        "authors": "Yasemin Büyükçolak, Didem Gözüpek, Sibel Özkan, Mordechai Shalom",
+        "topic": "Graph theory"
       },
       {
         "title": "Minimum reload cost graph factors",
@@ -536,7 +598,9 @@
         "type": {
           "en": "Conference paper",
           "tr": "Konferans bildirisi"
-        }
+        },
+        "authors": "Julien Baste, Didem Gözüpek, Mordechai Shalom, Dimitrios M. Thilikos",
+        "topic": "Graph theory"
       },
       {
         "title": "Joint optimization of cash management and routing for new-generation automated teller machine networks",
@@ -546,7 +610,9 @@
         "type": {
           "en": "Journal article",
           "tr": "Dergi makalesi"
-        }
+        },
+        "authors": "Şeyma Batı, Didem Gözüpek",
+        "topic": "Network optimization"
       },
       {
         "title": "On almost well-covered graphs of girth at least 6",
@@ -556,7 +622,9 @@
         "type": {
           "en": "Journal article",
           "tr": "Dergi makalesi"
-        }
+        },
+        "authors": "T. Ekim, D. Gözüpek, A. Hujdurovic, M. Milanic",
+        "topic": "Graph theory"
       },
       {
         "title": "Equimatchable claw-free graphs",
@@ -566,7 +634,9 @@
         "type": {
           "en": "Journal article",
           "tr": "Dergi makalesi"
-        }
+        },
+        "authors": "S. Akbari, H. Alizadeh, T. Ekim, D. Gözüpek, M. Shalom",
+        "topic": "Graph theory"
       },
       {
         "title": "On a class of graphs with large total domination number",
@@ -576,7 +646,9 @@
         "type": {
           "en": "Journal article",
           "tr": "Dergi makalesi"
-        }
+        },
+        "authors": "S. Bahadır, D. Gözüpek",
+        "topic": "Graph theory"
       },
       {
         "title": "Characterizations of minimal dominating sets and the well-dominated property in lexicographic product graphs",
@@ -586,7 +658,9 @@
         "type": {
           "en": "Journal article",
           "tr": "Dergi makalesi"
-        }
+        },
+        "authors": "D. Gözüpek, A. Hujdurovic, M. Milanic",
+        "topic": "Graph theory"
       },
       {
         "title": "Parameterized complexity of the MINCCA problem on graphs of bounded decomposability",
@@ -596,7 +670,9 @@
         "type": {
           "en": "Journal article",
           "tr": "Dergi makalesi"
-        }
+        },
+        "authors": "D. Gözüpek, S. Özkan, C. Paul, I. Sau, M. Shalom",
+        "topic": "Graph theory"
       },
       {
         "title": "On matching extendability of lexicographic products",
@@ -606,7 +682,9 @@
         "type": {
           "en": "Journal article",
           "tr": "Dergi makalesi"
-        }
+        },
+        "authors": "N. Chiarelli, C. Dibek, T. Ekim, D. Gözüpek, S. Miklavic",
+        "topic": "Graph theory"
       },
       {
         "title": "A survey on energy efficiency in software defined networks",
@@ -616,7 +694,9 @@
         "type": {
           "en": "Journal article",
           "tr": "Dergi makalesi"
-        }
+        },
+        "authors": "M.F. Tüysüz, Z.K. Ankaralı, D. Gözüpek",
+        "topic": "Network optimization"
       },
       {
         "title": "Secure virtual network embedding with flexible bandwidth-based revenue maximization",
@@ -626,7 +706,9 @@
         "type": {
           "en": "Journal article",
           "tr": "Dergi makalesi"
-        }
+        },
+        "authors": "C. Beşiktaş, D. Gözüpek, A. Ulaş, E. Lokman",
+        "topic": "Network optimization"
       },
       {
         "title": "Parameterized complexity of finding a spanning tree with minimum reload cost diameter",
@@ -636,7 +718,9 @@
         "type": {
           "en": "Conference paper",
           "tr": "Konferans bildirisi"
-        }
+        },
+        "authors": "Julien Baste, Didem Gözüpek, Christophe Paul, Ignasi Sau, Mordechai Shalom, Dimitrios M. Thilikos",
+        "topic": "Graph theory"
       },
       {
         "title": "Equimatchable graphs are C₂ₖ₊₁-free for k ≥ 4",
@@ -646,7 +730,9 @@
         "type": {
           "en": "Journal article",
           "tr": "Dergi makalesi"
-        }
+        },
+        "authors": "C. Dibek, T. Ekim, D. Gözüpek, M. Shalom",
+        "topic": "Graph theory"
       },
       {
         "title": "Constructing minimum changeover cost arborescences in bounded treewidth graphs",
@@ -656,7 +742,9 @@
         "type": {
           "en": "Journal article",
           "tr": "Dergi makalesi"
-        }
+        },
+        "authors": "D. Gözüpek, H. Shachnai, M. Shalom, S. Zaks",
+        "topic": "Graph theory"
       },
       {
         "title": "Parameterized complexity of the MINCCA problem on graphs of bounded decomposability",
@@ -666,7 +754,9 @@
         "type": {
           "en": "Conference paper",
           "tr": "Konferans bildirisi"
-        }
+        },
+        "authors": "D. Gözüpek, S. Özkan, C. Paul, I. Sau, M. Shalom",
+        "topic": "Graph theory"
       },
       {
         "title": "Flexible bandwidth-based virtual network embedding",
@@ -676,7 +766,9 @@
         "type": {
           "en": "Conference paper",
           "tr": "Konferans bildirisi"
-        }
+        },
+        "authors": "C. Beşiktaş, D. Gözüpek, A. Ulaş, E. Lokman, Ö. Özyurt, K. Ulusoy",
+        "topic": "Network optimization"
       },
       {
         "title": "Joint overlay routing and relay assignment for green networks",
@@ -686,7 +778,9 @@
         "type": {
           "en": "Journal article",
           "tr": "Dergi makalesi"
-        }
+        },
+        "authors": "F. Ekici, D. Gözüpek",
+        "topic": "Network optimization"
       },
       {
         "title": "A graph-theoretic approach to scheduling in cognitive radio networks",
@@ -696,7 +790,9 @@
         "type": {
           "en": "Journal article",
           "tr": "Dergi makalesi"
-        }
+        },
+        "authors": "D. Gözüpek, M. Shalom, F. Alagöz",
+        "topic": "Network optimization"
       },
       {
         "title": "Energy-fair routing in multi-domain green networks",
@@ -706,7 +802,9 @@
         "type": {
           "en": "Conference paper",
           "tr": "Konferans bildirisi"
-        }
+        },
+        "authors": "N.T. Altan Akin, D. Gözüpek",
+        "topic": "Network optimization"
       },
       {
         "title": "Minimizing signaling cost in green routing for software defined networks",
@@ -716,7 +814,9 @@
         "type": {
           "en": "Conference paper",
           "tr": "Konferans bildirisi"
-        }
+        },
+        "authors": "H. Alizadeh, D. Gözüpek, S. Buhari, A. Yayimli",
+        "topic": "Network optimization"
       },
       {
         "title": "Edge coloring with minimum reload/changeover costs",
@@ -726,7 +826,9 @@
         "type": {
           "en": "Conference abstract",
           "tr": "Konferans özeti"
-        }
+        },
+        "authors": "D. Gözüpek, M. Shalom",
+        "topic": "Graph theory"
       },
       {
         "title": "Equimatchable graphs are C₂ₖ₊₁-free for k ≥ 4",
@@ -736,7 +838,9 @@
         "type": {
           "en": "Extended conference abstract",
           "tr": "Genişletilmiş konferans özeti"
-        }
+        },
+        "authors": "C. Dibek, T. Ekim, D. Gözüpek, M. Shalom",
+        "topic": "Graph theory"
       },
       {
         "title": "Constructing minimum changeover cost arborescences in bounded treewidth graphs",
@@ -746,7 +850,9 @@
         "type": {
           "en": "Extended conference abstract",
           "tr": "Genişletilmiş konferans özeti"
-        }
+        },
+        "authors": "D. Gözüpek, H. Shachnai, M. Shalom, S. Zaks",
+        "topic": "Graph theory"
       },
       {
         "title": "Edge coloring with minimum reload/changeover costs",
@@ -756,7 +862,9 @@
         "type": {
           "en": "Extended conference abstract",
           "tr": "Genişletilmiş konferans özeti"
-        }
+        },
+        "authors": "D. Gözüpek, M. Shalom",
+        "topic": "Graph theory"
       },
       {
         "title": "Extension of Dirac theorem on Hamiltonicity",
@@ -766,7 +874,9 @@
         "type": {
           "en": "Extended conference abstract",
           "tr": "Genişletilmiş konferans özeti"
-        }
+        },
+        "authors": "Y. Büyükçolak, D. Gözüpek, S. Özkan",
+        "topic": "Graph theory"
       },
       {
         "title": "On the complexity of constructing minimum changeover cost arborescences",
@@ -776,7 +886,9 @@
         "type": {
           "en": "Journal article",
           "tr": "Dergi makalesi"
-        }
+        },
+        "authors": "D. Gözüpek, M. Shalom, A. Voloshin, S. Zaks",
+        "topic": "Graph theory"
       },
       {
         "title": "Channel switching cost-aware resource allocation for multi-hop cognitive radio networks with a single transceiver",
@@ -786,7 +898,9 @@
         "type": {
           "en": "Conference paper",
           "tr": "Konferans bildirisi"
-        }
+        },
+        "authors": "M. Çamurli, D. Gözüpek",
+        "topic": "Network optimization"
       },
       {
         "title": "A spectrum switching delay-aware scheduling algorithm for centralized cognitive radio networks",
@@ -796,7 +910,9 @@
         "type": {
           "en": "Journal article",
           "tr": "Dergi makalesi"
-        }
+        },
+        "authors": "D. Gözüpek, S. Buhari, F. Alagöz",
+        "topic": "Network optimization"
       },
       {
         "title": "A survey on the energy efficiency of vertical handover mechanisms",
@@ -806,7 +922,9 @@
         "type": {
           "en": "Conference paper",
           "tr": "Konferans bildirisi"
-        }
+        },
+        "authors": "M.R. Çelenlioğlu, D. Gözüpek, H.A. Mantar",
+        "topic": "Network optimization"
       },
       {
         "title": "A fair scheduling model for centralized cognitive radio networks",
@@ -816,7 +934,9 @@
         "type": {
           "en": "Preprint",
           "tr": "Ön baskı"
-        }
+        },
+        "authors": "D. Gözüpek, F. Alagöz",
+        "topic": "Network optimization"
       },
       {
         "title": "Throughput satisfaction-based scheduling for centralized cognitive radio networks",
@@ -826,7 +946,9 @@
         "type": {
           "en": "Journal article",
           "tr": "Dergi makalesi"
-        }
+        },
+        "authors": "D. Gözüpek, B. Eraslan, F. Alagöz",
+        "topic": "Network optimization"
       },
       {
         "title": "On the complexity of constructing minimum reload cost path-trees",
@@ -836,7 +958,9 @@
         "type": {
           "en": "Conference short paper",
           "tr": "Kısa konferans bildirisi"
-        }
+        },
+        "authors": "D. Gözüpek, M. Shalom, A. Voloshin, S. Zaks",
+        "topic": "Graph theory"
       },
       {
         "title": "A scheduling model for centralized cognitive radio networks",
@@ -846,7 +970,9 @@
         "type": {
           "en": "PhD dissertation",
           "tr": "Doktora tezi"
-        }
+        },
+        "authors": "Didem Gözüpek",
+        "topic": "Network optimization"
       },
       {
         "title": "An auction theory based algorithm for throughput maximizing scheduling in centralized cognitive radio networks",
@@ -856,7 +982,9 @@
         "type": {
           "en": "Journal article",
           "tr": "Dergi makalesi"
-        }
+        },
+        "authors": "B. Eraslan, D. Gözüpek, F. Alagöz",
+        "topic": "Network optimization"
       },
       {
         "title": "Genetic algorithm-based scheduling in cognitive radio networks under interference temperature constraints",
@@ -866,7 +994,9 @@
         "type": {
           "en": "Journal article",
           "tr": "Dergi makalesi"
-        }
+        },
+        "authors": "D. Gözüpek, F. Alagöz",
+        "topic": "Network optimization"
       },
       {
         "title": "An opportunistic pervasive networking paradigm: Multi-hop cognitive radio networks",
@@ -876,7 +1006,9 @@
         "type": {
           "en": "Book chapter",
           "tr": "Kitap bölümü"
-        }
+        },
+        "authors": "D. Gözüpek, F. Alagöz",
+        "topic": "Network optimization"
       },
       {
         "title": "An interference aware throughput maximizing scheduler for centralized cognitive radio networks",
@@ -886,7 +1018,9 @@
         "type": {
           "en": "Conference paper",
           "tr": "Konferans bildirisi"
-        }
+        },
+        "authors": "D. Gözüpek, F. Alagöz",
+        "topic": "Network optimization"
       },
       {
         "title": "Throughput and delay optimal scheduling in cognitive radio networks under interference temperature constraints",
@@ -896,7 +1030,9 @@
         "type": {
           "en": "Journal article",
           "tr": "Dergi makalesi"
-        }
+        },
+        "authors": "D. Gözüpek, F. Alagöz",
+        "topic": "Network optimization"
       },
       {
         "title": "Channel assignment problem in cellular networks: A reactive tabu search approach",
@@ -906,7 +1042,9 @@
         "type": {
           "en": "Conference paper",
           "tr": "Konferans bildirisi"
-        }
+        },
+        "authors": "D. Gözüpek, G. Genç, C. Ersoy",
+        "topic": "Network optimization"
       },
       {
         "title": "A novel handover protocol to prevent hidden node problem in satellite assisted cognitive radio networks",
@@ -916,7 +1054,9 @@
         "type": {
           "en": "Conference paper",
           "tr": "Konferans bildirisi"
-        }
+        },
+        "authors": "D. Gözüpek, S. Bayhan, F. Alagöz",
+        "topic": "Network optimization"
       },
       {
         "title": "Service concentration node in IMS",
@@ -926,7 +1066,9 @@
         "type": {
           "en": "Conference paper",
           "tr": "Konferans bildirisi"
-        }
+        },
+        "authors": "D. Gözüpek, A. Sever",
+        "topic": "Network optimization"
       },
       {
         "title": "Enhancing quality of service provisioning in wireless ad hoc networks using service vector paradigm",
@@ -936,7 +1078,9 @@
         "type": {
           "en": "Journal article",
           "tr": "Dergi makalesi"
-        }
+        },
+        "authors": "Didem Gozupek, Symeon Papavassiliou, Nirwan Ansari",
+        "topic": "Network optimization"
       },
       {
         "title": "A power efficient qos provisioning architecture for wireless ad hoc networks",
@@ -946,7 +1090,9 @@
         "type": {
           "en": "Conference paper",
           "tr": "Konferans bildirisi"
-        }
+        },
+        "authors": "D. Gözüpek, S. Papavassiliou, N. Ansari, J. Yang",
+        "topic": "Network optimization"
       },
       {
         "title": "A cross-layer architecture for end-to-end qos provisioning in wireless ad hoc networks",
@@ -956,7 +1102,9 @@
         "type": {
           "en": "Conference paper",
           "tr": "Konferans bildirisi"
-        }
+        },
+        "authors": "D. Gözüpek, S. Papavassiliou, N. Ansari",
+        "topic": "Network optimization"
       },
       {
         "title": "Enhancing end-to-end quality of service provisioning in wireless ad hoc networks using service vectors",
@@ -966,7 +1114,9 @@
         "type": {
           "en": "Master’s thesis",
           "tr": "Yüksek lisans tezi"
-        }
+        },
+        "authors": "Didem Gozupek",
+        "topic": "Network optimization"
       }
     ]
   },
@@ -977,8 +1127,8 @@
       "tr": "Dr. Yasemin Büyükçolak"
     },
     "role": {
-      "en": "Research collaborator · GRANET alumna",
-      "tr": "Araştırma iş birlikçisi · GRANET mezunu"
+      "en": "Research collaborator",
+      "tr": "Araştırma iş birlikçisi"
     },
     "affiliation": {
       "en": "Department of Mathematics, Gebze Technical University",
@@ -1035,6 +1185,13 @@
           "tr": "DBLP yayın listesi"
         },
         "url": "https://dblp.dagstuhl.de/pid/182/2240.html"
+      },
+      {
+        "label": {
+          "en": "Personal academic website",
+          "tr": "Kişisel akademik web sitesi"
+        },
+        "url": null
       }
     ],
     "projects": [
@@ -1141,7 +1298,9 @@
             },
             "url": "https://bilmuh.gtu.edu.tr/~dgozupek/wgt2025/AbstractBooklet-WGT-2025.pdf#page=7"
           }
-        ]
+        ],
+        "authors": "Yasemin Büyükçolak, Fatih Yetgin",
+        "topic": "Graph theory"
       },
       {
         "title": "Properly Colored Hamiltonian Paths in 2-Edge-Colored Complete Bipartite Graphs",
@@ -1160,7 +1319,9 @@
             },
             "url": "https://drive.google.com/file/d/1CeKrn6SpfCN8onKMkfjxlCjOeefc1-x_/view?usp=sharing#page=322"
           }
-        ]
+        ],
+        "authors": "Yasemin Büyükçolak",
+        "topic": "Graph theory"
       },
       {
         "title": "Girth Bounds for Well-ve-Covered Graphs",
@@ -1170,7 +1331,9 @@
         "type": {
           "en": "Preprint",
           "tr": "Ön baskı"
-        }
+        },
+        "authors": "Yasemin Büyükçolak, Kirsti Kuenzel",
+        "topic": "Graph theory"
       },
       {
         "title": "K₁,₂-Isolation in Triangle-Free Cubic Graphs",
@@ -1180,7 +1343,9 @@
         "type": {
           "en": "Preprint",
           "tr": "Ön baskı"
-        }
+        },
+        "authors": "Yasemin Büyükçolak, Fatih Yetgin",
+        "topic": "Graph theory"
       },
       {
         "title": "Properly Colored Hamiltonian Paths in Edge-Colored Complete Bipartite Graphs",
@@ -1190,7 +1355,9 @@
         "type": {
           "en": "Preprint",
           "tr": "Ön baskı"
-        }
+        },
+        "authors": "Yasemin Büyükçolak, Fatih Yetgin",
+        "topic": "Graph theory"
       },
       {
         "title": "Well-VE-Dominated Graphs",
@@ -1200,7 +1367,9 @@
         "type": {
           "en": "Preprint",
           "tr": "Ön baskı"
-        }
+        },
+        "authors": "Yasemin Büyükçolak",
+        "topic": "Graph theory"
       },
       {
         "title": "Linear time algorithm for the vertex-edge domination problem in convex bipartite graphs",
@@ -1210,7 +1379,9 @@
         "type": {
           "en": "Journal article",
           "tr": "Dergi makalesi"
-        }
+        },
+        "authors": "Yasemin Büyükçolak",
+        "topic": "Graph theory"
       },
       {
         "title": "Well-indumatched pseudoforests",
@@ -1229,7 +1400,9 @@
             },
             "url": "https://web.archive.org/web/20221208102332id_/https://scale.gtu.edu.tr/files/aca_book.pdf#page=99"
           }
-        ]
+        ],
+        "authors": "Yasemin Büyükçolak, Didem Gözüpek, Sibel Özkan",
+        "topic": "Graph theory"
       },
       {
         "title": "Equimatchable bipartite graphs",
@@ -1248,7 +1421,9 @@
             },
             "url": "https://doi.org/10.1007/978-3-030-43120-4_21"
           }
-        ]
+        ],
+        "authors": "Yasemin Büyükçolak, Didem Gözüpek, Sibel Özkan",
+        "topic": "Graph theory"
       },
       {
         "title": "Triangle-free equimatchable graphs",
@@ -1267,7 +1442,9 @@
             },
             "url": "https://arxiv.org/abs/1807.09520"
           }
-        ]
+        ],
+        "authors": "Yasemin Büyükçolak, Sibel Özkan, Didem Gözüpek",
+        "topic": "Graph theory"
       },
       {
         "title": "On equimatchable graphs and well-indumatched graphs",
@@ -1277,7 +1454,9 @@
           "en": "Doctoral dissertation",
           "tr": "Doktora tezi"
         },
-        "url": "https://acikerisim.gtu.edu.tr/items/24b5d5d2-4d67-472e-b9a7-484278aedf9d"
+        "url": "https://acikerisim.gtu.edu.tr/items/24b5d5d2-4d67-472e-b9a7-484278aedf9d",
+        "authors": "Yasemin Büyükçolak",
+        "topic": "Graph theory"
       },
       {
         "title": "Minimum reload cost cycle cover in complete graphs",
@@ -1303,7 +1482,9 @@
             },
             "url": "https://aperta.ulakbim.gov.tr/records/112038"
           }
-        ]
+        ],
+        "authors": "Yasemin Büyükçolak, Didem Gözüpek, Sibel Özkan",
+        "topic": "Network optimization"
       },
       {
         "title": "On one extension of Dirac's theorem on Hamiltonicity",
@@ -1329,7 +1510,9 @@
             },
             "url": "https://arxiv.org/abs/1606.03687"
           }
-        ]
+        ],
+        "authors": "Yasemin Büyükçolak, Didem Gözüpek, Sibel Özkan, Mordechai Shalom",
+        "topic": "Graph theory"
       },
       {
         "title": "Canonical induction for trivial source rings",
@@ -1339,7 +1522,9 @@
           "en": "Master’s thesis",
           "tr": "Yüksek lisans tezi"
         },
-        "url": "https://repository.bilkent.edu.tr/items/65625116-ea0e-4431-8ea8-89fa3e67e23b"
+        "url": "https://repository.bilkent.edu.tr/items/65625116-ea0e-4431-8ea8-89fa3e67e23b",
+        "authors": "Yasemin Büyükçolak",
+        "topic": "Algebra"
       }
     ]
   },
@@ -1387,8 +1572,8 @@
     "external": [
       {
         "label": {
-          "en": "GTU academic profile",
-          "tr": "GTÜ akademik profili"
+          "en": "Personal academic page · GTU",
+          "tr": "Kişisel akademik sayfa · GTÜ"
         },
         "url": {
           "en": "https://www.gtu.edu.tr/en/personel/573/172192003/display.aspx",
@@ -1444,7 +1629,9 @@
         "type": {
           "en": "Journal article",
           "tr": "Dergi makalesi"
-        }
+        },
+        "authors": "Yasemin Büyükçolak, Fatih Yetgin",
+        "topic": "Graph theory"
       },
       {
         "title": "K₁,₂-Isolation in Triangle-Free Cubic Graphs",
@@ -1454,7 +1641,9 @@
         "type": {
           "en": "Preprint",
           "tr": "Ön baskı"
-        }
+        },
+        "authors": "Yasemin Büyükçolak, Fatih Yetgin",
+        "topic": "Graph theory"
       },
       {
         "title": "Properly Colored Hamiltonian Paths in Edge-Colored Complete Bipartite Graphs",
@@ -1464,7 +1653,9 @@
         "type": {
           "en": "Preprint",
           "tr": "Ön baskı"
-        }
+        },
+        "authors": "Yasemin Büyükçolak, Fatih Yetgin",
+        "topic": "Graph theory"
       },
       {
         "title": "On the Directed Hamilton-Waterloo Problem with Two Cycle Sizes",
@@ -1474,7 +1665,9 @@
         "type": {
           "en": "Journal article",
           "tr": "Dergi makalesi"
-        }
+        },
+        "authors": "Fatih Yetgin, Uğur Odabaşı, Sibel Özkan",
+        "topic": "Graph theory"
       },
       {
         "title": "The Directed Uniform Hamilton-Waterloo Problem Involving Even Cycle Sizes",
@@ -1484,7 +1677,9 @@
         "type": {
           "en": "Journal article",
           "tr": "Dergi makalesi"
-        }
+        },
+        "authors": "Fatih Yetgin, Uğur Odabaşı, Sibel Özkan",
+        "topic": "Graph theory"
       },
       {
         "title": "Kenar Renkli İki Parçalı Tam Çizgelerde Bazı Özel Koşullar Altında Düzgün Renklendirilmiş Hamilton Yolu Bulma",
@@ -1494,7 +1689,9 @@
           "en": "Conference abstract",
           "tr": "Bildiri özeti"
         },
-        "url": "https://www.ums2025.org/docs/ums2025_kitap.pdf#page=76"
+        "url": "https://www.ums2025.org/docs/ums2025_kitap.pdf#page=76",
+        "authors": "Fatih Yetgin, Yasemin Büyükçolak",
+        "topic": "Graph theory"
       },
       {
         "title": "Farklı Uzunlukta Döngüler İçin Yönlü Hamilton-Waterloo Problemi",
@@ -1504,7 +1701,9 @@
           "en": "Conference abstract",
           "tr": "Bildiri özeti"
         },
-        "url": "https://ums2024.amasya.edu.tr/event/2/attachments/347/428/36_ums_2024_ozet_kitapcigi.pdf#page=133"
+        "url": "https://ums2024.amasya.edu.tr/event/2/attachments/347/428/36_ums_2024_ozet_kitapcigi.pdf#page=133",
+        "authors": "Fatih Yetgin",
+        "topic": "Graph theory"
       },
       {
         "title": "On Some Cases of the Directed Uniform Hamilton-Waterloo Problem",
@@ -1514,7 +1713,9 @@
           "en": "Conference abstract",
           "tr": "Bildiri özeti"
         },
-        "url": "https://gestioneventos.us.es/codesco24/participants#:~:text=Fatih%20Yetgin"
+        "url": "https://gestioneventos.us.es/codesco24/participants#:~:text=Fatih%20Yetgin",
+        "authors": "Fatih Yetgin",
+        "topic": "Graph theory"
       },
       {
         "title": "On the Directed Hamilton-Waterloo Problem with Two Cycle Sizes",
@@ -1524,7 +1725,9 @@
           "en": "Doctoral dissertation",
           "tr": "Doktora tezi"
         },
-        "url": "https://www.gtu.edu.tr/fileman/Files/UserFiles/fbe/tez%20savunmalar_2024/MATEMAT%C4%B0K%20ANAB%C4%B0L%C4%B0M%20DALI.pdf#page=1"
+        "url": "https://www.gtu.edu.tr/fileman/Files/UserFiles/fbe/tez%20savunmalar_2024/MATEMAT%C4%B0K%20ANAB%C4%B0L%C4%B0M%20DALI.pdf#page=1",
+        "authors": "Fatih Yetgin",
+        "topic": "Graph theory"
       },
       {
         "title": "On the Directed Hamilton-Waterloo Problem",
@@ -1534,7 +1737,9 @@
           "en": "Conference abstract",
           "tr": "Bildiri özeti"
         },
-        "url": "https://bilmuh.gtu.edu.tr/~dgozupek/wgt2023/Program-WGT-2023.pdf#page=1"
+        "url": "https://bilmuh.gtu.edu.tr/~dgozupek/wgt2023/Program-WGT-2023.pdf#page=1",
+        "authors": "Fatih Yetgin, Uğur Odabaşı, Sibel Özkan",
+        "topic": "Graph theory"
       },
       {
         "title": "Yönlü Döngü Faktör Ayrışım Problemleri",
@@ -1544,7 +1749,9 @@
           "en": "Conference abstract",
           "tr": "Bildiri özeti"
         },
-        "url": "https://math.deu.edu.tr/wp-content/uploads/2022/10/UMS34-Abstract-Book.pdf#page=41"
+        "url": "https://math.deu.edu.tr/wp-content/uploads/2022/10/UMS34-Abstract-Book.pdf#page=41",
+        "authors": "Fatih Yetgin, Uğur Odabaşı, Sibel Özkan",
+        "topic": "Analysis"
       },
       {
         "title": "On the Directed Hamilton-Waterloo Problem with Uniform Cycle Sizes",
@@ -1554,7 +1761,9 @@
           "en": "Conference abstract",
           "tr": "Bildiri özeti"
         },
-        "url": "https://web.archive.org/web/20221208102332id_/https://scale.gtu.edu.tr/files/aca_book.pdf#page=101"
+        "url": "https://web.archive.org/web/20221208102332id_/https://scale.gtu.edu.tr/files/aca_book.pdf#page=101",
+        "authors": "Fatih Yetgin, Uğur Odabaşı, Sibel Özkan",
+        "topic": "Graph theory"
       },
       {
         "title": "On a Directed Cycle Factorization Problem",
@@ -1564,7 +1773,9 @@
           "en": "Conference abstract",
           "tr": "Bildiri özeti"
         },
-        "url": "https://www.gtu.edu.tr/fileman/Files/UserFiles/fbe/Sempozyum%202022/files/basic-html/page130.html"
+        "url": "https://www.gtu.edu.tr/fileman/Files/UserFiles/fbe/Sempozyum%202022/files/basic-html/page130.html",
+        "authors": "Fatih Yetgin, Sibel Özkan, Uğur Odabaşı",
+        "topic": "Graph theory"
       },
       {
         "title": "Some New Inequalities on Generalization of Hermite-Hadamard and Bullen Type Inequalities, Applications to Trapezoidal and Midpoint Formula",
@@ -1574,7 +1785,9 @@
         "type": {
           "en": "Journal article",
           "tr": "Dergi makalesi"
-        }
+        },
+        "authors": "İmdat İşcan, Tekin Toplu, Fatih Yetgin",
+        "topic": "Analysis"
       },
       {
         "title": "Hermite-Hadamard Type Inequalities for Quasi-Convex Functions via Fractional Integrals",
@@ -1584,7 +1797,9 @@
           "en": "Conference abstract",
           "tr": "Bildiri özeti"
         },
-        "url": "https://acikerisim.bartin.edu.tr/server/api/core/bitstreams/556bd4d2-a33f-4a8c-bdc1-2ef4ca2274e9/content#page=187"
+        "url": "https://acikerisim.bartin.edu.tr/server/api/core/bitstreams/556bd4d2-a33f-4a8c-bdc1-2ef4ca2274e9/content#page=187",
+        "authors": "Fatih Yetgin, Mehmet Korkmaz",
+        "topic": "Analysis"
       },
       {
         "title": "A Study on General Integral Inequalities for Functions Whose First Derivatives in Absolute Value at Certain Powers are Quasi-Convex",
@@ -1594,7 +1809,9 @@
           "en": "Conference abstract",
           "tr": "Bildiri özeti"
         },
-        "url": "https://www.acarindex.com/symposia/papers/a-study-on-general-integral-inequalities-for-functions-whose-first-derivatives-in-absolute-value-at-certain-powers-are-quasi-convex-72c6ed209bf1"
+        "url": "https://www.acarindex.com/symposia/papers/a-study-on-general-integral-inequalities-for-functions-whose-first-derivatives-in-absolute-value-at-certain-powers-are-quasi-convex-72c6ed209bf1",
+        "authors": "Fatih Yetgin, Mehmet Korkmaz",
+        "topic": "Analysis"
       },
       {
         "title": "On New General Inequalities for Differentiable Convex Function via Fractional Integrals",
@@ -1604,7 +1821,9 @@
           "en": "Conference abstract",
           "tr": "Bildiri özeti"
         },
-        "url": "https://ntmsci.com/Areas/Conferences/FilesAndImages/162/ICAAMM2017_Conference_Program.pdf#page=5"
+        "url": "https://ntmsci.com/Areas/Conferences/FilesAndImages/162/ICAAMM2017_Conference_Program.pdf#page=5",
+        "authors": "Fatih Yetgin",
+        "topic": "Analysis"
       },
       {
         "title": "Some New Inequalities on Generalization of Hermite-Hadamard and Bullen Type Inequalities",
@@ -1614,7 +1833,9 @@
           "en": "Conference abstract",
           "tr": "Bildiri özeti"
         },
-        "url": "https://icomath.com/dosyalar/2017%20ICOME.pdf#page=276"
+        "url": "https://icomath.com/dosyalar/2017%20ICOME.pdf#page=276",
+        "authors": "İmdat İşcan, Tekin Toplu, Fatih Yetgin",
+        "topic": "Analysis"
       },
       {
         "title": "On New General Integral Inequalities for Strongly s-Convex Functions",
@@ -1624,7 +1845,9 @@
           "en": "Conference abstract",
           "tr": "Bildiri özeti"
         },
-        "url": "https://icomath.com/dosyalar/2017%20ICOME.pdf#page=374"
+        "url": "https://icomath.com/dosyalar/2017%20ICOME.pdf#page=374",
+        "authors": "Fatih Yetgin, İmdat İşcan, Mehmet Korkmaz",
+        "topic": "Analysis"
       },
       {
         "title": "Some New Type General Integral Inequalities for s-Convex Functions and Related Results",
@@ -1634,7 +1857,9 @@
           "en": "Conference abstract",
           "tr": "Bildiri özeti"
         },
-        "url": "https://matematik.giresun.edu.tr/Files/ckFiles/matematik-giresun-edu-tr/imdat_iscan.pdf#page=15"
+        "url": "https://matematik.giresun.edu.tr/Files/ckFiles/matematik-giresun-edu-tr/imdat_iscan.pdf#page=15",
+        "authors": "Fatih Yetgin, Mehmet Korkmaz, İmdat İşcan",
+        "topic": "Analysis"
       },
       {
         "title": "Güçlü konveks stokastik süreçlerin bazı karakterizasyonları",
@@ -1644,7 +1869,9 @@
           "en": "Master’s thesis",
           "tr": "Yüksek lisans tezi"
         },
-        "url": "https://tezara.org/theses/431003"
+        "url": "https://tezara.org/theses/431003",
+        "authors": "Fatih Yetgin",
+        "topic": "Analysis"
       }
     ]
   },
@@ -1729,14 +1956,14 @@
       },
       {
         "title": {
-          "en": "Symbolic–numerical certificates for semidefinite programming and quantum games",
-          "tr": "Yarı tanımlı programlama ve kuantum oyunları için sembolik ve sayısal sertifikalar"
+          "en": "Symbolic–Numerical Certificates for Semidefinite Programming and Quantum Games",
+          "tr": "Yarı Tanımlı Programlama ve Kuantum Oyunları İçin Sembolik-Sayısal Sertifikalar"
         },
         "role": {
-          "en": "PRESTİJ research fellow · Centre Inria de Paris at Sorbonne Université · 2026",
-          "tr": "PRESTİJ araştırma bursiyeri · Sorbonne Üniversitesi, Paris Inria Merkezi · 2026"
+          "en": "PRESTIJ research fellow and visiting researcher · Paris Inria Centre, Sorbonne Université",
+          "tr": "PRESTİJ araştırma bursiyeri ve misafir araştırmacı · Inria Paris Merkezi, Sorbonne Üniversitesi"
         },
-        "url": "https://www.gtu.edu.tr/en/icerik/8/30375/display.aspx"
+        "url": "projects/prestij-sdp.html"
       },
       {
         "title": {
@@ -1744,8 +1971,8 @@
           "tr": "Oltalama saldırılarına karşı akıllı tespit ve savunma sistemleri (OSATES)"
         },
         "role": {
-          "en": "Principal investigator · NISLAB · YÖK ADEP 2025-A-113-13 · 2025–2028",
-          "tr": "Yürütücü · NISLAB · YÖK ADEP 2025-A-113-13 · 2025–2028"
+          "en": "Principal investigator · NISLAB · YÖK ADEP 2025-A-113-13",
+          "tr": "Yürütücü · NISLAB · YÖK ADEP 2025-A-113-13"
         },
         "url": "projects/2025-A-113-13.html"
       },
@@ -1755,8 +1982,8 @@
           "tr": "Polyhedral Omega genelleştirmeleri ve uygulamaları (POGA)"
         },
         "role": {
-          "en": "Principal investigator · ALCYON Lab · TÜBİTAK 1001, 122F138 · 2022–2026",
-          "tr": "Yürütücü · ALCYON Laboratuvarı · TÜBİTAK 1001, 122F138 · 2022–2026"
+          "en": "Principal investigator · ALCYON Lab · TÜBİTAK 1001, 122F138",
+          "tr": "Yürütücü · ALCYON Laboratuvarı · TÜBİTAK 1001, 122F138"
         },
         "url": "projects/122F138.html"
       },
@@ -1766,8 +1993,8 @@
           "tr": "Sıfır boyutlu Hermite yöntemi"
         },
         "role": {
-          "en": "Principal investigator · TÜBİTAK 3501, 119F211 · 2020–2022",
-          "tr": "Yürütücü · TÜBİTAK 3501, 119F211 · 2020–2022"
+          "en": "Principal investigator · TÜBİTAK 3501, 119F211",
+          "tr": "Yürütücü · TÜBİTAK 3501, 119F211"
         },
         "url": "projects/119F211.html"
       },
@@ -1955,7 +2182,9 @@
             },
             "url": "https://arxiv.org/abs/2601.14491"
           }
-        ]
+        ],
+        "authors": "Baran Solmaz, Tülay Ayyıldız",
+        "topic": "Symbolic computation"
       },
       {
         "title": "A symbolic-numeric method for certified eigenvalue localization",
@@ -1965,7 +2194,9 @@
           "en": "Conference abstract",
           "tr": "Konferans bildiri özeti"
         },
-        "url": "https://aca2025.github.io/assets/abstract/12_4.pdf"
+        "url": "https://aca2025.github.io/assets/abstract/12_4.pdf",
+        "authors": "Baran Solmaz, Tülay Ayyıldız",
+        "topic": "Symbolic computation"
       },
       {
         "title": "A Julia Package for Polyhedral Omega and Applications",
@@ -1975,7 +2206,9 @@
         "type": {
           "en": "Journal article",
           "tr": "Dergi makalesi"
-        }
+        },
+        "authors": "Tülay Ayyıldız, Deniz Naz Demirel, İsmail Tapan, Zafeirakis Zafeirakopoulos",
+        "topic": "Symbolic computation"
       },
       {
         "title": "Certified Hermite matrices from approximate roots",
@@ -1985,7 +2218,9 @@
         "type": {
           "en": "Journal article",
           "tr": "Dergi makalesi"
-        }
+        },
+        "authors": "Tülay Ayyıldız Akoğlu, Ágnes Szántó",
+        "topic": "Symbolic computation"
       },
       {
         "title": "Certified Hermite Matrices from Approximate Roots",
@@ -1995,7 +2230,9 @@
           "en": "Conference abstract",
           "tr": "Konferans bildiri özeti"
         },
-        "url": "https://web.archive.org/web/20221208102332id_/https://scale.gtu.edu.tr/files/aca_book.pdf#page=200"
+        "url": "https://web.archive.org/web/20221208102332id_/https://scale.gtu.edu.tr/files/aca_book.pdf#page=200",
+        "authors": "Tülay Ayyıldız Akoğlu, Ágnes Szántó",
+        "topic": "Symbolic computation"
       },
       {
         "title": "Certified Hermite Matrices from Approximate Roots - Univariate Case",
@@ -2005,7 +2242,9 @@
         "type": {
           "en": "Conference paper",
           "tr": "Konferans bildirisi"
-        }
+        },
+        "authors": "Tülay Ayyıldız Akoğlu, Ágnes Szántó",
+        "topic": "Symbolic computation"
       },
       {
         "title": "Reformulation and Linearization of Some Induced Subgraph Problems",
@@ -2015,7 +2254,9 @@
           "en": "Conference abstract",
           "tr": "Konferans bildiri özeti"
         },
-        "url": "https://kongre.akademikiletisim.com/files/ismsankara/ISMS_Ozet_Kitapcigi.pdf#page=266"
+        "url": "https://kongre.akademikiletisim.com/files/ismsankara/ISMS_Ozet_Kitapcigi.pdf#page=266",
+        "authors": "Tülay Ayyıldız Akoğlu",
+        "topic": "Graph theory"
       },
       {
         "title": "Certifying solutions to overdetermined and singular polynomial systems over ℚ",
@@ -2025,7 +2266,9 @@
         "type": {
           "en": "Journal article",
           "tr": "Dergi makalesi"
-        }
+        },
+        "authors": "Tülay Ayyıldız Akoğlu, Jonathan D. Hauenstein, Ágnes Szántó",
+        "topic": "Symbolic computation"
       },
       {
         "title": "Certification of Approximate Roots of Polynomial Systems",
@@ -2035,7 +2278,9 @@
           "en": "Conference abstract",
           "tr": "Konferans bildiri özeti"
         },
-        "url": "https://wwwarchive.z13.web.core.windows.net/meetings/ag17/ag17_abstracts.pdf#page=74"
+        "url": "https://wwwarchive.z13.web.core.windows.net/meetings/ag17/ag17_abstracts.pdf#page=74",
+        "authors": "Tülay Ayyıldız Akoğlu, Ágnes Szántó",
+        "topic": "Symbolic computation"
       },
       {
         "title": "Constructing exact Hermite matrices using approximate roots",
@@ -2045,7 +2290,9 @@
           "en": "Conference abstract",
           "tr": "Konferans bildiri özeti"
         },
-        "url": "https://avesis.ktu.edu.tr/publication/details/c9003176-b8f3-4128-af92-3c0cf25dc16d/constructing-exact-hermite-matrices-using-approximate-roots"
+        "url": "https://avesis.ktu.edu.tr/publication/details/c9003176-b8f3-4128-af92-3c0cf25dc16d/constructing-exact-hermite-matrices-using-approximate-roots",
+        "authors": "Tülay Ayyıldız Akoğlu",
+        "topic": "Symbolic computation"
       },
       {
         "title": "Certifying Solutions of Polynomial Systems",
@@ -2055,7 +2302,9 @@
           "en": "Conference abstract",
           "tr": "Konferans bildiri özeti"
         },
-        "url": "https://avesis.ktu.edu.tr/publication/details/0620b694-e3ff-47d4-a51a-c44bb67b3d94/certifying-solutions-of-polynomial-systems"
+        "url": "https://avesis.ktu.edu.tr/publication/details/0620b694-e3ff-47d4-a51a-c44bb67b3d94/certifying-solutions-of-polynomial-systems",
+        "authors": "Tülay Ayyıldız Akoğlu",
+        "topic": "Symbolic computation"
       },
       {
         "title": "Certifying solutions to polynomial systems over ℚ",
@@ -2065,7 +2314,9 @@
           "en": "Doctoral dissertation",
           "tr": "Doktora tezi"
         },
-        "url": "https://repository.lib.ncsu.edu/server/api/core/bitstreams/796b27d7-5c88-44e4-b32b-7a0a91e311cf/content#page=3"
+        "url": "https://repository.lib.ncsu.edu/server/api/core/bitstreams/796b27d7-5c88-44e4-b32b-7a0a91e311cf/content#page=3",
+        "authors": "Tülay Ayyıldız Akoğlu",
+        "topic": "Symbolic computation"
       }
     ]
   }

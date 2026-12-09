@@ -210,7 +210,7 @@
     "title": "Çizgelerde köşe-kenar baskınlığının yapısal ve algoritmik incelenmesi",
     "program": "TÜBİTAK 3501 Kariyer Geliştirme Programı",
     "grant": "126F284",
-    "period": "2026–2029",
+    "period": "15 Ağustos 2026 – 2029",
     "description": [
       "Bir köşe, kendisine veya komşularından birine bitişik olan tüm kenarları baskılar. Proje, köşe-kenar baskınlığının ve ilişkili izolasyon parametrelerinin yapısal özelliklerini ve hesaplama karmaşıklığını inceler.",
       "İki parçalı ve kirişli çizgelerin alt sınıfları için karakterizasyonlar ve verimli algoritmalar araştırılır. Tüm minimal köşe-kenar baskın kümeleri aynı büyüklükte olan çizgeler incelenir ve yalancı köşe-kenar baskınlığı için bir kuramsal çerçeve geliştirilir."
@@ -371,6 +371,46 @@
       {
         "label": "GTÜ Matematik proje ekibi kaydı",
         "url": "https://www.gtu.edu.tr/en/kategori/4076/0/display.aspx"
+      }
+    ]
+  },
+  {
+    "group": "collaborator-led",
+    "summary": "Yarı tanımlı programlama ve kuantum oyunları için sembolik-sayısal sertifikalar.",
+    "slug": "prestij-sdp",
+    "title": "Yarı Tanımlı Programlama ve Kuantum Oyunları İçin Sembolik-Sayısal Sertifikalar",
+    "program": "PRESTİJ Araştırma Bursları Programı · Fransa’nın Türkiye Büyükelçiliği",
+    "grant": "",
+    "period": "Ağustos–Eylül 2026",
+    "description": [
+      "Proje, yarı tanımlı programlama problemleri için sembolik-sayısal sertifikaları ve bunların kuantum oyunlarına uygulamalarını inceliyor. Tülay Ayyıldız araştırmayı Sorbonne Üniversitesi Kombinatorik ve Optimizasyon grubunda, Elias Tsigaridas’ın ev sahipliğinde yürüttü."
+    ],
+    "leads": [
+      {
+        "name": "Dr. Öğr. Üyesi Tülay Ayyıldız",
+        "role": "PRESTİJ araştırma bursiyeri ve misafir araştırmacı · Inria Paris Merkezi, Sorbonne Üniversitesi",
+        "url": "../people/tulay-ayyildiz.html"
+      }
+    ],
+    "team": [
+      {
+        "name": "Elias Tsigaridas",
+        "role": "Ev sahibi araştırmacı · Inria, Sorbonne Üniversitesi"
+      }
+    ],
+    "outputs": [],
+    "sources": [
+      {
+        "label": "GTÜ burs duyurusu",
+        "url": "https://www.gtu.edu.tr/icerik/8/30375/display.aspx"
+      },
+      {
+        "label": "Tülay Ayyıldız’ın akademik sayfası",
+        "url": "https://sites.google.com/view/tayyildiz/home"
+      },
+      {
+        "label": "ALCYON Laboratuvarı",
+        "url": "https://alcyon-lab.github.io/"
       }
     ]
   },

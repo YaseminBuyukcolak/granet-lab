@@ -1,4 +1,5 @@
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
+import { buildPublications } from './build-publications.mjs';
 
 const dist = new URL('./dist/', import.meta.url);
 const source = new URL('./', import.meta.url);
@@ -21,7 +22,7 @@ const labels = {
     noOutputs: 'No publications or presentations are listed in the available project records.',
     groups: { active: 'Active lab projects', 'collaborator-led': 'Collaborator-led projects', completed: 'Completed lab projects' },
     profileNavigation: 'Profile navigation', researchCollaborators: 'Research collaborators',
-    researchAreas: 'Research areas', director: 'Lab director'
+    researchAreas: 'Research areas', director: 'Lab director', websitePending: 'Personal website · link forthcoming'
   },
   tr: {
     siteTitle: 'GRANET Laboratuvarı', home: 'GRANET ana sayfası', brandLab: 'Lab', mainNav: 'Ana menü', skip: 'İçeriğe geç',
@@ -36,7 +37,7 @@ const labels = {
     noOutputs: 'Erişilebilir proje kayıtlarında yayın veya bildiri bilgisi yer almıyor.',
     groups: { active: 'Süren laboratuvar projeleri', 'collaborator-led': 'İş birliği yaptığımız araştırmacıların projeleri', completed: 'Tamamlanan laboratuvar projeleri' },
     profileNavigation: 'Profil menüsü', researchCollaborators: 'İş birliği yaptığımız araştırmacılar',
-    researchAreas: 'Araştırma alanları', director: 'Laboratuvar yürütücüsü'
+    researchAreas: 'Araştırma alanları', director: 'Laboratuvar yürütücüsü', websitePending: 'Kişisel web sitesi · bağlantı eklenecek'
   }
 };
 
@@ -45,14 +46,14 @@ const titleAndDescription = {
     index: ['Graph Theory & Network Optimization', 'The Graph Theory and Network Optimization Research Lab at Gebze Technical University, led by Prof. Dr. Didem Gözüpek.'],
     research: ['Research', 'Research in structural graph theory, graph algorithms and network optimization at GRANET Lab.'],
     projects: ['Projects', 'Funded projects at GRANET Lab and research led by its collaborators, with funding information and research outputs.'],
-    publications: ['Publications', 'Selected publications from GRANET Lab and outputs of projects led by its collaborators.'],
+    publications: ['Publications', 'Publications by Didem Gözüpek, GRANET researchers, and collaborators, and research outputs from GRANET projects.'],
     people: ['People', 'Meet director Prof. Dr. Didem Gözüpek, the lab team and GRANET research collaborators.']
   },
   tr: {
     index: ['Çizge Kuramı ve Ağ Optimizasyonu', 'Gebze Teknik Üniversitesi bünyesinde Prof. Dr. Didem Gözüpek’in yürüttüğü Çizge Kuramı ve Ağ Optimizasyonu Araştırma Laboratuvarı.'],
     research: ['Araştırma', 'GRANET Laboratuvarı’nda yapısal çizge kuramı, çizge algoritmaları ve ağ optimizasyonu.'],
     projects: ['Projeler', 'GRANET’in ve iş birliği yaptığı araştırmacıların projeleri, destek bilgileri ve araştırma çıktıları.'],
-    publications: ['Yayınlar', 'GRANET’in seçili yayınları ve araştırma iş birlikçilerinin yürüttüğü projelerin çıktıları.'],
+    publications: ['Yayınlar', 'Didem Gözüpek’in, GRANET ekibinin ve iş birliği yapılan araştırmacıların yayınları ile GRANET projelerinin araştırma çıktıları.'],
     people: ['Ekip', 'Laboratuvar yürütücüsü Prof. Dr. Didem Gözüpek, GRANET ekibi ve araştırma iş birlikçileri.']
   }
 };
@@ -171,6 +172,7 @@ const projectCovers = {
   '126F399': 'coloring',
   '124F435': 'paths',
   '2025-A-113-13': 'routing',
+  'prestij-sdp': 'paths',
   '122F138': 'paths',
   '119F211': 'coloring',
   '118E799': 'domination',
@@ -275,11 +277,13 @@ function profileLink(url) {
   return url.startsWith('https://') ? url : `../${url}`;
 }
 
-function profileMain(profile, lang, t) {
+function profileMain(profile, lang, t, projectInfo) {
   const assetRoot = lang === 'tr' ? '../../' : '../';
   const local = value => typeof value === 'string' ? value : value[lang];
   const initials = local(profile.name).split(' ').slice(-2).map(word => word[0]).join('');
-  const externalLinks = profile.external.map(entry => anchor(local(entry.label), local(entry.url))).join('\n          ');
+  const externalLinks = profile.external.map(entry => entry.url
+    ? anchor(local(entry.label), local(entry.url))
+    : `<span class="profile-link-pending">${t.websitePending}</span>`).join('\n              ');
   const interests = profile.topics.map(topic => {
     const title = local(topic);
     return `<li>${topic.url ? anchor(title, profileLink(topic.url)) : escapeHtml(title)}</li>`;
@@ -297,7 +301,8 @@ function profileMain(profile, lang, t) {
     const details = project.funding
       ? `<span class="profile-project-role">${role}</span><span>${escapeHtml(local(project.funding))}</span>`
       : `<span>${role}</span>`;
-    return `<li>${anchor(local(project.title), profileLink(project.url))}${details}</li>`;
+    const period = projectInfo.get(project.url)?.period || local(project.period ?? '');
+    return `<li>${anchor(local(project.title), profileLink(project.url))}${details}${period ? `<span>${escapeHtml(period)}</span>` : ''}</li>`;
   }).join('\n            ');
 
   return `  <main id="main" tabindex="-1">
@@ -405,12 +410,19 @@ async function loadMain(page, lang) {
 }
 
 const profiles = JSON.parse(await readFile(new URL('./profiles.json', source), 'utf8'));
+const projectsByLanguage = {
+  en: JSON.parse(await readFile(new URL('project-details.json', source), 'utf8')),
+  tr: JSON.parse(await readFile(new URL('translations/project-details.json', source), 'utf8'))
+};
+const bibliography = buildPublications(profiles, projectsByLanguage.en, projectsByLanguage.tr, directorId);
+await writeFile(new URL('publications.js', dist), `window.granetPublications = ${JSON.stringify(bibliography, null, 2)};\n`);
 for (const lang of languages) {
   const t = labels[lang];
   const output = new URL(lang === 'en' ? './' : 'tr/', dist);
   await mkdir(new URL('projects/', output), { recursive: true });
   await mkdir(new URL('people/', output), { recursive: true });
-  const projects = JSON.parse(await readFile(new URL(lang === 'en' ? 'project-details.json' : 'translations/project-details.json', source), 'utf8'));
+  const projects = projectsByLanguage[lang];
+  const projectInfo = new Map(projects.map(project => [`projects/${project.slug}.html`, project]));
   for (const page of mainPages) {
     let main = await loadMain(page, lang);
     if (page === 'projects') main = insertProjectCards(main, projects, t.groups);
@@ -427,7 +439,7 @@ for (const lang of languages) {
   }
   for (const profile of profiles) {
     const path = `people/${profile.id}.html`;
-    const main = profileMain(profile, lang, t);
+    const main = profileMain(profile, lang, t, projectInfo);
     const title = profile.name[lang];
     await writeFile(new URL(path, output), renderPage({ lang, path, title, description: profile.summary[lang], main }));
   }

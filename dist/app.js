@@ -1,12 +1,5 @@
 const isTurkish = document.documentElement.lang === 'tr';
 
-const venueInTurkish = {
-  'Discrete Applied Mathematics · Accepted for publication': 'Discrete Applied Mathematics · Yayıma kabul edildi',
-  'arXiv preprint': 'arXiv ön baskısı',
-  'arXiv preprint · Revised in 2026': 'arXiv ön baskısı · 2026’da güncellendi',
-  'Hacettepe Journal of Mathematics and Statistics · Online first': 'Hacettepe Journal of Mathematics and Statistics · Erken görünüm'
-};
-
 function element(tag, className, text) {
   const node = document.createElement(tag);
   if (className) node.className = className;
@@ -29,14 +22,17 @@ function publicationRow(publication) {
   const details = element('div');
   const heading = element('h3', 'publication-title');
   heading.append(link(publication.title, publication.url));
-  details.append(
-    heading,
-    element('p', 'publication-authors', publication.authors),
-    element('p', 'publication-venue', isTurkish ? venueInTurkish[publication.venue] ?? publication.venue : publication.venue)
-  );
+  details.append(heading);
+  if (publication.authors) details.append(element('p', 'publication-authors', publication.authors));
+  const type = publication.type[isTurkish ? 'tr' : 'en'];
+  details.append(element('p', 'publication-venue', [type, publication.venue].filter(Boolean).join(' · ')));
+  if (publication.related.length) {
+    const related = element('div', 'profile-output-related');
+    related.append(...publication.related.map(item => link(item.label[isTurkish ? 'tr' : 'en'], item.url, 'text-link')));
+    details.append(related);
+  }
   if (publication.project) {
-    const projectName = publication.project === 'cover' ? 'COVER' : publication.project;
-    details.append(link(`${isTurkish ? 'Proje' : 'Project'} ${projectName}`, `projects/${publication.project}.html`, 'publication-project'));
+    details.append(link(`${isTurkish ? 'Proje' : 'Project'} ${publication.projectName}`, `projects/${publication.project}.html`, 'publication-project'));
   }
   item.append(element('span', 'publication-year', String(publication.year)), details);
   return item;
@@ -53,7 +49,8 @@ function setupPublications(publications) {
   const params = new URLSearchParams(location.search);
   const topics = new Map([
     ['graph-theory', 'Graph theory'],
-    ['network-optimization', 'Network optimization']
+    ['network-optimization', 'Network optimization'],
+    ['symbolic-computation', 'Symbolic computation']
   ]);
   const pageSize = 8;
   let topic = topics.get(params.get('topic')) ?? 'all';
@@ -65,14 +62,14 @@ function setupPublications(publications) {
 
   const records = publications.map(publication => ({
     publication,
-    searchText: normalizeSearch(`${publication.title} ${publication.authors} ${publication.venue} ${publication.year} ${publication.project ?? ''}`)
+    searchText: normalizeSearch([publication.title, publication.authors, publication.venue, publication.year, publication.projectName].filter(Boolean).join(' '))
   }));
 
   function render() {
     const query = normalizeSearch(search.value).trim().split(/\s+/).filter(Boolean);
     const matches = records.filter(({ publication, searchText }) =>
       (topic === 'all' || publication.topic === topic) &&
-      (collection.value === 'all' || collection.value === (publication.collection ?? 'lab')) &&
+      (collection.value === 'all' || publication.collections.includes(collection.value)) &&
       query.every(term => searchText.includes(term))
     );
     const visible = matches.slice(0, visibleCount);
@@ -132,17 +129,6 @@ function setupPublications(publications) {
   status.hidden = false;
 }
 
-const collaboratorLinks = {
-  'yasemin-buyukcolak': [
-    [isTurkish ? 'Projeler' : 'Projects', 'people/yasemin-buyukcolak.html#profile-projects'],
-    [isTurkish ? 'Yayınlar' : 'Publications', 'people/yasemin-buyukcolak.html#profile-publications']
-  ],
-  'fatih-yetgin': [
-    [isTurkish ? 'Hamilton yolları projesi' : 'Hamiltonian paths project', 'projects/124F435.html'],
-    [isTurkish ? 'Yayınlar' : 'Publications', 'people/fatih-yetgin.html#profile-publications']
-  ]
-};
-
 function personCard(person) {
   const card = element('article', 'person-card');
   if (person.id) card.id = person.id;
@@ -165,9 +151,13 @@ function personCard(person) {
   else heading.textContent = localized.name;
   details.append(heading, element('p', 'person-role', localized.role), element('p', 'person-affiliation', localized.affiliation));
   card.append(portrait, details, element('p', 'person-focus', localized.focus));
-  if (collaboratorLinks[person.id]) {
+  if (person.id) {
     const related = element('div', 'person-links');
-    related.append(...collaboratorLinks[person.id].map(([label, url]) => link(label, url, 'text-link')));
+    related.append(
+      link(isTurkish ? 'Projeler' : 'Projects', `${profileUrl}#profile-projects`, 'text-link'),
+      link(isTurkish ? 'Yayınlar' : 'Publications', `${profileUrl}#profile-publications`, 'text-link')
+    );
+    if (person.labUrl) related.append(link('ALCYON Lab', person.labUrl, 'text-link'));
     card.append(related);
   }
   return card;
