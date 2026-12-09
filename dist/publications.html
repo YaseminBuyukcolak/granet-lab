@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf5ed">
+  <meta name="description" content="Selected publications from GRANET Lab and outputs of projects led by its collaborators.">
+  <title>Publications | GRANET Lab</title>
+  <link rel="alternate" hreflang="tr" href="tr/publications.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Instrument+Serif:ital@0;1&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="language-navigation.js" defer></script>
+  <script src="publications.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="GRANET Lab home">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span>GRANET<span class="brand-lab"> Lab</span></span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="research.html">Research</a>
+        <a href="projects.html">Projects</a>
+        <a href="publications.html" aria-current="page">Publications</a>
+        <a href="people.html">People</a>
+      </nav>
+      <div class="header-actions">
+        <div class="language-switch" role="group" aria-label="Site language"><span lang="en" aria-current="true">EN</span> <a data-language-link href="tr/publications.html" lang="tr" hreflang="tr" aria-label="Türkçe">TR</a></div>
+        <a class="button button-outline contact-nav" href="index.html#contact">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="page-intro" aria-labelledby="page-title">
+      <div class="container">
+        <h1 id="page-title">Publications</h1>
+        <p>Explore selected publications from GRANET and outputs from projects led by its collaborators. Each title opens the publisher’s page or the preprint record.</p>
+      </div>
+    </section>
+
+    <section class="container section publications" aria-labelledby="bibliography-title">
+      <div class="section-heading section-toolbar">
+        <h2 id="bibliography-title">Selected works</h2>
+      </div>
+      <div id="publication-tools" class="publication-tools" hidden>
+        <label class="search-box" for="publication-search">
+          <span class="sr-only">Search publications by title, author, or venue</span>
+          <span class="search-mark" aria-hidden="true"></span>
+          <input id="publication-search" type="search" placeholder="Search by title, author, or venue" autocomplete="off">
+        </label>
+        <label class="publication-collection" for="publication-collection">
+          <span>Collection</span>
+          <select id="publication-collection">
+            <option value="all">All works</option>
+            <option value="lab">GRANET publications</option>
+            <option value="collaborators">Collaborator project outputs</option>
+          </select>
+        </label>
+        <div class="filters publication-filters" role="group" aria-label="Publication topic">
+          <button type="button" data-topic="all" aria-pressed="true">All topics</button>
+          <button type="button" data-topic="Graph theory" aria-pressed="false">Graph theory</button>
+          <button type="button" data-topic="Network optimization" aria-pressed="false">Network optimization</button>
+        </div>
+      </div>
+      <p id="publication-status" class="result-note" role="status" hidden></p>
+      <ul id="publication-list" class="publication-list"></ul>
+      <p id="publication-empty" class="empty-state" hidden>No publications match your search.</p>
+      <button type="button" id="publication-more" class="button button-outline more-button" hidden>Show more publications</button>
+      <noscript><p>Find publication links on the <a href="projects.html">project pages</a>.</p></noscript>
+    </section>
+  </main>
+
+  <footer class="contact-band" id="contact">
+    <div class="container contact-inner">
+      <div>
+        <h2>Contact GRANET</h2>
+        <p>I’m Prof. Dr. Didem Gözüpek, the director of GRANET. You can email me about research collaboration or graduate study.</p>
+        <a class="button button-light" href="mailto:didem.gozupek@gtu.edu.tr">Email the lab</a>
+      </div>
+      <address>
+        <a href="https://www.gtu.edu.tr/en/kategori/91/3/computer-engineering.aspx">Department of Computer Engineering</a><br>
+        <a href="https://www.gtu.edu.tr/en">Gebze Technical University</a><br>
+        41400 Gebze, Kocaeli, Türkiye<br>
+        <a href="mailto:didem.gozupek@gtu.edu.tr">didem.gozupek@gtu.edu.tr</a>
+      </address>
+    </div>
+    <div class="container footer-bottom">
+      <span>GRANET Lab</span>
+    </div>
+  </footer>
+</body>
+</html>

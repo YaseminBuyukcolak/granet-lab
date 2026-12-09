@@ -1,0 +1,756 @@
+[
+  {
+    "id": "didem-gozupek",
+    "name": {
+      "en": "Prof. Dr. Didem Gözüpek",
+      "tr": "Prof. Dr. Didem Gözüpek"
+    },
+    "role": {
+      "en": "Director, GRANET Lab",
+      "tr": "GRANET Laboratuvarı yürütücüsü"
+    },
+    "affiliation": {
+      "en": "Department of Computer Engineering, Gebze Technical University",
+      "tr": "Gebze Teknik Üniversitesi Bilgisayar Mühendisliği Bölümü"
+    },
+    "summary": {
+      "en": "I’m a computer engineering professor and I lead GRANET. I study how graph structure guides algorithm design. I also work on approximation algorithms and use discrete optimization to study problems in communication networks.",
+      "tr": "Bilgisayar mühendisliği profesörüyüm ve GRANET’i yürütüyorum. Çizge yapısının algoritma tasarımına nasıl yön verdiğini inceliyorum. Yaklaştırma algoritmaları üzerine çalışıyor ve iletişim ağlarındaki problemleri ayrık optimizasyon yöntemleriyle ele alıyorum."
+    },
+    "photo": "https://abl.gtu.edu.tr/resimler/104/t_887900896.jpg",
+    "topics": [
+      {
+        "en": "Structural graph theory",
+        "tr": "Yapısal çizge kuramı",
+        "url": "research.html#structural-graph-theory"
+      },
+      {
+        "en": "Graph algorithms and approximation algorithms",
+        "tr": "Çizge algoritmaları ve yaklaştırma algoritmaları",
+        "url": "research.html#graph-algorithms"
+      },
+      {
+        "en": "Communication network optimization",
+        "tr": "İletişim ağlarında optimizasyon",
+        "url": "research.html#network-optimization"
+      }
+    ],
+    "external": [
+      {
+        "label": {
+          "en": "GTU academic profile",
+          "tr": "GTÜ akademik profili"
+        },
+        "url": {
+          "en": "https://www.gtu.edu.tr/en/personel/1040/887900896/display.aspx",
+          "tr": "https://www.gtu.edu.tr/personel/1040/887900896/display.aspx"
+        }
+      },
+      {
+        "label": {
+          "en": "ORCID",
+          "tr": "ORCID"
+        },
+        "url": "https://orcid.org/0000-0001-8450-1897"
+      },
+      {
+        "label": {
+          "en": "DBLP bibliography",
+          "tr": "DBLP yayın listesi"
+        },
+        "url": "https://dblp.org/pid/10/7658.html"
+      }
+    ],
+    "projects": [
+      {
+        "title": {
+          "en": "COVER",
+          "tr": "COVER"
+        },
+        "role": {
+          "en": "COVER coordinator · Horizon Europe · MSCA Staff Exchanges · 101182819",
+          "tr": "COVER koordinatörü · Ufuk Avrupa · MSCA Personel Değişimi · 101182819"
+        },
+        "url": "projects/cover.html"
+      },
+      {
+        "title": {
+          "en": "Criticality in packing coloring of graphs",
+          "tr": "Çizgelerin paketleme renklendirmesinde kritiklik"
+        },
+        "role": {
+          "en": "Principal investigator · TÜBİTAK 1001 · 124F114",
+          "tr": "Proje yürütücüsü · TÜBİTAK 1001 · 124F114"
+        },
+        "url": "projects/124F114.html"
+      },
+      {
+        "title": {
+          "en": "Domination and total domination in graphs",
+          "tr": "Çizgelerde baskınlık ve tam baskınlık"
+        },
+        "role": {
+          "en": "Principal investigator · TÜBİTAK 1001 · 118E799",
+          "tr": "Proje yürütücüsü · TÜBİTAK 1001 · 118E799"
+        },
+        "url": "projects/118E799.html"
+      },
+      {
+        "title": {
+          "en": "Reload cost concept in graph theory: A combinatorial analysis",
+          "tr": "Çizge kuramında yeniden yükleme maliyeti kavramı: Kombinatorik bir analiz"
+        },
+        "role": {
+          "en": "Principal investigator, Türkiye · TÜBİTAK–CNRS bilateral research programme · 114E731",
+          "tr": "Türkiye proje yürütücüsü · TÜBİTAK–CNRS İkili İş Birliği Programı · 114E731"
+        },
+        "url": "projects/114E731.html"
+      },
+      {
+        "title": {
+          "en": "Energy efficiency and fairness for resource management in federated software-defined networks",
+          "tr": "Federe yazılım tanımlı ağlarda kaynak yönetimi için enerji verimliliği ve adalet"
+        },
+        "role": {
+          "en": "Principal investigator · TÜBİTAK 1001 · 114E245",
+          "tr": "Proje yürütücüsü · TÜBİTAK 1001 · 114E245"
+        },
+        "url": "projects/114E245.html"
+      },
+      {
+        "title": {
+          "en": "Resource allocation and routing for green networks",
+          "tr": "Yeşil ağlar için kaynak tahsisi ve yönlendirme"
+        },
+        "role": {
+          "en": "Principal investigator · TÜBİTAK 3501 Career · 113E567",
+          "tr": "Proje yürütücüsü · TÜBİTAK 3501 Kariyer Geliştirme Programı · 113E567"
+        },
+        "url": "projects/113E567.html"
+      },
+      {
+        "title": {
+          "en": "Energy-fair routing in green multi-domain networks",
+          "tr": "Çok alanlı yeşil ağlarda enerjiyi adil paylaştıran yönlendirme"
+        },
+        "role": {
+          "en": "Principal investigator · GTU Scientific Research Projects (BAP) · 2014 A27",
+          "tr": "Proje yürütücüsü · GTÜ Bilimsel Araştırma Projeleri (BAP) · 2014 A27"
+        },
+        "url": "projects/2014-A27.html"
+      },
+      {
+        "title": {
+          "en": "A software defined networking approach to resource management in virtual networks",
+          "tr": "Sanal ağlarda kaynak yönetimine yazılım tanımlı ağ yaklaşımı"
+        },
+        "role": {
+          "en": "Principal investigator · University–industry collaboration · Argela Technologies",
+          "tr": "Proje yürütücüsü · Üniversite-sanayi iş birliği · Argela Technologies"
+        },
+        "url": "projects/argela-virtual-networks.html"
+      },
+      {
+        "title": {
+          "en": "Minimum changeover cost graph problems",
+          "tr": "En düşük geçiş maliyetli çizge problemleri"
+        },
+        "role": {
+          "en": "Principal investigator · GTU Scientific Research Projects (BAP) · 2013 A24",
+          "tr": "Proje yürütücüsü · GTÜ Bilimsel Araştırma Projeleri (BAP) · 2013 A24"
+        },
+        "url": "projects/2013-A24.html"
+      }
+    ],
+    "publications": [
+      {
+        "title": "On the Packing Coloring Gap of Graphs",
+        "venue": "arXiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2605.16680",
+        "type": {
+          "en": "Preprint",
+          "tr": "Ön baskı"
+        }
+      },
+      {
+        "title": "Packing chromatic critical graphs with radius at most 2",
+        "venue": "arXiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2605.03912",
+        "type": {
+          "en": "Preprint",
+          "tr": "Ön baskı"
+        }
+      },
+      {
+        "title": "S-packing chromatic critical paths and cycles",
+        "venue": "Discrete Applied Mathematics · arXiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2604.02267",
+        "type": {
+          "en": "Accepted manuscript",
+          "tr": "Yayıma kabul edilen çalışma"
+        }
+      },
+      {
+        "title": "S-packing chromatic critical graphs",
+        "venue": "Discrete Applied Mathematics",
+        "year": 2026,
+        "url": "https://doi.org/10.1016/j.dam.2026.01.024"
+      },
+      {
+        "title": "Packing coloring of graphs with long paths",
+        "venue": "arXiv · Horizon Europe COVER",
+        "year": 2025,
+        "url": "https://arxiv.org/abs/2511.12761",
+        "type": {
+          "en": "Preprint",
+          "tr": "Ön baskı"
+        }
+      },
+      {
+        "title": "Grundy packing coloring of graphs",
+        "venue": "Discrete Applied Mathematics",
+        "year": 2025,
+        "url": "https://doi.org/10.1016/j.dam.2025.03.024"
+      },
+      {
+        "title": "Well-indumatched Pseudoforests",
+        "venue": "Discrete Applied Mathematics",
+        "year": 2025,
+        "url": "https://doi.org/10.1016/j.dam.2024.09.018"
+      },
+      {
+        "title": "Equimatchable bipartite graphs",
+        "venue": "Discussiones Mathematicae Graph Theory",
+        "year": 2023,
+        "url": "https://doi.org/10.7151/dmgt.2356"
+      },
+      {
+        "title": "Well-totally-dominated graphs",
+        "venue": "Ars Mathematica Contemporanea",
+        "year": 2021,
+        "url": "https://doi.org/10.26493/1855-3974.2465.571"
+      },
+      {
+        "title": "Minimum Reload Cost Graph Factors",
+        "venue": "Theory of Computing Systems",
+        "year": 2021,
+        "url": "https://doi.org/10.1007/s00224-020-10012-x"
+      },
+      {
+        "title": "Switching Cost-Aware Joint Frequency Assignment and Scheduling for Industrial Cognitive Radio Networks",
+        "venue": "IEEE Transactions on Industrial Informatics",
+        "year": 2020,
+        "url": "https://doi.org/10.1109/TII.2019.2950563"
+      },
+      {
+        "title": "Signalling cost-aware routing for green networks",
+        "venue": "IET Communications",
+        "year": 2020,
+        "url": "https://doi.org/10.1049/iet-com.2019.1210"
+      },
+      {
+        "title": "Minimum reload cost cycle cover in complete graphs",
+        "venue": "Networks",
+        "year": 2019,
+        "url": "https://doi.org/10.1002/net.21884"
+      },
+      {
+        "title": "Energy efficient virtual network embedding for federated software-defined networks",
+        "venue": "International Journal of Communication Systems",
+        "year": 2019,
+        "url": "https://doi.org/10.1002/dac.3912"
+      }
+    ]
+  },
+  {
+    "id": "yasemin-buyukcolak",
+    "name": {
+      "en": "Dr. Yasemin Büyükçolak",
+      "tr": "Dr. Yasemin Büyükçolak"
+    },
+    "role": {
+      "en": "Research collaborator · GRANET alumna",
+      "tr": "Araştırma iş birlikçisi · GRANET mezunu"
+    },
+    "affiliation": {
+      "en": "Department of Mathematics, Gebze Technical University",
+      "tr": "Gebze Teknik Üniversitesi Matematik Bölümü"
+    },
+    "summary": {
+      "en": "I work in structural and algorithmic graph theory. I study how the structure of a graph shapes domination, isolation, and matching problems, and I design algorithms for specific graph classes. In edge-colored graphs, I look for conditions that guarantee a Hamiltonian path whose consecutive edges have different colors.",
+      "tr": "Yapısal ve algoritmik çizge kuramı üzerine çalışıyorum. Çizge yapısının baskınlık, yalıtım ve eşleme problemlerini nasıl etkilediğini inceliyor, belirli çizge sınıfları için algoritmalar geliştiriyorum. Kenarları renklendirilmiş çizgelerde, ardışık kenarları farklı renkte olan bir Hamilton yolunun varlığını garantileyen koşulları araştırıyorum."
+    },
+    "photo": "https://abl.gtu.edu.tr/resimler/219/t_14219019.jpg",
+    "topics": [
+      {
+        "en": "Structural and algorithmic graph theory",
+        "tr": "Yapısal ve algoritmik çizge kuramı"
+      },
+      {
+        "en": "Vertex–edge domination and graph isolation",
+        "tr": "Köşe–kenar baskınlığı ve çizgelerde yalıtım"
+      },
+      {
+        "en": "Equimatchability and induced matchings",
+        "tr": "Eş büyüklükte maksimal eşlemeler ve indüklenmiş eşlemeler"
+      },
+      {
+        "en": "Edge colorings and Hamiltonian paths",
+        "tr": "Kenar renklendirmeleri ve Hamilton yolları"
+      }
+    ],
+    "external": [
+      {
+        "label": {
+          "en": "GTU faculty profile",
+          "tr": "GTÜ akademik profili"
+        },
+        "url": "https://www.gtu.edu.tr/en/personel/573/14219019/display.aspx"
+      },
+      {
+        "label": {
+          "en": "ORCID",
+          "tr": "ORCID"
+        },
+        "url": "https://orcid.org/0000-0001-9591-8671"
+      },
+      {
+        "label": {
+          "en": "DBLP bibliography",
+          "tr": "DBLP yayın listesi"
+        },
+        "url": "https://dblp.dagstuhl.de/pid/182/2240.html"
+      }
+    ],
+    "projects": [
+      {
+        "title": {
+          "en": "A structural and algorithmic study of vertex–edge domination in graphs",
+          "tr": "Çizgelerde köşe–kenar baskınlığının yapısal ve algoritmik incelenmesi"
+        },
+        "role": {
+          "en": "Principal investigator · TÜBİTAK 3501 · 126F284",
+          "tr": "Yürütücü · TÜBİTAK 3501 · 126F284"
+        },
+        "url": "projects/126F284.html"
+      },
+      {
+        "title": {
+          "en": "Partial conflict-free open-neighborhood coloring on convex bipartite graphs",
+          "tr": "Konveks iki parçalı çizgelerde kısmi çatışmasız açık komşuluk renklendirmesi"
+        },
+        "role": {
+          "en": "Principal investigator · TÜBİTAK 1002-A · 126F399",
+          "tr": "Yürütücü · TÜBİTAK 1002-A · 126F399"
+        },
+        "url": "projects/126F399.html"
+      },
+      {
+        "title": {
+          "en": "Properly colored Hamiltonian paths in edge-colored complete bipartite graphs",
+          "tr": "Kenar renklendirilmiş tam iki parçalı çizgelerde düzgün renklendirilmiş Hamilton yolları"
+        },
+        "role": {
+          "en": "Principal investigator · TÜBİTAK 1002 · 124F435",
+          "tr": "Yürütücü · TÜBİTAK 1002 · 124F435"
+        },
+        "url": "projects/124F435.html"
+      },
+      {
+        "title": {
+          "en": "Domination and total domination in graphs",
+          "tr": "Çizgelerde baskınlık ve toplam baskınlık"
+        },
+        "role": {
+          "en": "Project scholarship recipient · TÜBİTAK 1001 · 118E799",
+          "tr": "Proje bursiyeri · TÜBİTAK 1001 · 118E799"
+        },
+        "url": "projects/118E799.html"
+      },
+      {
+        "title": {
+          "en": "Energy efficiency and fairness for resource management in federated software-defined networks",
+          "tr": "Federe yazılım tanımlı ağlarda kaynak yönetimi için enerji verimliliği ve adalet"
+        },
+        "role": {
+          "en": "Project scholarship recipient · TÜBİTAK 1001 · 114E245",
+          "tr": "Proje bursiyeri · TÜBİTAK 1001 · 114E245"
+        },
+        "url": "projects/114E245.html"
+      },
+      {
+        "title": {
+          "en": "Resource allocation and routing for green networks",
+          "tr": "Yeşil ağlar için kaynak tahsisi ve yönlendirme"
+        },
+        "role": {
+          "en": "Project scholarship recipient · TÜBİTAK 3501 · 113E567",
+          "tr": "Proje bursiyeri · TÜBİTAK 3501 · 113E567"
+        },
+        "url": "projects/113E567.html"
+      },
+      {
+        "title": {
+          "en": "Reload cost in graph theory: A combinatorial analysis",
+          "tr": "Çizge kuramında yeniden yükleme maliyeti kavramı ve kombinatorik analizi"
+        },
+        "role": {
+          "en": "Coauthor of grant-supported articles · TÜBİTAK–CNRS · 114E731",
+          "tr": "Proje desteği belirtilen makalelerin ortak yazarı · TÜBİTAK–CNRS · 114E731"
+        },
+        "url": "projects/114E731.html"
+      }
+    ],
+    "publications": [
+      {
+        "title": "Properly colored Hamiltonian paths in edge-colored complete bipartite graphs without monochromatic and semi-monochromatic C₄",
+        "venue": "Discrete Applied Mathematics",
+        "year": 2026,
+        "url": "https://doi.org/10.1016/j.dam.2026.06.014"
+      },
+      {
+        "title": "Properly Colored Hamiltonian Paths in 2-Edge-Colored Complete Bipartite Graphs",
+        "venue": "Hacettepe Journal of Mathematics and Statistics",
+        "year": 2026,
+        "url": "https://doi.org/10.15672/hujms.1797958"
+      },
+      {
+        "title": "Girth Bounds for Well-ve-Covered Graphs",
+        "venue": "arXiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.08962"
+      },
+      {
+        "title": "K₁,₂-Isolation in Triangle-Free Cubic Graphs",
+        "venue": "arXiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2611.39474"
+      },
+      {
+        "title": "Properly Colored Hamiltonian Paths in Edge-Colored Complete Bipartite Graphs",
+        "venue": "arXiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2611.38955"
+      },
+      {
+        "title": "Well-VE-Dominated Graphs",
+        "venue": "arXiv",
+        "year": 2025,
+        "url": "https://arxiv.org/abs/2512.12231v2"
+      },
+      {
+        "title": "Linear time algorithm for the vertex-edge domination problem in convex bipartite graphs",
+        "venue": "Discrete Optimization",
+        "year": 2025,
+        "url": "https://doi.org/10.1016/j.disopt.2024.100877"
+      },
+      {
+        "title": "Well-indumatched pseudoforests",
+        "venue": "Discrete Applied Mathematics",
+        "year": 2025,
+        "url": "https://doi.org/10.1016/j.dam.2024.09.018"
+      },
+      {
+        "title": "Equimatchable bipartite graphs",
+        "venue": "Discussiones Mathematicae Graph Theory",
+        "year": 2023,
+        "url": "https://doi.org/10.7151/dmgt.2356"
+      },
+      {
+        "title": "Triangle-free equimatchable graphs",
+        "venue": "Journal of Graph Theory",
+        "year": 2022,
+        "url": "https://doi.org/10.1002/jgt.22750"
+      },
+      {
+        "title": "Minimum reload cost cycle cover in complete graphs",
+        "venue": "Networks",
+        "year": 2019,
+        "url": "https://doi.org/10.1002/net.21884"
+      },
+      {
+        "title": "On one extension of Dirac's theorem on Hamiltonicity",
+        "venue": "Discrete Applied Mathematics",
+        "year": 2019,
+        "url": "https://doi.org/10.1016/j.dam.2017.01.011"
+      }
+    ]
+  },
+  {
+    "id": "fatih-yetgin",
+    "name": {
+      "en": "Dr. Fatih Yetgin",
+      "tr": "Dr. Fatih Yetgin"
+    },
+    "role": {
+      "en": "Research collaborator",
+      "tr": "Araştırma iş birlikçisi"
+    },
+    "affiliation": {
+      "en": "Department of Mathematics, Gebze Technical University",
+      "tr": "Gebze Teknik Üniversitesi, Matematik Bölümü"
+    },
+    "summary": {
+      "en": "I study graph theory and combinatorial design. I work on decomposing directed graphs into prescribed cycle factors and finding properly colored Hamiltonian paths in edge-colored bipartite graphs. I also establish bounds on isolation parameters in cubic graphs.",
+      "tr": "Çizge kuramı ve kombinatorik tasarım üzerine çalışıyorum. Yönlü çizgelerin belirli döngü faktörlerine nasıl ayrılabileceğini ve kenarları renklendirilmiş iki parçalı çizgelerde düzgün renkli Hamilton yollarının nasıl bulunabileceğini araştırıyorum. Ayrıca kübik çizgelerde yalıtım parametreleri için sınırlar belirliyorum."
+    },
+    "photo": "https://abl.gtu.edu.tr/resimler/219/t_172192003.jpg",
+    "topics": [
+      {
+        "en": "Graph theory and combinatorial design",
+        "tr": "Çizge kuramı ve kombinatorik tasarım"
+      },
+      {
+        "en": "Directed cycle decompositions and the Hamilton–Waterloo problem",
+        "tr": "Yönlü döngü ayrıştırmaları ve Hamilton–Waterloo problemi"
+      },
+      {
+        "en": "Hamiltonian paths in edge-colored graphs",
+        "tr": "Kenarları renklendirilmiş çizgelerde Hamilton yolları"
+      },
+      {
+        "en": "Graph isolation",
+        "tr": "Çizgelerde izolasyon"
+      }
+    ],
+    "external": [
+      {
+        "label": {
+          "en": "GTU academic profile",
+          "tr": "GTÜ akademik profili"
+        },
+        "url": "https://www.gtu.edu.tr/en/personel/573/172192003/display.aspx"
+      },
+      {
+        "label": {
+          "en": "ORCID",
+          "tr": "ORCID"
+        },
+        "url": "https://orcid.org/0000-0003-1583-5900"
+      }
+    ],
+    "projects": [
+      {
+        "title": {
+          "en": "COVER",
+          "tr": "COVER"
+        },
+        "role": {
+          "en": "Young researcher",
+          "tr": "Genç araştırmacı"
+        },
+        "funding": {
+          "en": "Horizon Europe · MSCA Staff Exchanges · 101182819",
+          "tr": "Ufuk Avrupa · MSCA Personel Değişimi · 101182819"
+        },
+        "url": "projects/cover.html"
+      },
+      {
+        "title": {
+          "en": "Properly colored Hamiltonian paths in edge-colored complete bipartite graphs",
+          "tr": "Kenarları renkli iki parçalı tam çizgelerde düzgün renklendirilmiş Hamilton yolları"
+        },
+        "role": {
+          "en": "Researcher",
+          "tr": "Araştırmacı"
+        },
+        "funding": {
+          "en": "TÜBİTAK 1002 · 124F435",
+          "tr": "TÜBİTAK 1002 · 124F435"
+        },
+        "url": "projects/124F435.html"
+      }
+    ],
+    "publications": [
+      {
+        "title": "Properly colored Hamiltonian paths in edge-colored complete bipartite graphs without monochromatic and semi-monochromatic C₄",
+        "venue": "Discrete Applied Mathematics",
+        "year": 2026,
+        "url": "https://doi.org/10.1016/j.dam.2026.06.014"
+      },
+      {
+        "title": "K₁,₂-Isolation in Triangle-Free Cubic Graphs",
+        "venue": "arXiv:2611.39474",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2611.39474"
+      },
+      {
+        "title": "Properly Colored Hamiltonian Paths in Edge-Colored Complete Bipartite Graphs",
+        "venue": "arXiv:2611.38955",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2611.38955"
+      },
+      {
+        "title": "On the Directed Hamilton-Waterloo Problem with Two Cycle Sizes",
+        "venue": "Contributions to Discrete Mathematics",
+        "year": 2025,
+        "url": "https://doi.org/10.55016/ojs/cdm.v20i1.75051"
+      },
+      {
+        "title": "The Directed Uniform Hamilton-Waterloo Problem Involving Even Cycle Sizes",
+        "venue": "Discussiones Mathematicae Graph Theory",
+        "year": 2025,
+        "url": "https://doi.org/10.7151/dmgt.2549"
+      },
+      {
+        "title": "Some New Inequalities on Generalization of Hermite-Hadamard and Bullen Type Inequalities, Applications to Trapezoidal and Midpoint Formula",
+        "venue": "Kragujevac Journal of Mathematics",
+        "year": 2021,
+        "url": "https://doi.org/10.46793/KgJMat2104.647I"
+      }
+    ]
+  },
+  {
+    "id": "tulay-ayyildiz",
+    "name": {
+      "en": "Asst. Prof. Dr. Tülay Ayyıldız",
+      "tr": "Dr. Öğr. Üyesi Tülay Ayyıldız"
+    },
+    "role": {
+      "en": "GRANET research collaborator",
+      "tr": "GRANET araştırma iş birlikçisi"
+    },
+    "affiliation": {
+      "en": "Department of Computer Engineering, Gebze Technical University",
+      "tr": "Gebze Teknik Üniversitesi, Bilgisayar Mühendisliği Bölümü"
+    },
+    "summary": {
+      "en": "I am an applied mathematician who develops algorithms that combine symbolic and numerical computation. I work on certifying polynomial roots, computational methods for optimization, and cryptography. At GRANET, I work with Prof. Dr. Didem Gözüpek on graph problems and optimization, including how integer linear programming can be used in packing coloring.",
+      "tr": "Uygulamalı matematik alanında çalışıyorum ve sembolik hesaplama ile sayısal hesaplamayı birleştiren algoritmalar geliştiriyorum. Polinom köklerinin doğrulanması, optimizasyon için hesaplama yöntemleri ve kriptografi üzerine çalışıyorum. GRANET’te Prof. Dr. Didem Gözüpek ile çizge problemleri ve optimizasyon üzerine çalışıyor, paketleme renklendirmesinde tamsayılı doğrusal programlamanın kullanımını inceliyorum."
+    },
+    "photo": "https://bilmuh.gtu.edu.tr/granet/people/tulay_ayyildiz.jpg",
+    "topics": [
+      {
+        "en": "Symbolic–numeric computation",
+        "tr": "Sembolik ve sayısal hesaplama"
+      },
+      {
+        "en": "Polynomial root and eigenvalue certification",
+        "tr": "Polinom köklerinin ve özdeğerlerin doğrulanması"
+      },
+      {
+        "en": "Polyhedral methods and integer optimization",
+        "tr": "Çokyüzlü yöntemler ve tamsayılı optimizasyon"
+      },
+      {
+        "en": "Cryptography",
+        "tr": "Kriptografi"
+      }
+    ],
+    "external": [
+      {
+        "label": {
+          "en": "GTU faculty profile",
+          "tr": "GTÜ akademik profili"
+        },
+        "url": "https://www.gtu.edu.tr/en/personel/98/59823069/display.aspx"
+      },
+      {
+        "label": {
+          "en": "Personal academic website",
+          "tr": "Kişisel akademik sitesi"
+        },
+        "url": "https://sites.google.com/view/tayyildiz/home"
+      },
+      {
+        "label": {
+          "en": "ALCYON Lab",
+          "tr": "ALCYON Laboratuvarı"
+        },
+        "url": "https://alcyon-lab.github.io/"
+      }
+    ],
+    "projects": [
+      {
+        "title": {
+          "en": "Integer linear programming and packing coloring problems",
+          "tr": "Tamsayılı doğrusal programlama ve paketleme renklendirmesi problemleri"
+        },
+        "role": {
+          "en": "GRANET graduate research · Co-advisor with Prof. Dr. Didem Gözüpek",
+          "tr": "GRANET lisansüstü araştırması · Prof. Dr. Didem Gözüpek ile ortak danışman"
+        },
+        "url": "https://sites.google.com/view/tayyildiz/research#:~:text=Integer%20Linear%20Programming%20and%20Packing%20Coloring%20Problems"
+      },
+      {
+        "title": {
+          "en": "Symbolic–numerical certificates for semidefinite programming and quantum games",
+          "tr": "Yarı tanımlı programlama ve kuantum oyunları için sembolik ve sayısal sertifikalar"
+        },
+        "role": {
+          "en": "PRESTİJ research fellow · Centre Inria de Paris at Sorbonne Université · 2026",
+          "tr": "PRESTİJ araştırma bursiyeri · Sorbonne Üniversitesi, Paris Inria Merkezi · 2026"
+        },
+        "url": "https://www.gtu.edu.tr/en/icerik/8/30375/display.aspx"
+      },
+      {
+        "title": {
+          "en": "Intelligent detection and defense systems against phishing attacks (OSATES)",
+          "tr": "Oltalama saldırılarına karşı akıllı tespit ve savunma sistemi (OSATES)"
+        },
+        "role": {
+          "en": "Principal investigator · NISLAB · YÖK ADEP 2025-A-113-13 · 2025–2028",
+          "tr": "Yürütücü · NISLAB · YÖK ADEP 2025-A-113-13 · 2025–2028"
+        },
+        "url": "projects/2025-A-113-13.html"
+      },
+      {
+        "title": {
+          "en": "Polyhedral Omega: Generalizations and applications (POGA)",
+          "tr": "Polyhedral Omega genelleştirmeleri ve uygulamaları (POGA)"
+        },
+        "role": {
+          "en": "Principal investigator · ALCYON Lab · TÜBİTAK 1001, 122F138 · 2022–2026",
+          "tr": "Yürütücü · ALCYON Laboratuvarı · TÜBİTAK 1001, 122F138 · 2022–2026"
+        },
+        "url": "projects/122F138.html"
+      },
+      {
+        "title": {
+          "en": "Zero-dimensional Hermite method",
+          "tr": "Sıfır boyutlu Hermite yöntemi"
+        },
+        "role": {
+          "en": "Principal investigator · TÜBİTAK 3501, 119F211",
+          "tr": "Yürütücü · TÜBİTAK 3501, 119F211"
+        },
+        "url": "projects/119F211.html"
+      }
+    ],
+    "publications": [
+      {
+        "title": "Certified Real Eigenvalue Location",
+        "venue": "IEEE SYNASC proceedings",
+        "year": 2025,
+        "url": "https://doi.org/10.1109/SYNASC69064.2025.00012"
+      },
+      {
+        "title": "A Julia Package for Polyhedral Omega and Applications",
+        "venue": "ACM Communications in Computer Algebra",
+        "year": 2025,
+        "url": "https://doi.org/10.1145/3712023.3712029"
+      },
+      {
+        "title": "Certified Hermite matrices from approximate roots",
+        "venue": "Journal of Symbolic Computation",
+        "year": 2023,
+        "url": "https://doi.org/10.1016/j.jsc.2022.12.001"
+      },
+      {
+        "title": "Certified Hermite Matrices from Approximate Roots - Univariate Case",
+        "venue": "Mathematical Aspects of Computer and Information Sciences (MACIS 2019), revised proceedings",
+        "year": 2020,
+        "url": "https://doi.org/10.1007/978-3-030-43120-4_1"
+      },
+      {
+        "title": "Certifying solutions to overdetermined and singular polynomial systems over ℚ",
+        "venue": "Journal of Symbolic Computation",
+        "year": 2018,
+        "url": "https://doi.org/10.1016/j.jsc.2017.03.004"
+      }
+    ]
+  }
+]

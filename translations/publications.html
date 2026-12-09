@@ -1,0 +1,39 @@
+  <main id="main" tabindex="-1">
+    <section class="page-intro" aria-labelledby="page-title">
+      <div class="container">
+        <h1 id="page-title">Yayınlar</h1>
+        <p>GRANET’in seçili yayınlarını ve iş birliği yapılan araştırmacıların yürüttüğü projelerin çıktılarını inceleyin. Başlıklar doğrudan yayınevi sayfasına veya ön baskı kaydına açılır.</p>
+      </div>
+    </section>
+
+    <section class="container section publications" aria-labelledby="bibliography-title">
+      <div class="section-heading section-toolbar">
+        <h2 id="bibliography-title">Seçili çalışmalar</h2>
+      </div>
+      <div id="publication-tools" class="publication-tools" hidden>
+        <label class="search-box" for="publication-search">
+          <span class="sr-only">Başlığa, yazara veya yayın yerine göre yayın arayın</span>
+          <span class="search-mark" aria-hidden="true"></span>
+          <input id="publication-search" type="search" placeholder="Başlık, yazar veya yayın yeri" autocomplete="off">
+        </label>
+        <label class="publication-collection" for="publication-collection">
+          <span>Koleksiyon</span>
+          <select id="publication-collection">
+            <option value="all">Tüm çalışmalar</option>
+            <option value="lab">GRANET yayınları</option>
+            <option value="collaborators">İş birliği yapılan araştırmacıların proje çıktıları</option>
+          </select>
+        </label>
+        <div class="filters publication-filters" role="group" aria-label="Yayın konusu">
+          <button type="button" data-topic="all" aria-pressed="true">Tüm konular</button>
+          <button type="button" data-topic="Graph theory" aria-pressed="false">Çizge kuramı</button>
+          <button type="button" data-topic="Network optimization" aria-pressed="false">Ağ optimizasyonu</button>
+        </div>
+      </div>
+      <p id="publication-status" class="result-note" role="status" hidden></p>
+      <ul id="publication-list" class="publication-list"></ul>
+      <p id="publication-empty" class="empty-state" hidden>Aramanızla eşleşen yayın bulunamadı.</p>
+      <button type="button" id="publication-more" class="button button-outline more-button" hidden>Daha fazla yayın göster</button>
+      <noscript><p>Ayrıntılar için <a href="projects.html">proje sayfalarındaki yayın bağlantılarına</a> bakabilirsiniz.</p></noscript>
+    </section>
+  </main>

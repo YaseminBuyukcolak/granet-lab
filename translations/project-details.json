@@ -1,0 +1,937 @@
+[
+  {
+    "group": "active",
+    "summary": "Kentsel ulaşım, afetlere hazırlık ve hizmetlere erişim için kombinatorik optimizasyon.",
+    "slug": "cover",
+    "title": "COVER",
+    "program": "Ufuk Avrupa · MSCA Personel Değişimi",
+    "grant": "101182819",
+    "period": "1 Ocak 2025 – 31 Aralık 2027",
+    "description": [
+      "COVER, gelişmekte olan kentsel sorunlara kombinatorik optimizasyon yöntemleriyle çözüm arar. Personel değişimleri ve ortak araştırmalar yoluyla araştırmacıları ve sektör ortaklarını bir araya getiren uluslararası konsorsiyumu Gebze Teknik Üniversitesi koordine eder.",
+      "Proje, yarı mobil kliniklerin konumlandırılması, toplu taşımaya erişim, kentsel hareketlilik ve afetlere hazırlık konularını çizge kuramı ve tamsayılı programlama yöntemleriyle inceler. Optimizasyon yöntemleri üzerine yapılan araştırmalar, proje ortaklarının çalıştayları ve personel değişimleriyle desteklenir."
+    ],
+    "leads": [
+      {
+        "name": "Prof. Dr. Didem Gözüpek",
+        "role": "COVER koordinatörü · Gebze Teknik Üniversitesi",
+        "url": "https://horizoncover.eu/contacts/"
+      }
+    ],
+    "team": [
+      {
+        "name": "Prof. Dr. Sibel Özkan",
+        "role": "GTÜ Matematik ekibinin proje yürütücüsü",
+        "url": "https://www.gtu.edu.tr/en/personel/573/21919/display.aspx"
+      },
+      {
+        "name": "Dr. Hadi Alizadeh",
+        "role": "Araştırmacı · GTÜ Matematik",
+        "url": "https://www.gtu.edu.tr/en/personel/573/10214130/display.aspx"
+      },
+      {
+        "name": "Dr. Fatih Yetgin",
+        "role": "Genç araştırmacı · GTÜ Matematik",
+        "url": "https://www.gtu.edu.tr/en/personel/573/172192003/display.aspx"
+      },
+      {
+        "name": "Aslıhan Gür",
+        "role": "Doktora öğrencisi · GTÜ Matematik",
+        "url": "https://www.gtu.edu.tr/personel/573/58293051/display.aspx"
+      },
+      {
+        "name": "Emre Nihat Durgun",
+        "role": "Devriye bölgelerinin belirlenmesi çalışmasına katkı · GTÜ Bilgisayar Mühendisliği",
+        "url": "https://www.nihatdurgun.com/"
+      },
+      {
+        "name": "Ebrar Özkan",
+        "role": "Afetlere hazırlık çalışmasına katkı · GTÜ Bilgisayar Mühendisliği"
+      }
+    ],
+    "teamNote": "Bu listede, üniversitenin kamuya açık kayıtlarında adı geçen GTÜ katılımcıları ve katkı veren araştırmacılar yer alır. Konsorsiyumun tamamı COVER’ın ortaklar sayfasında listelenir.",
+    "outputs": [
+      {
+        "title": "Roman Domination in Weighted Graphs",
+        "type": "Dergi makalesi",
+        "venue": "Mathematics, 2026",
+        "url": "https://doi.org/10.3390/math14030466"
+      },
+      {
+        "title": "A Benders Decomposition Approach for the k-Defensive Domination Problem",
+        "type": "Ön baskı",
+        "venue": "arXiv, 2026",
+        "url": "https://arxiv.org/abs/2605.17982"
+      },
+      {
+        "title": "A Benders Decomposition Framework for the k-Defensive Domination Problem",
+        "type": "Genişletilmiş konferans özeti",
+        "venue": "ISCO 2026",
+        "url": "https://isco2026.com.tr/ISCO2026_BookofExtendedAbstracts.pdf#page=39"
+      },
+      {
+        "title": "GTU research presentations on infrastructure planning, patrol zoning, battery swapping, and graph domination",
+        "type": "Çalıştay sunumları",
+        "venue": "3. COVER çalıştayı · University of Cádiz · 7–11 Eylül 2026",
+        "url": "https://www.gtu.edu.tr/en/icerik/8/31713/display.aspx"
+      },
+      {
+        "title": "A Survey Report on Applications of Combinatorial Optimization Methods in Urban Planning and Relevant Mathematical Models",
+        "type": "Proje çıktısı",
+        "url": "https://horizoncover.eu/wp-content/uploads/2026/02/Attachment_0-2.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Avrupa Komisyonu hibe kaydı",
+        "url": "https://cordis.europa.eu/project/id/101182819"
+      },
+      {
+        "label": "COVER konsorsiyum ortakları",
+        "url": "https://horizoncover.eu/partners/"
+      },
+      {
+        "label": "GTÜ Matematik proje kayıtları",
+        "url": "https://www.gtu.edu.tr/kategori/4076/0/display.aspx"
+      }
+    ]
+  },
+  {
+    "group": "active",
+    "summary": "Köşe veya kenar silmenin çizgenin paketleme kromatik sayısına etkisi.",
+    "slug": "124F114",
+    "title": "Çizgelerin paketleme renklendirmesinde kritiklik",
+    "program": "TÜBİTAK 1001",
+    "grant": "124F114",
+    "period": "12 Aralık 2024 – 12 Haziran 2027",
+    "description": [
+      "Paketleme renklendirmesinde i rengini alan iki köşe arasındaki çizge uzaklığı i’den büyük olmalıdır. Proje, bir köşe ya da kenar silindiğinde gerekli en az renk sayısının hangi koşullarda azaldığını inceler.",
+      "Çalışmada kritik çizgeler hakkında yapısal sonuçlar elde edilir. Renklere göre değişen uzaklık eşikleri ve açgözlü bir sıralamayla kullanılabilecek renk sayısı gibi ilgili değişkeler de incelenir."
+    ],
+    "leads": [
+      {
+        "name": "Prof. Dr. Didem Gözüpek",
+        "role": "Proje yürütücüsü · Gebze Teknik Üniversitesi",
+        "url": "https://bilmuh.gtu.edu.tr/~dgozupek/"
+      }
+    ],
+    "team": [
+      {
+        "name": "Dr. Gülnaz Boruzanlı Ekinci",
+        "role": "Araştırmacı · Ege Üniversitesi",
+        "url": "https://unisis.ege.edu.tr/researcher=gulnaz.boruzanli"
+      },
+      {
+        "name": "Aslıhan Gür",
+        "role": "Doktora bursiyeri · GTÜ Matematik",
+        "url": "https://www.gtu.edu.tr/personel/573/58293051/display.aspx"
+      }
+    ],
+    "teamNote": "Bu roller üniversite kayıtları ve araştırmacının kamuya açık proje listesiyle belgelenmiştir. Katkıda bulunan diğer araştırmacılar, bağlantısı verilen çalışmaların yazarları arasında yer alır.",
+    "outputs": [
+      {
+        "title": "Grundy packing coloring of graphs",
+        "type": "Dergi makalesi",
+        "venue": "Discrete Applied Mathematics, 2025",
+        "url": "https://doi.org/10.1016/j.dam.2025.03.024"
+      },
+      {
+        "title": "S-packing chromatic critical graphs",
+        "type": "Dergi makalesi",
+        "venue": "Discrete Applied Mathematics, 2026",
+        "url": "https://doi.org/10.1016/j.dam.2026.01.024"
+      },
+      {
+        "title": "S-packing chromatic critical paths and cycles",
+        "type": "Kabul edilmiş makale metni",
+        "venue": "Discrete Applied Mathematics · arXiv, 2026",
+        "url": "https://arxiv.org/abs/2604.02267"
+      },
+      {
+        "title": "Packing chromatic critical graphs with radius at most 2",
+        "type": "Ön baskı",
+        "venue": "arXiv, 2026",
+        "url": "https://arxiv.org/abs/2605.03912"
+      },
+      {
+        "title": "Packing coloring of graphs with long paths",
+        "type": "Ön baskı",
+        "venue": "arXiv, 2025 · COVER desteği de beyan edilmiştir",
+        "url": "https://arxiv.org/abs/2511.12761"
+      },
+      {
+        "title": "Paketleme Renklendirmesi ve Kenar-Kritik Çizgeler",
+        "type": "Konferans özeti",
+        "venue": "37. Ulusal Matematik Sempozyumu, 2025",
+        "url": "https://www.ums2025.org/docs/ums2025_kitap.pdf#page=28"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Desteklenmesine karar verilen TÜBİTAK projeleri (PDF)",
+        "url": "https://tubitak.gov.tr/sites/default/files/2024-07/Desteklenmesine_Karar_Verilen_Projeler-en.pdf#page=4"
+      },
+      {
+        "label": "GTÜ yıllık faaliyet raporu (PDF)",
+        "url": "https://www.gtu.edu.tr/fileman/Files/UserFiles/sgdb/2025%20Y%C4%B1l%C4%B1%20%C4%B0dare%20Faaliyet%20Raporu.pdf#page=78"
+      },
+      {
+        "label": "Proje tanıtımı (PDF)",
+        "url": "https://bilmuh.gtu.edu.tr/~dgozupek/Announcement-TUBITAK-1001-Didem-G%C3%B6z%C3%BCpek.pdf"
+      },
+      {
+        "label": "Araştırmacının kamuya açık proje listesi",
+        "url": "https://tr.linkedin.com/in/g%C3%BClnaz-boruzanl%C4%B1-ekinci-84025661"
+      }
+    ]
+  },
+  {
+    "group": "collaborator-led",
+    "summary": "Köşe-kenar baskınlığı ve ilişkili izolasyon parametreleri için karakterizasyonlar ve algoritmalar.",
+    "slug": "126F284",
+    "title": "Çizgelerde köşe-kenar baskınlığının yapısal ve algoritmik incelenmesi",
+    "program": "TÜBİTAK 3501 Kariyer Geliştirme Programı",
+    "grant": "126F284",
+    "period": "2026–2029",
+    "description": [
+      "Bir köşe, kendisine veya komşularından birine bitişik olan tüm kenarları baskılar. Proje, köşe-kenar baskınlığının ve ilişkili izolasyon parametrelerinin yapısal özelliklerini ve hesaplama karmaşıklığını inceler.",
+      "İki parçalı ve kirişli çizgelerin alt sınıfları için karakterizasyonlar ve verimli algoritmalar araştırılır. Tüm minimal köşe-kenar baskın kümeleri aynı büyüklükte olan çizgeler incelenir ve yalancı köşe-kenar baskınlığı için bir kuramsal çerçeve geliştirilir."
+    ],
+    "leads": [
+      {
+        "name": "Dr. Yasemin Büyükçolak",
+        "role": "Proje yürütücüsü · Gebze Teknik Üniversitesi",
+        "url": "https://www.gtu.edu.tr/en/personel/573/14219019/display.aspx"
+      }
+    ],
+    "team": [
+      {
+        "name": "Doç. Dr. Gülnaz Boruzanlı Ekinci",
+        "role": "Araştırmacı · Ege Üniversitesi",
+        "url": "https://unisis.ege.edu.tr/researcher=gulnaz.boruzanli"
+      },
+      {
+        "name": "Doç. Dr. Kirsti Kuenzel",
+        "role": "Uluslararası araştırmacı · Trinity College",
+        "url": "https://internet3.trincoll.edu/facProfiles/Default.aspx?fid=1480039"
+      },
+      {
+        "name": "Hatice Şanlı Ağbaht",
+        "role": "Çalışmaya katkı veren lisansüstü öğrenci · Ege Üniversitesi"
+      },
+      {
+        "name": "Bahtınur Şener",
+        "role": "Çalışmaya katkı veren lisansüstü öğrenci · Ege Üniversitesi"
+      }
+    ],
+    "teamNote": "GTÜ proje duyurusunda iki araştırmacının adı yer alır. Katkıda bulunan lisansüstü öğrenciler proje yürütücüsünün proje kaydında belirtilmiştir.",
+    "outputs": [
+      {
+        "title": "Well-VE-Dominated Graphs",
+        "type": "Ön baskı",
+        "venue": "arXiv · 2026’da güncellendi",
+        "url": "https://arxiv.org/abs/2512.12231v2"
+      },
+      {
+        "title": "Girth Bounds for Well-ve-Covered Graphs",
+        "type": "Ön baskı",
+        "venue": "arXiv · 2026",
+        "url": "https://arxiv.org/abs/2612.08962"
+      },
+      {
+        "title": "K₁,₂-Isolation in Triangle-Free Cubic Graphs",
+        "type": "Ön baskı",
+        "venue": "arXiv · 2026 · Fatih Yetgin ile ortak çalışma",
+        "url": "https://arxiv.org/abs/2611.39474"
+      }
+    ],
+    "sources": [
+      {
+        "label": "GTÜ yürütücü profili ve proje listesi",
+        "url": "https://www.gtu.edu.tr/personel/573/14219019/display.aspx"
+      },
+      {
+        "label": "GTÜ proje ve ekip duyurusu",
+        "url": "https://www.gtu.edu.tr/en/icerik/8/31032/display.aspx"
+      },
+      {
+        "label": "Yürütücünün proje kaydı",
+        "url": "https://tr.linkedin.com/in/yasemin-b%C3%BCy%C3%BCk%C3%A7olak-64220815"
+      }
+    ]
+  },
+  {
+    "group": "collaborator-led",
+    "summary": "Dışbükey iki parçalı çizgelerde çakışmasız renklendirme için renk sınırları ve hesaplama karmaşıklığı.",
+    "slug": "126F399",
+    "title": "Dışbükey iki parçalı çizgelerde kısmi çakışmasız açık komşuluk renklendirmesi",
+    "program": "TÜBİTAK 1002-A Hızlı Destek",
+    "grant": "126F399",
+    "period": "Başlangıç: 15 Aralık 2026 · 12 ay",
+    "description": [
+      "Kısmi çakışmasız açık komşuluk renklendirmesinde bazı köşeler renksiz kalabilir. Her köşenin açık komşuluğunda en az bir rengin tam olarak bir kez kullanılması gerekir.",
+      "Proje, dışbükey iki parçalı çizgelerde renk sayısının sabit bir üst sınırı olup olmadığını, bir veya iki rengin hangi koşullarda yeterli olduğunu ve en iyi renklendirmeyi bulmanın hesaplama karmaşıklığını inceler."
+    ],
+    "leads": [
+      {
+        "name": "Dr. Yasemin Büyükçolak",
+        "role": "Proje yürütücüsü · Gebze Teknik Üniversitesi",
+        "url": "https://www.gtu.edu.tr/en/personel/573/14219019/display.aspx"
+      }
+    ],
+    "team": [],
+    "teamNote": "GTÜ duyurusunda proje yürütücüsünün adı ve lisansüstü bursiyer planı yer alır.",
+    "outputs": [],
+    "sources": [
+      {
+        "label": "GTÜ proje desteği duyurusu",
+        "url": "https://www.gtu.edu.tr/en/icerik/8/32034/display.aspx"
+      }
+    ]
+  },
+  {
+    "group": "collaborator-led",
+    "summary": "İki parçalı tam çizgelerde ardışık kenarları farklı renkte olan Hamilton yollarının varlık koşulları.",
+    "slug": "124F435",
+    "title": "Kenarları renkli iki parçalı tam çizgelerde düzgün renklendirilmiş Hamilton yolları",
+    "program": "TÜBİTAK 1002 Hızlı Destek",
+    "grant": "124F435",
+    "period": "16 Mayıs 2025 – 16 Mayıs 2026",
+    "description": [
+      "Projede, kenarları renkli bir iki parçalı tam çizgede tüm köşelerden geçen ve ardışık kenarları farklı renkte olan bir yolun hangi koşullarda var olduğu incelendi.",
+      "Çalışma, iki rengin kullanıldığı durumu ve dört uzunluklu döngülerde belirli tek renkli veya yarı tek renkli desenlerin bulunmadığı çizge sınıflarını ele aldı."
+    ],
+    "leads": [
+      {
+        "name": "Dr. Yasemin Büyükçolak",
+        "role": "Proje yürütücüsü · Gebze Teknik Üniversitesi",
+        "url": "https://www.gtu.edu.tr/en/personel/573/14219019/display.aspx"
+      }
+    ],
+    "team": [
+      {
+        "name": "Dr. Fatih Yetgin",
+        "role": "Araştırmacı · Gebze Teknik Üniversitesi",
+        "url": "https://www.gtu.edu.tr/en/personel/573/172192003/display.aspx"
+      }
+    ],
+    "outputs": [
+      {
+        "title": "Properly Colored Hamiltonian Paths in 2-Edge-Colored Complete Bipartite Graphs",
+        "type": "Dergi makalesi",
+        "venue": "Hacettepe Journal of Mathematics and Statistics · 2026",
+        "url": "https://doi.org/10.15672/hujms.1797958"
+      },
+      {
+        "title": "Properly Colored Hamiltonian Paths in Edge-Colored Complete Bipartite Graphs Without Monochromatic and Semi-Monochromatic C₄",
+        "type": "Dergi makalesi",
+        "venue": "Discrete Applied Mathematics · 2026",
+        "url": "https://doi.org/10.1016/j.dam.2026.06.014"
+      },
+      {
+        "title": "Properly Colored Hamiltonian Paths in Edge-Colored Complete Bipartite Graphs",
+        "type": "Ön baskı",
+        "venue": "arXiv · 2026",
+        "url": "https://arxiv.org/abs/2611.38955"
+      },
+      {
+        "title": "Properly Colored Hamiltonian Paths in 2-Edge-Colored Complete Bipartite Graphs",
+        "type": "Konferans sunumu",
+        "venue": "International Conference on Mathematics and Computers with Applications (MCWA) · 16–18 Temmuz 2025 · Marmara Üniversitesi, İstanbul ev sahipliğinde çevrim içi sunum",
+        "url": "https://drive.google.com/file/d/1CeKrn6SpfCN8onKMkfjxlCjOeefc1-x_/view?usp=sharing#page=322"
+      },
+      {
+        "title": "Kenar Renkli İki Parçalı Tam Çizgelerde Bazı Özel Koşullar Altında Düzgün Renklendirilmiş Hamilton Yolu Bulma",
+        "type": "Konferans özeti",
+        "venue": "37. Ulusal Matematik Sempozyumu (UMS) · 1–4 Eylül 2025 · Antalya",
+        "url": "https://www.ums2025.org/docs/ums2025_kitap.pdf#page=76"
+      },
+      {
+        "title": "Properly Colored Hamiltonian Paths in Edge-Colored Complete Bipartite Graphs Without Monochromatic and Semi-Monochromatic C₄",
+        "type": "İlgili çalıştay sunumu",
+        "venue": "Workshop on Graph Theory and Its Applications XII (WGT 2025) · 24 Ekim 2025 · Boğaziçi Üniversitesi, İstanbul",
+        "url": "https://bilmuh.gtu.edu.tr/~dgozupek/wgt2025/AbstractBooklet-WGT-2025.pdf#page=7"
+      }
+    ],
+    "sources": [
+      {
+        "label": "GTÜ faaliyet raporunda proje kaydı (PDF)",
+        "url": "https://www.gtu.edu.tr/fileman/Files/UserFiles/sgdb/2025%20Y%C4%B1l%C4%B1%20%C4%B0dare%20Faaliyet%20Raporu.pdf#page=79"
+      },
+      {
+        "label": "GTÜ Matematik proje ekibi kaydı",
+        "url": "https://www.gtu.edu.tr/en/kategori/4076/0/display.aspx"
+      }
+    ]
+  },
+  {
+    "group": "collaborator-led",
+    "summary": "Oltalama girişimlerinin tespiti ve zamanında savunma müdahalesi üzerine NISLAB araştırması.",
+    "slug": "2025-A-113-13",
+    "title": "Oltalama saldırılarına karşı akıllı tespit ve savunma sistemleri (OSATES)",
+    "program": "YÖK ADEP · NISLAB",
+    "grant": "2025-A-113-13",
+    "period": "12 Eylül 2025 – 11 Eylül 2028",
+    "description": [
+      "OSATES, oltalama saldırılarının gerçek zamanlı tespiti ve bu saldırılara karşı savunma üzerine bir NISLAB projesidir. Gebze Teknik Üniversitesi, Piri Reis Üniversitesi ve Yıldız Teknik Üniversitesi’nden araştırmacıları bir araya getirir."
+    ],
+    "leads": [
+      {
+        "name": "Dr. Öğr. Üyesi Tülay Ayyıldız",
+        "role": "Proje yürütücüsü",
+        "url": "../people/tulay-ayyildiz.html"
+      }
+    ],
+    "team": [
+      {
+        "name": "İbrahim Soğukpınar",
+        "role": "İş birlikçisi · Piri Reis Üniversitesi"
+      },
+      {
+        "name": "Arzu Kakışım",
+        "role": "İş birlikçisi · Yıldız Teknik Üniversitesi"
+      }
+    ],
+    "outputs": [],
+    "sources": [
+      {
+        "label": "GTÜ faaliyet raporu (PDF)",
+        "url": "https://www.gtu.edu.tr/fileman/Files/UserFiles/sgdb/2025%20Y%C4%B1l%C4%B1%20%C4%B0dare%20Faaliyet%20Raporu.pdf#page=60"
+      },
+      {
+        "label": "Tülay Ayyıldız’ın proje listesi",
+        "url": "https://sites.google.com/view/tayyildiz/research"
+      }
+    ]
+  },
+  {
+    "group": "collaborator-led",
+    "summary": "Polyhedral Omega yöntemi ve kombinatorik sayma uygulamaları için hesaplama yöntemleri ve yazılım.",
+    "slug": "122F138",
+    "title": "Polyhedral Omega genelleştirmeleri ve uygulamaları (POGA)",
+    "program": "TÜBİTAK 1001 · ALCYON Laboratuvarı",
+    "grant": "122F138",
+    "period": "15 Ekim 2022 – 15 Nisan 2026",
+    "description": [
+      "POGA, doğrusal eşitsizlik sistemleri için üreteç fonksiyonları hesaplamaya yönelik Polyhedral Omega yönteminin genelleştirilmesini ele alır. Çalışma, sayma uygulamalarını ve Julia dilinde bir uygulamayı da kapsar."
+    ],
+    "leads": [
+      {
+        "name": "Dr. Öğr. Üyesi Tülay Ayyıldız",
+        "role": "Proje yürütücüsü",
+        "url": "../people/tulay-ayyildiz.html"
+      }
+    ],
+    "team": [
+      {
+        "name": "Deniz Naz Demirel",
+        "role": "İş birlikçisi"
+      },
+      {
+        "name": "İsmail Tapan",
+        "role": "İş birlikçisi"
+      },
+      {
+        "name": "Zafeirakis Zafeirakopoulos",
+        "role": "İş birlikçisi · Atina Üniversitesi",
+        "url": "https://zafeirakopoulos.github.io/"
+      }
+    ],
+    "teamNote": "GTÜ’nün daha güncel proje kaydında yürütücü olarak Tülay Ayyıldız, ilk TÜBİTAK destek listesinde ise Zafeirakis Zafeirakopoulos yer alıyor.",
+    "outputs": [
+      {
+        "title": "A Julia Package for Polyhedral Omega and Applications",
+        "url": "https://doi.org/10.1145/3712023.3712029",
+        "venue": "ACM Communications in Computer Algebra",
+        "year": 2024,
+        "type": "İlgili yazılım makalesi"
+      }
+    ],
+    "sources": [
+      {
+        "label": "GTÜ faaliyet raporu (PDF)",
+        "url": "https://www.gtu.edu.tr/fileman/Files/UserFiles/sgdb/2025%20Y%C4%B1l%C4%B1%20%C4%B0dare%20Faaliyet%20Raporu.pdf#page=77"
+      },
+      {
+        "label": "İlk TÜBİTAK destek listesi (PDF)",
+        "url": "https://tubitak.gov.tr/sites/default/files/26720/2022_yili_1._donem_1001-desteklenmesine_karar_verilen_projeler.pdf#page=13"
+      },
+      {
+        "label": "Tülay Ayyıldız’ın proje listesi",
+        "url": "https://sites.google.com/view/tayyildiz/research"
+      }
+    ]
+  },
+  {
+    "group": "collaborator-led",
+    "summary": "Polinom köklerinin özelliklerini sayısal yaklaşımlarından doğrulamaya yönelik yöntemler.",
+    "slug": "119F211",
+    "title": "Sıfır boyutlu Hermite yöntemi",
+    "program": "TÜBİTAK 3501",
+    "grant": "119F211",
+    "period": "2020–2022",
+    "description": [
+      "Proje, sıfır boyutlu polinom sistemleri için sembolik-sayısal yöntemler geliştirir. Yaklaşık sayısal çözümlerden hareketle kökler hakkında doğrulanmış sonuçlar elde etmek için Hermite matrisleri kullanılır."
+    ],
+    "leads": [
+      {
+        "name": "Dr. Öğr. Üyesi Tülay Ayyıldız",
+        "role": "Proje yürütücüsü",
+        "url": "../people/tulay-ayyildiz.html"
+      }
+    ],
+    "team": [
+      {
+        "name": "Agnes Szanto",
+        "role": "İş birlikçisi · North Carolina State University"
+      }
+    ],
+    "outputs": [
+      {
+        "title": "Certified Hermite matrices from approximate roots",
+        "url": "https://doi.org/10.1016/j.jsc.2022.12.001",
+        "venue": "Journal of Symbolic Computation",
+        "year": 2023,
+        "type": "Dergi makalesi"
+      },
+      {
+        "title": "Certified Hermite Matrices from Approximate Roots – Univariate Case",
+        "url": "https://doi.org/10.1007/978-3-030-43120-4_1",
+        "venue": "Mathematical Aspects of Computer and Information Sciences (MACIS)",
+        "year": 2020,
+        "type": "Konferans bildirisi"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Tülay Ayyıldız’ın proje listesi",
+        "url": "https://sites.google.com/view/tayyildiz/research"
+      },
+      {
+        "label": "Dergi makalesindeki proje desteği beyanı",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0747717122001171"
+      }
+    ]
+  },
+  {
+    "group": "completed",
+    "summary": "Baskın kümeler ve tam baskın kümeler üzerine yapısal sorular.",
+    "slug": "118E799",
+    "title": "Çizgelerde baskınlık ve tam baskınlık",
+    "program": "TÜBİTAK 1001",
+    "grant": "118E799",
+    "period": "2019–2021",
+    "description": [
+      "Projede çizgelerde baskınlığa ilişkin yapısal ve algoritmik sorular incelendi. Bir tam baskın kümede, kümenin kendi üyeleri de dahil olmak üzere her köşenin küme içinde bir komşusu bulunmalıdır. Minimal tam baskın kümelerinin veya tam baskın dizilerinin hepsi aynı büyüklükte olan çizgeler ile eşlemelerin benzer tekbiçimlilik özellikleri araştırıldı."
+    ],
+    "leads": [
+      {
+        "name": "Prof. Dr. Didem Gözüpek",
+        "role": "Proje yürütücüsü",
+        "url": "https://bilmuh.gtu.edu.tr/~dgozupek/"
+      }
+    ],
+    "team": [
+      {
+        "name": "Dr. Yasemin Büyükçolak",
+        "role": "Proje bursiyeri",
+        "url": "../people.html#yasemin-buyukcolak"
+      }
+    ],
+    "teamNote": "Kamuya açık proje listesinde yürütücünün adı yer alır. Bursiyerlik bilgisi Yasemin Büyükçolak’ın proje geçmişinde kayıtlıdır.",
+    "outputs": [
+      {
+        "title": "Equimatchable bipartite graphs",
+        "type": "Dergi makalesi",
+        "venue": "Discussiones Mathematicae Graph Theory · 2023",
+        "url": "https://doi.org/10.7151/dmgt.2356"
+      },
+      {
+        "title": "Edge-Critical Equimatchable Bipartite Graphs",
+        "type": "Konferans bildirisi",
+        "venue": "MACIS 2019 · Equimatchable bipartite graphs çalışmasının ilk sürümü",
+        "url": "https://doi.org/10.1007/978-3-030-43120-4_21"
+      },
+      {
+        "title": "Defensive domination in proper interval graphs",
+        "type": "Dergi makalesi",
+        "venue": "Discrete Applied Mathematics · 2023",
+        "url": "https://doi.org/10.1016/j.dam.2023.01.016"
+      },
+      {
+        "title": "Triangle-free equimatchable graphs",
+        "type": "Dergi makalesi",
+        "venue": "Journal of Graph Theory · 2022",
+        "url": "https://doi.org/10.1002/jgt.22750"
+      },
+      {
+        "title": "On graphs all of whose total dominating sequences have the same length",
+        "type": "Dergi makalesi",
+        "venue": "Discrete Mathematics · 2021",
+        "url": "https://doi.org/10.1016/j.disc.2021.112492"
+      },
+      {
+        "title": "Well-totally-dominated graphs",
+        "type": "Dergi makalesi",
+        "venue": "Ars Mathematica Contemporanea · 2021",
+        "url": "https://doi.org/10.26493/1855-3974.2465.571"
+      },
+      {
+        "title": "Almost well-dominated bipartite graphs with minimum degree at least two",
+        "type": "Dergi makalesi",
+        "venue": "RAIRO – Operations Research · 2021",
+        "url": "https://doi.org/10.1051/ro/2020042"
+      },
+      {
+        "title": "Upper paired domination versus upper domination",
+        "type": "Dergi makalesi",
+        "venue": "Discrete Mathematics & Theoretical Computer Science · 2021",
+        "url": "https://dmtcs.episciences.org/8823"
+      }
+    ],
+    "sources": [
+      {
+        "label": "GTÜ laboratuvar proje kaydı",
+        "url": "https://www.gtu.edu.tr/kategori/2587/0/display.aspx"
+      },
+      {
+        "label": "Yürütücünün proje listesi",
+        "url": "https://bilmuh.gtu.edu.tr/~dgozupek/projects.html"
+      }
+    ]
+  },
+  {
+    "group": "completed",
+    "summary": "Ardışık farklı renkli kenarlar arasındaki geçişlerin maliyetli olduğu çizge optimizasyonu.",
+    "slug": "114E731",
+    "title": "Çizge kuramında yeniden yükleme maliyeti kavramı: Kombinatorik bir analiz",
+    "program": "TÜBİTAK–CNRS İkili İş Birliği Programı",
+    "grant": "114E731",
+    "period": "Mayıs 2015 – Mayıs 2017",
+    "description": [
+      "Bu Türkiye–Fransa iş birliği projesi, bir rota bir köşeden geçerken farklı kenar türleri arasındaki geçişin maliyetini inceledi. Model, yükün bir taşıma türünden diğerine aktarılması gibi durumları temsil eder. Kenarları renkli çizgelerde en düşük maliyetli döngü örtülerini ve kapsayan yapıları bulmak bu optimizasyon problemlerine örnektir."
+    ],
+    "leads": [
+      {
+        "name": "Prof. Dr. Didem Gözüpek",
+        "role": "Türkiye proje yürütücüsü",
+        "url": "https://bilmuh.gtu.edu.tr/~dgozupek/"
+      },
+      {
+        "name": "Ignasi Sau",
+        "role": "Fransa koordinatörü",
+        "url": "https://www.lirmm.fr/~sau/"
+      }
+    ],
+    "team": [
+      {
+        "name": "Prof. Dr. Sibel Özkan",
+        "role": "Türkiye ekibinde proje ortağı",
+        "url": "https://www.gtu.edu.tr/en/personel/573/21919/display.aspx"
+      }
+    ],
+    "teamNote": "Listelenen roller, üniversitenin yayımladığı proje listesinde ve Ignasi Sau’nun araştırma raporunda belirtilmiştir.",
+    "outputs": [
+      {
+        "title": "Minimum Reload Cost Graph Factors",
+        "type": "Dergi makalesi",
+        "venue": "Theory of Computing Systems · 2021",
+        "url": "https://doi.org/10.1007/s00224-020-10012-x"
+      },
+      {
+        "title": "Parameterized complexity of finding a spanning tree with minimum reload cost diameter",
+        "type": "Dergi makalesi",
+        "venue": "Networks · 2020",
+        "url": "https://doi.org/10.1002/net.21923"
+      },
+      {
+        "title": "Parameterized Complexity of Finding a Spanning Tree with Minimum Reload Cost Diameter",
+        "type": "Konferans bildirisi",
+        "venue": "IPEC 2017",
+        "url": "https://doi.org/10.4230/LIPIcs.IPEC.2017.3"
+      },
+      {
+        "title": "Minimum reload cost cycle cover in complete graphs",
+        "type": "Dergi makalesi",
+        "venue": "Networks · 2019",
+        "url": "https://doi.org/10.1002/net.21884"
+      },
+      {
+        "title": "Minimum reload cost cycle cover in complete graphs",
+        "type": "Çalıştay sunumu",
+        "venue": "3rd İstanbul Design Theory, Graph Theory and Combinatorics Workshop · 2016",
+        "url": "https://web.archive.org/web/20160616202406id_/http://home.ku.edu.tr/~eyazici/Research/Design2016/conference-program.htm"
+      },
+      {
+        "title": "On one extension of Dirac’s theorem on Hamiltonicity",
+        "type": "Dergi makalesi",
+        "venue": "Discrete Applied Mathematics · 2019",
+        "url": "https://doi.org/10.1016/j.dam.2017.01.011"
+      },
+      {
+        "title": "Parameterized complexity of the MINCCA problem on graphs of bounded decomposability",
+        "type": "Dergi makalesi",
+        "venue": "Theoretical Computer Science · 2017",
+        "url": "https://doi.org/10.1016/j.tcs.2017.06.013"
+      },
+      {
+        "title": "Parameterized Complexity of the MINCCA Problem on Graphs of Bounded Decomposability",
+        "type": "Konferans bildirisi",
+        "venue": "WG 2016 · ilk sürüm",
+        "url": "https://doi.org/10.1007/978-3-662-53536-3_17"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Yürütücünün proje listesi",
+        "url": "https://bilmuh.gtu.edu.tr/~dgozupek/projects.html"
+      },
+      {
+        "label": "CNRS koordinasyonu ve proje ortakları (PDF)",
+        "url": "https://www.lirmm.fr/~sau/HDR_Ignasi_Sau.pdf#page=16"
+      }
+    ]
+  },
+  {
+    "group": "completed",
+    "summary": "Farklı ağ alanlarında kaynak tahsisi ve enerji verimli sanal ağ yerleştirme.",
+    "slug": "114E245",
+    "title": "Federe yazılım tanımlı ağlarda kaynak yönetimi için enerji verimliliği ve adalet",
+    "program": "TÜBİTAK 1001",
+    "grant": "114E245",
+    "period": "2014–2017",
+    "description": [
+      "Projede, birden çok yönetim alanında çalışan yazılım tanımlı ağlar için enerji kullanımını dikkate alan kaynak tahsisi incelendi. Bir araştırma kolu, bant genişliği ve işlemci kapasitesi kısıtları altında sanal ağ isteklerini fiziksel altyapıya yerleştirmeyi ele aldı. Diğer kol ise enerji tasarrufunun katılımcı alanlar arasında paylaşımını gözeten yönlendirme politikalarını inceledi."
+    ],
+    "leads": [
+      {
+        "name": "Prof. Dr. Didem Gözüpek",
+        "role": "Proje yürütücüsü",
+        "url": "https://bilmuh.gtu.edu.tr/~dgozupek/"
+      }
+    ],
+    "team": [
+      {
+        "name": "Dr. Yasemin Büyükçolak",
+        "role": "Proje bursiyeri",
+        "url": "../people.html#yasemin-buyukcolak"
+      }
+    ],
+    "teamNote": "Kamuya açık proje listesinde yürütücünün adı yer alır. Bursiyerlik bilgisi Yasemin Büyükçolak’ın proje geçmişinde kayıtlıdır.",
+    "outputs": [
+      {
+        "title": "Energy efficient virtual network embedding for federated software-defined networks",
+        "type": "Dergi makalesi",
+        "venue": "International Journal of Communication Systems · 2019",
+        "url": "https://doi.org/10.1002/dac.3912"
+      },
+      {
+        "title": "Energy-fair and flexible bandwidth-based routing in multi-domain green networks",
+        "type": "Dergi makalesi",
+        "venue": "IET Communications · 2019",
+        "url": "https://doi.org/10.1049/iet-com.2018.5122"
+      },
+      {
+        "title": "Energy-fair routing in multi-domain green networks",
+        "type": "Konferans bildirisi",
+        "venue": "IEEE SoftCOM 2015",
+        "url": "https://doi.org/10.1109/SOFTCOM.2015.7314090"
+      },
+      {
+        "title": "A survey on energy efficiency in software defined networks",
+        "type": "Derleme makalesi",
+        "venue": "Computer Networks · 2017",
+        "url": "https://doi.org/10.1016/j.comnet.2016.12.012"
+      }
+    ],
+    "sources": [
+      {
+        "label": "GTÜ laboratuvar proje kaydı",
+        "url": "https://www.gtu.edu.tr/kategori/2587/0/display.aspx"
+      },
+      {
+        "label": "Yürütücünün proje listesi",
+        "url": "https://bilmuh.gtu.edu.tr/~dgozupek/projects.html"
+      }
+    ]
+  },
+  {
+    "group": "completed",
+    "summary": "Trafik aktarımının enerji gereksinimini hesaba katan yönlendirme ve kaynak tahsisi modelleri.",
+    "slug": "113E567",
+    "title": "Yeşil ağlar için kaynak tahsisi ve yönlendirme",
+    "program": "TÜBİTAK 3501 Kariyer Geliştirme Programı",
+    "grant": "113E567",
+    "period": "2014–2017",
+    "description": [
+      "Projede ağ bağlantılarının ve aktarma düğümlerinin enerji tüketimini hesaba katan yönlendirme ve kaynak tahsisi modelleri incelendi. Proje çıktıları, örtü ağlarında enerji tasarrufu ile yol çeşitliliği arasındaki dengeyi, yazılım tanımlı ağlarda sinyalleşme yükünü ve bilişsel radyo ağlarında kanal değiştirme maliyetini ele alır."
+    ],
+    "leads": [
+      {
+        "name": "Prof. Dr. Didem Gözüpek",
+        "role": "Proje yürütücüsü",
+        "url": "https://bilmuh.gtu.edu.tr/~dgozupek/"
+      }
+    ],
+    "team": [
+      {
+        "name": "Dr. Yasemin Büyükçolak",
+        "role": "Proje bursiyeri",
+        "url": "../people.html#yasemin-buyukcolak"
+      },
+      {
+        "name": "Hadi Alizadeh",
+        "role": "Lisansüstü araştırmacı · tezi bu projeyle desteklendi",
+        "url": "https://tezara.org/theses/422122"
+      }
+    ],
+    "teamNote": "Proje listesinde yürütücünün adı yer alır. Diğer roller bir proje geçmişinde ve fonlanan bir yüksek lisans tezinde belgelenmiştir.",
+    "outputs": [
+      {
+        "title": "Signalling cost-aware routing for green networks",
+        "type": "Dergi makalesi",
+        "venue": "IET Communications · 2020",
+        "url": "https://doi.org/10.1049/iet-com.2019.1210"
+      },
+      {
+        "title": "Complexity of edge coloring with minimum reload/changeover costs",
+        "type": "Dergi makalesi",
+        "venue": "Networks · 2019",
+        "url": "https://doi.org/10.1002/net.21867"
+      },
+      {
+        "title": "Constructing minimum changeover cost arborescences in bounded treewidth graphs",
+        "type": "Dergi makalesi",
+        "venue": "Theoretical Computer Science · 2016",
+        "url": "https://doi.org/10.1016/j.tcs.2016.01.022"
+      },
+      {
+        "title": "Constructing minimum changeover cost arborescences in bounded treewidth graphs",
+        "type": "Çalıştay bildirisi",
+        "venue": "Cologne-Twente Workshop on Graphs and Combinatorial Optimization · 2015",
+        "url": "https://bilmuh.gtu.edu.tr/~dgozupek/Gozupek_CTW15_Treewidth.pdf"
+      },
+      {
+        "title": "Joint overlay routing and relay assignment for green networks",
+        "type": "Dergi makalesi",
+        "venue": "Computer Networks · 2015",
+        "url": "https://doi.org/10.1016/j.comnet.2015.01.005"
+      },
+      {
+        "title": "Channel Switching Cost-Aware Resource Allocation for Multi-hop Cognitive Radio Networks with a Single Transceiver",
+        "type": "Konferans bildirisi",
+        "venue": "ADHOCNETS 2014",
+        "url": "https://doi.org/10.1007/978-3-319-13329-4_14"
+      }
+    ],
+    "sources": [
+      {
+        "label": "GTÜ laboratuvar proje kaydı",
+        "url": "https://www.gtu.edu.tr/kategori/2587/0/display.aspx"
+      },
+      {
+        "label": "Yürütücünün proje listesi",
+        "url": "https://bilmuh.gtu.edu.tr/~dgozupek/projects.html"
+      }
+    ]
+  },
+  {
+    "group": "completed",
+    "summary": "Enerji tasarrufunun paylaşımını gözeten, ağ alanları arası yönlendirme.",
+    "slug": "2014-A27",
+    "title": "Çok alanlı yeşil ağlarda enerjiyi adil paylaştıran yönlendirme",
+    "program": "GTÜ Bilimsel Araştırma Projeleri (BAP)",
+    "grant": "2014 A27",
+    "period": "2014–2016",
+    "description": [
+      "Projede, enerji kullanımını dikkate alarak bağımsız yönetilen ağ alanları arasında trafiğin nasıl yönlendirilebileceği incelendi. Adalet sorusu, farklı talep ve işletim kısıtlarına sahip alanlar arasında enerji tasarrufunun nasıl paylaşılacağıydı."
+    ],
+    "leads": [
+      {
+        "name": "Prof. Dr. Didem Gözüpek",
+        "role": "Proje yürütücüsü",
+        "url": "https://bilmuh.gtu.edu.tr/~dgozupek/"
+      }
+    ],
+    "team": [],
+    "teamNote": "Kamuya açık proje kayıtlarında yürütücünün adı yer alır. Bu kayıtlarda proje ekibi listelenmemiştir.",
+    "outputs": [],
+    "sources": [
+      {
+        "label": "Yürütücünün proje listesi",
+        "url": "https://bilmuh.gtu.edu.tr/~dgozupek/projects.html"
+      }
+    ]
+  },
+  {
+    "group": "completed",
+    "summary": "Yazılım tanımlı denetim yoluyla sanal ağlara kaynak tahsisi üzerine üniversite-sanayi araştırması.",
+    "slug": "argela-virtual-networks",
+    "title": "Sanal ağlarda kaynak yönetimine yazılım tanımlı ağ yaklaşımı",
+    "program": "Üniversite-sanayi iş birliği · Argela Technologies",
+    "grant": null,
+    "period": "2014–2015",
+    "description": [
+      "Bu üniversite-sanayi projesinde, yazılım tanımlı denetimle ortak altyapının sanal ağlara nasıl tahsis edilebileceği incelendi. Sanal bağlantılar ve düğümler, her ağın kullanabileceği kapasiteye uyularak fiziksel kaynaklara yerleştirilmelidir."
+    ],
+    "leads": [
+      {
+        "name": "Prof. Dr. Didem Gözüpek",
+        "role": "Proje yürütücüsü",
+        "url": "https://bilmuh.gtu.edu.tr/~dgozupek/"
+      }
+    ],
+    "team": [],
+    "teamNote": "Üniversite kayıtları yürütücüyü ve projeyi fonlayan şirketi belirtir. Bu kayıtlarda proje ekibi listelenmemiştir.",
+    "outputs": [],
+    "sources": [
+      {
+        "label": "GTÜ laboratuvar kaydı",
+        "url": "https://www.gtu.edu.tr/kategori/2587/0/display.aspx"
+      },
+      {
+        "label": "Yürütücünün proje listesi",
+        "url": "https://bilmuh.gtu.edu.tr/~dgozupek/projects.html"
+      }
+    ]
+  },
+  {
+    "group": "completed",
+    "summary": "Farklı türde kenarlar arasındaki geçişlere maliyet atayan kombinatorik problemler.",
+    "slug": "2013-A24",
+    "title": "En düşük geçiş maliyetli çizge problemleri",
+    "program": "GTÜ Bilimsel Araştırma Projeleri (BAP)",
+    "grant": "2013 A24",
+    "period": "2013–2015",
+    "description": [
+      "Projede, kenarlar arasındaki geçişlerin renklerine bağlı bir maliyet doğurduğu çizge optimizasyonu problemleri incelendi. Köklü bir kapsayan ağaçta aynı geçiş, kökten yaprağa giden birden çok yolda kullanılabilir. Geçiş maliyeti modelinde o geçişin maliyeti bir kez hesaplanır. Proje kapsamında yayımlanan makale, en düşük maliyetli ağaçları bulmanın hangi durumlarda zor olduğunu inceler ve kısıtlı durumlar için algoritmalar sunar."
+    ],
+    "leads": [
+      {
+        "name": "Prof. Dr. Didem Gözüpek",
+        "role": "Proje yürütücüsü",
+        "url": "https://bilmuh.gtu.edu.tr/~dgozupek/"
+      }
+    ],
+    "team": [],
+    "teamNote": "Kamuya açık proje kayıtlarında yürütücünün adı yer alır. Makalede yazarlar listelenmiştir. Proje kayıtlarında ayrıca bir ekip listesi bulunmamaktadır.",
+    "outputs": [
+      {
+        "title": "On the complexity of constructing minimum changeover cost arborescences",
+        "type": "Dergi makalesi",
+        "venue": "Theoretical Computer Science · 2014",
+        "url": "https://doi.org/10.1016/j.tcs.2014.03.023"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Yürütücünün proje listesi",
+        "url": "https://bilmuh.gtu.edu.tr/~dgozupek/projects.html"
+      },
+      {
+        "label": "Makalenin fon desteği beyanı (PDF)",
+        "url": "https://bilmuh.gtu.edu.tr/~dgozupek/Gozupek_TCS14.pdf#page=1"
+      }
+    ]
+  }
+]

@@ -1,0 +1,937 @@
+[
+  {
+    "group": "active",
+    "summary": "Combinatorial optimization for urban mobility, disaster preparedness, and access to services.",
+    "slug": "cover",
+    "title": "COVER",
+    "program": "Horizon Europe · MSCA Staff Exchanges",
+    "grant": "101182819",
+    "period": "1 January 2025 – 31 December 2027",
+    "description": [
+      "Combinatorial Optimisation for Versatile Applications to Emerging Urban Problems (COVER) connects researchers and industry partners through staff exchanges and joint research. Gebze Technical University coordinates the international consortium.",
+      "The project uses graph theory and integer programming to study the placement of semi-mobile clinics, public transport accessibility, urban mobility, and disaster preparedness. It combines research on optimization methods with workshops and exchanges among its partners."
+    ],
+    "leads": [
+      {
+        "name": "Prof. Dr. Didem Gözüpek",
+        "role": "COVER coordinator · Gebze Technical University",
+        "url": "https://horizoncover.eu/contacts/"
+      }
+    ],
+    "team": [
+      {
+        "name": "Prof. Sibel Özkan",
+        "role": "Principal investigator for the GTU Mathematics team",
+        "url": "https://www.gtu.edu.tr/en/personel/573/21919/display.aspx"
+      },
+      {
+        "name": "Dr. Hadi Alizadeh",
+        "role": "Researcher · GTU Mathematics",
+        "url": "https://www.gtu.edu.tr/en/personel/573/10214130/display.aspx"
+      },
+      {
+        "name": "Dr. Fatih Yetgin",
+        "role": "Young researcher · GTU Mathematics",
+        "url": "https://www.gtu.edu.tr/en/personel/573/172192003/display.aspx"
+      },
+      {
+        "name": "Aslıhan Gür",
+        "role": "PhD student · GTU Mathematics",
+        "url": "https://www.gtu.edu.tr/personel/573/58293051/display.aspx"
+      },
+      {
+        "name": "Emre Nihat Durgun",
+        "role": "Contributor to the patrol zoning study · GTU Computer Engineering",
+        "url": "https://www.nihatdurgun.com/"
+      },
+      {
+        "name": "Ebrar Özkan",
+        "role": "Contributor to the disaster preparedness study · GTU Computer Engineering"
+      }
+    ],
+    "teamNote": "This list identifies GTU participants and contributors named in the university’s public records. The COVER partners page lists the wider consortium.",
+    "outputs": [
+      {
+        "title": "Roman Domination in Weighted Graphs",
+        "type": "Journal article",
+        "venue": "Mathematics, 2026",
+        "url": "https://doi.org/10.3390/math14030466"
+      },
+      {
+        "title": "A Benders Decomposition Approach for the k-Defensive Domination Problem",
+        "type": "Preprint",
+        "venue": "arXiv, 2026",
+        "url": "https://arxiv.org/abs/2605.17982"
+      },
+      {
+        "title": "A Benders Decomposition Framework for the k-Defensive Domination Problem",
+        "type": "Conference extended abstract",
+        "venue": "ISCO 2026",
+        "url": "https://isco2026.com.tr/ISCO2026_BookofExtendedAbstracts.pdf#page=39"
+      },
+      {
+        "title": "GTU research presentations on infrastructure planning, patrol zoning, battery swapping, and graph domination",
+        "type": "Workshop presentations",
+        "venue": "Third COVER workshop, University of Cádiz, 7–11 September 2026",
+        "url": "https://www.gtu.edu.tr/en/icerik/8/31713/display.aspx"
+      },
+      {
+        "title": "A Survey Report on Applications of Combinatorial Optimization Methods in Urban Planning and Relevant Mathematical Models",
+        "type": "Project deliverable",
+        "url": "https://horizoncover.eu/wp-content/uploads/2026/02/Attachment_0-2.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "label": "European Commission grant record",
+        "url": "https://cordis.europa.eu/project/id/101182819"
+      },
+      {
+        "label": "COVER consortium partners",
+        "url": "https://horizoncover.eu/partners/"
+      },
+      {
+        "label": "GTU Mathematics project register",
+        "url": "https://www.gtu.edu.tr/kategori/4076/0/display.aspx"
+      }
+    ]
+  },
+  {
+    "group": "active",
+    "summary": "Structural questions about how deleting vertices or edges affects a graph’s packing chromatic number.",
+    "slug": "124F114",
+    "title": "Criticality in packing coloring of graphs",
+    "program": "TÜBİTAK 1001",
+    "grant": "124F114",
+    "period": "12 December 2024 – 12 June 2027",
+    "description": [
+      "In a packing coloring, vertices that share color i must be at graph distance greater than i. The project studies when deleting a vertex or edge reduces the minimum number of colors needed.",
+      "The work develops structural results about critical graphs and studies related variants, including color-specific distance thresholds and the number of colors a greedy ordering can use."
+    ],
+    "leads": [
+      {
+        "name": "Prof. Dr. Didem Gözüpek",
+        "role": "Principal investigator · Gebze Technical University",
+        "url": "https://bilmuh.gtu.edu.tr/~dgozupek/"
+      }
+    ],
+    "team": [
+      {
+        "name": "Dr. Gülnaz Boruzanlı Ekinci",
+        "role": "Researcher · Ege University",
+        "url": "https://unisis.ege.edu.tr/researcher=gulnaz.boruzanli"
+      },
+      {
+        "name": "Aslıhan Gür",
+        "role": "Doctoral scholarship recipient · GTU Mathematics",
+        "url": "https://www.gtu.edu.tr/personel/573/58293051/display.aspx"
+      }
+    ],
+    "teamNote": "These roles are documented in the university records and the researcher’s public project listing. Further collaborators appear as coauthors in the linked outputs.",
+    "outputs": [
+      {
+        "title": "Grundy packing coloring of graphs",
+        "type": "Journal article",
+        "venue": "Discrete Applied Mathematics, 2025",
+        "url": "https://doi.org/10.1016/j.dam.2025.03.024"
+      },
+      {
+        "title": "S-packing chromatic critical graphs",
+        "type": "Journal article",
+        "venue": "Discrete Applied Mathematics, 2026",
+        "url": "https://doi.org/10.1016/j.dam.2026.01.024"
+      },
+      {
+        "title": "S-packing chromatic critical paths and cycles",
+        "type": "Accepted manuscript",
+        "venue": "Discrete Applied Mathematics · arXiv, 2026",
+        "url": "https://arxiv.org/abs/2604.02267"
+      },
+      {
+        "title": "Packing chromatic critical graphs with radius at most 2",
+        "type": "Preprint",
+        "venue": "arXiv, 2026",
+        "url": "https://arxiv.org/abs/2605.03912"
+      },
+      {
+        "title": "Packing coloring of graphs with long paths",
+        "type": "Preprint",
+        "venue": "arXiv, 2025 · Also acknowledges COVER",
+        "url": "https://arxiv.org/abs/2511.12761"
+      },
+      {
+        "title": "Paketleme Renklendirmesi ve Kenar-Kritik Çizgeler",
+        "type": "Conference abstract",
+        "venue": "37. Ulusal Matematik Sempozyumu, 2025",
+        "url": "https://www.ums2025.org/docs/ums2025_kitap.pdf#page=28"
+      }
+    ],
+    "sources": [
+      {
+        "label": "TÜBİTAK award list (PDF)",
+        "url": "https://tubitak.gov.tr/sites/default/files/2024-07/Desteklenmesine_Karar_Verilen_Projeler-en.pdf#page=4"
+      },
+      {
+        "label": "GTU annual report (PDF)",
+        "url": "https://www.gtu.edu.tr/fileman/Files/UserFiles/sgdb/2025%20Y%C4%B1l%C4%B1%20%C4%B0dare%20Faaliyet%20Raporu.pdf#page=78"
+      },
+      {
+        "label": "Project overview (PDF)",
+        "url": "https://bilmuh.gtu.edu.tr/~dgozupek/Announcement-TUBITAK-1001-Didem-G%C3%B6z%C3%BCpek.pdf"
+      },
+      {
+        "label": "Researcher’s public project listing",
+        "url": "https://tr.linkedin.com/in/g%C3%BClnaz-boruzanl%C4%B1-ekinci-84025661"
+      }
+    ]
+  },
+  {
+    "group": "collaborator-led",
+    "summary": "Characterizations and algorithms for vertex–edge domination and related isolation parameters.",
+    "slug": "126F284",
+    "title": "A structural and algorithmic study of vertex–edge domination in graphs",
+    "program": "TÜBİTAK 3501 Career Development Program",
+    "grant": "126F284",
+    "period": "2026–2029",
+    "description": [
+      "A vertex dominates every edge incident with it or with one of its neighbors. This project studies the structure and computational complexity of vertex–edge domination and related isolation parameters.",
+      "The research seeks characterizations and efficient algorithms for subclasses of bipartite and chordal graphs, studies graphs whose minimal vertex–edge dominating sets all have the same size, and develops a framework for liar’s vertex–edge domination."
+    ],
+    "leads": [
+      {
+        "name": "Dr. Yasemin Büyükçolak",
+        "role": "Principal investigator · Gebze Technical University",
+        "url": "https://www.gtu.edu.tr/en/personel/573/14219019/display.aspx"
+      }
+    ],
+    "team": [
+      {
+        "name": "Assoc. Prof. Dr. Gülnaz Boruzanlı Ekinci",
+        "role": "Researcher · Ege University",
+        "url": "https://unisis.ege.edu.tr/researcher=gulnaz.boruzanli"
+      },
+      {
+        "name": "Assoc. Prof. Dr. Kirsti Kuenzel",
+        "role": "International researcher · Trinity College",
+        "url": "https://internet3.trincoll.edu/facProfiles/Default.aspx?fid=1480039"
+      },
+      {
+        "name": "Hatice Şanlı Ağbaht",
+        "role": "Graduate student contributor · Ege University"
+      },
+      {
+        "name": "Bahtınur Şener",
+        "role": "Graduate student contributor · Ege University"
+      }
+    ],
+    "teamNote": "The GTU announcement identifies the two researchers. The principal investigator’s project listing identifies the graduate student contributors.",
+    "outputs": [
+      {
+        "title": "Well-VE-Dominated Graphs",
+        "type": "Preprint",
+        "venue": "arXiv · revised 2026",
+        "url": "https://arxiv.org/abs/2512.12231v2"
+      },
+      {
+        "title": "Girth Bounds for Well-ve-Covered Graphs",
+        "type": "Preprint",
+        "venue": "arXiv · 2026",
+        "url": "https://arxiv.org/abs/2612.08962"
+      },
+      {
+        "title": "K₁,₂-Isolation in Triangle-Free Cubic Graphs",
+        "type": "Preprint",
+        "venue": "arXiv · 2026 · coauthored with Fatih Yetgin",
+        "url": "https://arxiv.org/abs/2611.39474"
+      }
+    ],
+    "sources": [
+      {
+        "label": "GTU principal investigator profile and grant listing",
+        "url": "https://www.gtu.edu.tr/personel/573/14219019/display.aspx"
+      },
+      {
+        "label": "GTU project and team announcement",
+        "url": "https://www.gtu.edu.tr/en/icerik/8/31032/display.aspx"
+      },
+      {
+        "label": "Principal investigator’s project listing",
+        "url": "https://tr.linkedin.com/in/yasemin-b%C3%BCy%C3%BCk%C3%A7olak-64220815"
+      }
+    ]
+  },
+  {
+    "group": "collaborator-led",
+    "summary": "Color bounds and the complexity of conflict-free coloring on convex bipartite graphs.",
+    "slug": "126F399",
+    "title": "Partial conflict-free open-neighborhood coloring in convex bipartite graphs",
+    "program": "TÜBİTAK 1002-A Rapid Support",
+    "grant": "126F399",
+    "period": "Start date: 15 December 2026 · 12 months",
+    "description": [
+      "In a partial conflict-free open-neighborhood coloring, some vertices may remain uncolored, but the open neighborhood of every vertex must contain a color that appears exactly once.",
+      "The project asks whether the number of colors can be bounded by a constant on convex bipartite graphs, characterizes when one or two colors suffice, and studies the complexity of finding an optimal coloring."
+    ],
+    "leads": [
+      {
+        "name": "Dr. Yasemin Büyükçolak",
+        "role": "Principal investigator · Gebze Technical University",
+        "url": "https://www.gtu.edu.tr/en/personel/573/14219019/display.aspx"
+      }
+    ],
+    "team": [],
+    "teamNote": "The GTU announcement reports a planned graduate scholarship. The public announcement names the principal investigator.",
+    "outputs": [],
+    "sources": [
+      {
+        "label": "GTU funding announcement",
+        "url": "https://www.gtu.edu.tr/en/icerik/8/32034/display.aspx"
+      }
+    ]
+  },
+  {
+    "group": "collaborator-led",
+    "summary": "Conditions for Hamiltonian paths with different colors on consecutive edges in complete bipartite graphs.",
+    "slug": "124F435",
+    "title": "Properly colored Hamiltonian paths in edge-colored complete bipartite graphs",
+    "program": "TÜBİTAK 1002 Rapid Support",
+    "grant": "124F435",
+    "period": "16 May 2025–16 May 2026",
+    "description": [
+      "The project studied when an edge-colored complete bipartite graph admits a path through every vertex on which consecutive edges have different colors.",
+      "The work investigated the two-color case and classes without specified monochromatic or semi-monochromatic patterns on four-cycles."
+    ],
+    "leads": [
+      {
+        "name": "Dr. Yasemin Büyükçolak",
+        "role": "Principal investigator · Gebze Technical University",
+        "url": "https://www.gtu.edu.tr/en/personel/573/14219019/display.aspx"
+      }
+    ],
+    "team": [
+      {
+        "name": "Dr. Fatih Yetgin",
+        "role": "Researcher · Gebze Technical University",
+        "url": "https://www.gtu.edu.tr/en/personel/573/172192003/display.aspx"
+      }
+    ],
+    "outputs": [
+      {
+        "title": "Properly Colored Hamiltonian Paths in 2-Edge-Colored Complete Bipartite Graphs",
+        "type": "Journal article",
+        "venue": "Hacettepe Journal of Mathematics and Statistics · 2026",
+        "url": "https://doi.org/10.15672/hujms.1797958"
+      },
+      {
+        "title": "Properly Colored Hamiltonian Paths in Edge-Colored Complete Bipartite Graphs Without Monochromatic and Semi-Monochromatic C₄",
+        "type": "Journal article",
+        "venue": "Discrete Applied Mathematics · 2026",
+        "url": "https://doi.org/10.1016/j.dam.2026.06.014"
+      },
+      {
+        "title": "Properly Colored Hamiltonian Paths in Edge-Colored Complete Bipartite Graphs",
+        "type": "Preprint",
+        "venue": "arXiv · 2026",
+        "url": "https://arxiv.org/abs/2611.38955"
+      },
+      {
+        "title": "Properly Colored Hamiltonian Paths in 2-Edge-Colored Complete Bipartite Graphs",
+        "type": "Conference presentation",
+        "venue": "International Conference on Mathematics and Computers with Applications (MCWA) · 16–18 July 2025 · online presentation hosted by Marmara University, Istanbul",
+        "url": "https://drive.google.com/file/d/1CeKrn6SpfCN8onKMkfjxlCjOeefc1-x_/view?usp=sharing#page=322"
+      },
+      {
+        "title": "Kenar Renkli İki Parçalı Tam Çizgelerde Bazı Özel Koşullar Altında Düzgün Renklendirilmiş Hamilton Yolu Bulma",
+        "type": "Conference abstract",
+        "venue": "37th National Mathematics Symposium (UMS) · 1–4 September 2025 · Antalya",
+        "url": "https://www.ums2025.org/docs/ums2025_kitap.pdf#page=76"
+      },
+      {
+        "title": "Properly Colored Hamiltonian Paths in Edge-Colored Complete Bipartite Graphs Without Monochromatic and Semi-Monochromatic C₄",
+        "type": "Related workshop talk",
+        "venue": "Workshop on Graph Theory and Its Applications XII (WGT 2025) · 24 October 2025 · Boğaziçi University, Istanbul",
+        "url": "https://bilmuh.gtu.edu.tr/~dgozupek/wgt2025/AbstractBooklet-WGT-2025.pdf#page=7"
+      }
+    ],
+    "sources": [
+      {
+        "label": "GTU annual report grant record (PDF)",
+        "url": "https://www.gtu.edu.tr/fileman/Files/UserFiles/sgdb/2025%20Y%C4%B1l%C4%B1%20%C4%B0dare%20Faaliyet%20Raporu.pdf#page=79"
+      },
+      {
+        "label": "GTU Mathematics project team listing",
+        "url": "https://www.gtu.edu.tr/en/kategori/4076/0/display.aspx"
+      }
+    ]
+  },
+  {
+    "group": "collaborator-led",
+    "summary": "NISLAB research on detecting phishing attempts and supporting timely defensive responses.",
+    "slug": "2025-A-113-13",
+    "title": "Intelligent detection and defense systems against phishing attacks (OSATES)",
+    "program": "YÖK ADEP · NISLAB",
+    "grant": "2025-A-113-13",
+    "period": "12 September 2025 – 11 September 2028",
+    "description": [
+      "OSATES is a NISLAB project on real-time detection and defense against phishing attacks. It brings together researchers from Gebze Technical University, Piri Reis University, and Yıldız Technical University."
+    ],
+    "leads": [
+      {
+        "name": "Asst. Prof. Dr. Tülay Ayyıldız",
+        "role": "Principal investigator",
+        "url": "../people/tulay-ayyildiz.html"
+      }
+    ],
+    "team": [
+      {
+        "name": "İbrahim Soğukpınar",
+        "role": "Collaborator · Piri Reis University"
+      },
+      {
+        "name": "Arzu Kakışım",
+        "role": "Collaborator · Yıldız Technical University"
+      }
+    ],
+    "outputs": [],
+    "sources": [
+      {
+        "label": "GTU annual report (PDF)",
+        "url": "https://www.gtu.edu.tr/fileman/Files/UserFiles/sgdb/2025%20Y%C4%B1l%C4%B1%20%C4%B0dare%20Faaliyet%20Raporu.pdf#page=60"
+      },
+      {
+        "label": "Tülay Ayyıldız’s project listing",
+        "url": "https://sites.google.com/view/tayyildiz/research"
+      }
+    ]
+  },
+  {
+    "group": "collaborator-led",
+    "summary": "Computational methods and software for Polyhedral Omega and its applications to combinatorial enumeration.",
+    "slug": "122F138",
+    "title": "Polyhedral Omega: Generalizations and applications (POGA)",
+    "program": "TÜBİTAK 1001 · ALCYON Lab",
+    "grant": "122F138",
+    "period": "15 October 2022 – 15 April 2026",
+    "description": [
+      "POGA studies extensions of Polyhedral Omega, a method for computing generating functions for systems of linear inequalities. The research includes applications to enumeration and a Julia implementation."
+    ],
+    "leads": [
+      {
+        "name": "Asst. Prof. Dr. Tülay Ayyıldız",
+        "role": "Principal investigator",
+        "url": "../people/tulay-ayyildiz.html"
+      }
+    ],
+    "team": [
+      {
+        "name": "Deniz Naz Demirel",
+        "role": "Collaborator"
+      },
+      {
+        "name": "İsmail Tapan",
+        "role": "Collaborator"
+      },
+      {
+        "name": "Zafeirakis Zafeirakopoulos",
+        "role": "Collaborator · University of Athens",
+        "url": "https://zafeirakopoulos.github.io/"
+      }
+    ],
+    "teamNote": "The later GTU project record names Tülay Ayyıldız as principal investigator. The original TÜBİTAK award list names Zafeirakis Zafeirakopoulos.",
+    "outputs": [
+      {
+        "title": "A Julia Package for Polyhedral Omega and Applications",
+        "url": "https://doi.org/10.1145/3712023.3712029",
+        "venue": "ACM Communications in Computer Algebra",
+        "year": 2024,
+        "type": "Related software article"
+      }
+    ],
+    "sources": [
+      {
+        "label": "GTU annual report (PDF)",
+        "url": "https://www.gtu.edu.tr/fileman/Files/UserFiles/sgdb/2025%20Y%C4%B1l%C4%B1%20%C4%B0dare%20Faaliyet%20Raporu.pdf#page=77"
+      },
+      {
+        "label": "Original TÜBİTAK award list (PDF)",
+        "url": "https://tubitak.gov.tr/sites/default/files/26720/2022_yili_1._donem_1001-desteklenmesine_karar_verilen_projeler.pdf#page=13"
+      },
+      {
+        "label": "Tülay Ayyıldız’s project listing",
+        "url": "https://sites.google.com/view/tayyildiz/research"
+      }
+    ]
+  },
+  {
+    "group": "collaborator-led",
+    "summary": "Methods for certifying properties of polynomial roots from their numerical approximations.",
+    "slug": "119F211",
+    "title": "Zero-dimensional Hermite method",
+    "program": "TÜBİTAK 3501",
+    "grant": "119F211",
+    "period": "2020–2022",
+    "description": [
+      "The project develops symbolic–numerical methods for zero-dimensional polynomial systems. It uses Hermite matrices to obtain certified conclusions about roots from approximate numerical solutions."
+    ],
+    "leads": [
+      {
+        "name": "Asst. Prof. Dr. Tülay Ayyıldız",
+        "role": "Principal investigator",
+        "url": "../people/tulay-ayyildiz.html"
+      }
+    ],
+    "team": [
+      {
+        "name": "Agnes Szanto",
+        "role": "Collaborator · North Carolina State University"
+      }
+    ],
+    "outputs": [
+      {
+        "title": "Certified Hermite matrices from approximate roots",
+        "url": "https://doi.org/10.1016/j.jsc.2022.12.001",
+        "venue": "Journal of Symbolic Computation",
+        "year": 2023,
+        "type": "Journal article"
+      },
+      {
+        "title": "Certified Hermite Matrices from Approximate Roots – Univariate Case",
+        "url": "https://doi.org/10.1007/978-3-030-43120-4_1",
+        "venue": "Mathematical Aspects of Computer and Information Sciences (MACIS)",
+        "year": 2020,
+        "type": "Conference proceedings"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Tülay Ayyıldız’s project listing",
+        "url": "https://sites.google.com/view/tayyildiz/research"
+      },
+      {
+        "label": "Grant acknowledgement in the journal article",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0747717122001171"
+      }
+    ]
+  },
+  {
+    "group": "completed",
+    "summary": "Structural questions about dominating sets and total dominating sets.",
+    "slug": "118E799",
+    "title": "Domination and total domination in graphs",
+    "program": "TÜBİTAK 1001",
+    "grant": "118E799",
+    "period": "2019–2021",
+    "description": [
+      "This project studied structural and algorithmic questions about domination in graphs. A total dominating set requires every vertex, including each member of the set, to have a neighbor in the set. The project examined graphs whose minimal total dominating sets or total dominating sequences all have the same size, as well as related uniformity properties of matchings."
+    ],
+    "leads": [
+      {
+        "name": "Prof. Dr. Didem Gözüpek",
+        "role": "Principal investigator",
+        "url": "https://bilmuh.gtu.edu.tr/~dgozupek/"
+      }
+    ],
+    "team": [
+      {
+        "name": "Dr. Yasemin Büyükçolak",
+        "role": "Project scholarship recipient",
+        "url": "../people.html#yasemin-buyukcolak"
+      }
+    ],
+    "teamNote": "The public project listing gives the principal investigator. The scholarship role is recorded in Yasemin Büyükçolak’s project history.",
+    "outputs": [
+      {
+        "title": "Equimatchable bipartite graphs",
+        "type": "Journal article",
+        "venue": "Discussiones Mathematicae Graph Theory · 2023",
+        "url": "https://doi.org/10.7151/dmgt.2356"
+      },
+      {
+        "title": "Edge-Critical Equimatchable Bipartite Graphs",
+        "type": "Conference paper",
+        "venue": "MACIS 2019 · preliminary version of Equimatchable bipartite graphs",
+        "url": "https://doi.org/10.1007/978-3-030-43120-4_21"
+      },
+      {
+        "title": "Defensive domination in proper interval graphs",
+        "type": "Journal article",
+        "venue": "Discrete Applied Mathematics · 2023",
+        "url": "https://doi.org/10.1016/j.dam.2023.01.016"
+      },
+      {
+        "title": "Triangle-free equimatchable graphs",
+        "type": "Journal article",
+        "venue": "Journal of Graph Theory · 2022",
+        "url": "https://doi.org/10.1002/jgt.22750"
+      },
+      {
+        "title": "On graphs all of whose total dominating sequences have the same length",
+        "type": "Journal article",
+        "venue": "Discrete Mathematics · 2021",
+        "url": "https://doi.org/10.1016/j.disc.2021.112492"
+      },
+      {
+        "title": "Well-totally-dominated graphs",
+        "type": "Journal article",
+        "venue": "Ars Mathematica Contemporanea · 2021",
+        "url": "https://doi.org/10.26493/1855-3974.2465.571"
+      },
+      {
+        "title": "Almost well-dominated bipartite graphs with minimum degree at least two",
+        "type": "Journal article",
+        "venue": "RAIRO – Operations Research · 2021",
+        "url": "https://doi.org/10.1051/ro/2020042"
+      },
+      {
+        "title": "Upper paired domination versus upper domination",
+        "type": "Journal article",
+        "venue": "Discrete Mathematics & Theoretical Computer Science · 2021",
+        "url": "https://dmtcs.episciences.org/8823"
+      }
+    ],
+    "sources": [
+      {
+        "label": "GTU lab project record",
+        "url": "https://www.gtu.edu.tr/kategori/2587/0/display.aspx"
+      },
+      {
+        "label": "Principal investigator’s project list",
+        "url": "https://bilmuh.gtu.edu.tr/~dgozupek/projects.html"
+      }
+    ]
+  },
+  {
+    "group": "completed",
+    "summary": "Graph optimization with costs for switching between consecutive edges of different colors.",
+    "slug": "114E731",
+    "title": "Reload cost concept in graph theory: A combinatorial analysis",
+    "program": "TÜBİTAK–CNRS bilateral research programme",
+    "grant": "114E731",
+    "period": "May 2015–May 2017",
+    "description": [
+      "This bilateral Türkiye–France project studied the cost of switching between edge types as a route passes through a vertex. The model represents transitions such as transferring cargo between transport modes. The resulting optimization problems include minimum-cost cycle covers and spanning structures in edge-colored graphs."
+    ],
+    "leads": [
+      {
+        "name": "Prof. Dr. Didem Gözüpek",
+        "role": "Principal investigator, Türkiye",
+        "url": "https://bilmuh.gtu.edu.tr/~dgozupek/"
+      },
+      {
+        "name": "Ignasi Sau",
+        "role": "French-side coordinator",
+        "url": "https://www.lirmm.fr/~sau/"
+      }
+    ],
+    "team": [
+      {
+        "name": "Prof. Sibel Özkan",
+        "role": "Türkiye-side project collaborator",
+        "url": "https://www.gtu.edu.tr/en/personel/573/21919/display.aspx"
+      }
+    ],
+    "teamNote": "The listed roles are identified in the university-hosted project list and Ignasi Sau’s research report.",
+    "outputs": [
+      {
+        "title": "Minimum Reload Cost Graph Factors",
+        "type": "Journal article",
+        "venue": "Theory of Computing Systems · 2021",
+        "url": "https://doi.org/10.1007/s00224-020-10012-x"
+      },
+      {
+        "title": "Parameterized complexity of finding a spanning tree with minimum reload cost diameter",
+        "type": "Journal article",
+        "venue": "Networks · 2020",
+        "url": "https://doi.org/10.1002/net.21923"
+      },
+      {
+        "title": "Parameterized Complexity of Finding a Spanning Tree with Minimum Reload Cost Diameter",
+        "type": "Conference paper",
+        "venue": "IPEC 2017",
+        "url": "https://doi.org/10.4230/LIPIcs.IPEC.2017.3"
+      },
+      {
+        "title": "Minimum reload cost cycle cover in complete graphs",
+        "type": "Journal article",
+        "venue": "Networks · 2019",
+        "url": "https://doi.org/10.1002/net.21884"
+      },
+      {
+        "title": "Minimum reload cost cycle cover in complete graphs",
+        "type": "Workshop presentation",
+        "venue": "3rd İstanbul Design Theory, Graph Theory and Combinatorics Workshop · 2016",
+        "url": "https://web.archive.org/web/20160616202406id_/http://home.ku.edu.tr/~eyazici/Research/Design2016/conference-program.htm"
+      },
+      {
+        "title": "On one extension of Dirac’s theorem on Hamiltonicity",
+        "type": "Journal article",
+        "venue": "Discrete Applied Mathematics · 2019",
+        "url": "https://doi.org/10.1016/j.dam.2017.01.011"
+      },
+      {
+        "title": "Parameterized complexity of the MINCCA problem on graphs of bounded decomposability",
+        "type": "Journal article",
+        "venue": "Theoretical Computer Science · 2017",
+        "url": "https://doi.org/10.1016/j.tcs.2017.06.013"
+      },
+      {
+        "title": "Parameterized Complexity of the MINCCA Problem on Graphs of Bounded Decomposability",
+        "type": "Conference paper",
+        "venue": "WG 2016 · preliminary version",
+        "url": "https://doi.org/10.1007/978-3-662-53536-3_17"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Principal investigator’s project list",
+        "url": "https://bilmuh.gtu.edu.tr/~dgozupek/projects.html"
+      },
+      {
+        "label": "CNRS-side coordination and project collaborators (PDF)",
+        "url": "https://www.lirmm.fr/~sau/HDR_Ignasi_Sau.pdf#page=16"
+      }
+    ]
+  },
+  {
+    "group": "completed",
+    "summary": "Resource allocation and energy-efficient virtual network embedding across network domains.",
+    "slug": "114E245",
+    "title": "Energy efficiency and fairness for resource management in federated software-defined networks",
+    "program": "TÜBİTAK 1001",
+    "grant": "114E245",
+    "period": "2014–2017",
+    "description": [
+      "The project explored energy-aware resource allocation when software-defined networks operate across multiple administrative domains. One strand maps virtual requests onto physical infrastructure while meeting bandwidth and CPU constraints. Another strand studies routing policies that distribute energy savings across the participating domains."
+    ],
+    "leads": [
+      {
+        "name": "Prof. Dr. Didem Gözüpek",
+        "role": "Principal investigator",
+        "url": "https://bilmuh.gtu.edu.tr/~dgozupek/"
+      }
+    ],
+    "team": [
+      {
+        "name": "Dr. Yasemin Büyükçolak",
+        "role": "Project scholarship recipient",
+        "url": "../people.html#yasemin-buyukcolak"
+      }
+    ],
+    "teamNote": "The public project listing gives the principal investigator. The scholarship role is recorded in Yasemin Büyükçolak’s project history.",
+    "outputs": [
+      {
+        "title": "Energy efficient virtual network embedding for federated software-defined networks",
+        "type": "Journal article",
+        "venue": "International Journal of Communication Systems · 2019",
+        "url": "https://doi.org/10.1002/dac.3912"
+      },
+      {
+        "title": "Energy-fair and flexible bandwidth-based routing in multi-domain green networks",
+        "type": "Journal article",
+        "venue": "IET Communications · 2019",
+        "url": "https://doi.org/10.1049/iet-com.2018.5122"
+      },
+      {
+        "title": "Energy-fair routing in multi-domain green networks",
+        "type": "Conference paper",
+        "venue": "IEEE SoftCOM 2015",
+        "url": "https://doi.org/10.1109/SOFTCOM.2015.7314090"
+      },
+      {
+        "title": "A survey on energy efficiency in software defined networks",
+        "type": "Review article",
+        "venue": "Computer Networks · 2017",
+        "url": "https://doi.org/10.1016/j.comnet.2016.12.012"
+      }
+    ],
+    "sources": [
+      {
+        "label": "GTU lab project record",
+        "url": "https://www.gtu.edu.tr/kategori/2587/0/display.aspx"
+      },
+      {
+        "label": "Principal investigator’s project list",
+        "url": "https://bilmuh.gtu.edu.tr/~dgozupek/projects.html"
+      }
+    ]
+  },
+  {
+    "group": "completed",
+    "summary": "Routing and resource allocation models that account for the energy required to relay traffic.",
+    "slug": "113E567",
+    "title": "Resource allocation and routing for green networks",
+    "program": "TÜBİTAK 3501 Career",
+    "grant": "113E567",
+    "period": "2014–2017",
+    "description": [
+      "The project studied routing and resource allocation models that account for the energy used by network links and relay nodes. Its outputs address the trade-off between energy savings and path diversity in overlay routing, signalling overhead in software-defined networks, and the cost of switching channels in cognitive radio networks."
+    ],
+    "leads": [
+      {
+        "name": "Prof. Dr. Didem Gözüpek",
+        "role": "Principal investigator",
+        "url": "https://bilmuh.gtu.edu.tr/~dgozupek/"
+      }
+    ],
+    "team": [
+      {
+        "name": "Dr. Yasemin Büyükçolak",
+        "role": "Project scholarship recipient",
+        "url": "../people.html#yasemin-buyukcolak"
+      },
+      {
+        "name": "Hadi Alizadeh",
+        "role": "Graduate researcher · thesis supported by this grant",
+        "url": "https://tezara.org/theses/422122"
+      }
+    ],
+    "teamNote": "The project listing gives the principal investigator. The additional roles are documented in a project history and a funded master’s thesis.",
+    "outputs": [
+      {
+        "title": "Signalling cost-aware routing for green networks",
+        "type": "Journal article",
+        "venue": "IET Communications · 2020",
+        "url": "https://doi.org/10.1049/iet-com.2019.1210"
+      },
+      {
+        "title": "Complexity of edge coloring with minimum reload/changeover costs",
+        "type": "Journal article",
+        "venue": "Networks · 2019",
+        "url": "https://doi.org/10.1002/net.21867"
+      },
+      {
+        "title": "Constructing minimum changeover cost arborescences in bounded treewidth graphs",
+        "type": "Journal article",
+        "venue": "Theoretical Computer Science · 2016",
+        "url": "https://doi.org/10.1016/j.tcs.2016.01.022"
+      },
+      {
+        "title": "Constructing minimum changeover cost arborescences in bounded treewidth graphs",
+        "type": "Workshop paper",
+        "venue": "Cologne-Twente Workshop on Graphs and Combinatorial Optimization · 2015",
+        "url": "https://bilmuh.gtu.edu.tr/~dgozupek/Gozupek_CTW15_Treewidth.pdf"
+      },
+      {
+        "title": "Joint overlay routing and relay assignment for green networks",
+        "type": "Journal article",
+        "venue": "Computer Networks · 2015",
+        "url": "https://doi.org/10.1016/j.comnet.2015.01.005"
+      },
+      {
+        "title": "Channel Switching Cost-Aware Resource Allocation for Multi-hop Cognitive Radio Networks with a Single Transceiver",
+        "type": "Conference paper",
+        "venue": "ADHOCNETS 2014",
+        "url": "https://doi.org/10.1007/978-3-319-13329-4_14"
+      }
+    ],
+    "sources": [
+      {
+        "label": "GTU lab project record",
+        "url": "https://www.gtu.edu.tr/kategori/2587/0/display.aspx"
+      },
+      {
+        "label": "Principal investigator’s project list",
+        "url": "https://bilmuh.gtu.edu.tr/~dgozupek/projects.html"
+      }
+    ]
+  },
+  {
+    "group": "completed",
+    "summary": "Routing across network domains while accounting for how energy savings are shared.",
+    "slug": "2014-A27",
+    "title": "Energy-fair routing in green multi-domain networks",
+    "program": "GTU Scientific Research Projects (BAP)",
+    "grant": "2014 A27",
+    "period": "2014–2016",
+    "description": [
+      "The project studied how to route traffic across independently managed network domains while accounting for energy use. Its fairness question was how to share energy savings across domains with different demands and operating constraints."
+    ],
+    "leads": [
+      {
+        "name": "Prof. Dr. Didem Gözüpek",
+        "role": "Principal investigator",
+        "url": "https://bilmuh.gtu.edu.tr/~dgozupek/"
+      }
+    ],
+    "team": [],
+    "teamNote": "The public project records identify the principal investigator. A team roster is unavailable in those records.",
+    "outputs": [],
+    "sources": [
+      {
+        "label": "Principal investigator’s project list",
+        "url": "https://bilmuh.gtu.edu.tr/~dgozupek/projects.html"
+      }
+    ]
+  },
+  {
+    "group": "completed",
+    "summary": "University–industry research on allocating resources for virtual networks through software-defined control.",
+    "slug": "argela-virtual-networks",
+    "title": "A software defined networking approach to resource management in virtual networks",
+    "program": "University–industry collaboration · Argela Technologies",
+    "grant": null,
+    "period": "2014–2015",
+    "description": [
+      "This university–industry project studied how software-defined control can allocate shared infrastructure to virtual networks. Virtual links and nodes must be placed on physical resources while respecting the capacity available to each network."
+    ],
+    "leads": [
+      {
+        "name": "Prof. Dr. Didem Gözüpek",
+        "role": "Principal investigator",
+        "url": "https://bilmuh.gtu.edu.tr/~dgozupek/"
+      }
+    ],
+    "team": [],
+    "teamNote": "The university records identify the principal investigator and industry funder. A team roster is unavailable in those records.",
+    "outputs": [],
+    "sources": [
+      {
+        "label": "GTU laboratory record",
+        "url": "https://www.gtu.edu.tr/kategori/2587/0/display.aspx"
+      },
+      {
+        "label": "Principal investigator’s project list",
+        "url": "https://bilmuh.gtu.edu.tr/~dgozupek/projects.html"
+      }
+    ]
+  },
+  {
+    "group": "completed",
+    "summary": "Combinatorial problems that charge for transitions between edges of different types in a graph.",
+    "slug": "2013-A24",
+    "title": "Minimum changeover cost graph problems",
+    "program": "GTU Scientific Research Projects (BAP)",
+    "grant": "2013 A24",
+    "period": "2013–2015",
+    "description": [
+      "The project studied graph optimization problems in which transitioning between edges can incur a cost depending on their colors. For a rooted spanning tree, a particular transition may be used by several root-to-leaf paths. In the changeover cost model, that transition is charged once. The funded article studies when minimum-cost trees are hard to find and gives algorithms for restricted cases."
+    ],
+    "leads": [
+      {
+        "name": "Prof. Dr. Didem Gözüpek",
+        "role": "Principal investigator",
+        "url": "https://bilmuh.gtu.edu.tr/~dgozupek/"
+      }
+    ],
+    "team": [],
+    "teamNote": "The public project records identify the principal investigator. The article lists its authors, and a separate grant team roster is unavailable in the project records.",
+    "outputs": [
+      {
+        "title": "On the complexity of constructing minimum changeover cost arborescences",
+        "type": "Journal article",
+        "venue": "Theoretical Computer Science · 2014",
+        "url": "https://doi.org/10.1016/j.tcs.2014.03.023"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Principal investigator’s project list",
+        "url": "https://bilmuh.gtu.edu.tr/~dgozupek/projects.html"
+      },
+      {
+        "label": "Article funding acknowledgment (PDF)",
+        "url": "https://bilmuh.gtu.edu.tr/~dgozupek/Gozupek_TCS14.pdf#page=1"
+      }
+    ]
+  }
+]

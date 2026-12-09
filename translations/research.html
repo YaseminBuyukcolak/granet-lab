@@ -1,0 +1,73 @@
+  <main id="main" tabindex="-1">
+    <section class="page-intro" aria-labelledby="page-title">
+      <div class="container">
+        <h1 id="page-title">Araştırma</h1>
+        <p>Bir çizgenin yapısının, o çizge üzerindeki problemleri çözme biçimimizi nasıl etkilediğini inceliyoruz. Yapısal karakterizasyonları ve algoritma tasarımını iletişim ağları ve diğer bağlantılı sistemlerdeki optimizasyon problemleriyle ilişkilendiriyoruz.</p>
+        <nav class="page-jumps" aria-label="Araştırma alanları">
+          <a class="button button-outline" href="#structural-graph-theory">Yapısal çizge kuramı</a>
+          <a class="button button-outline" href="#graph-algorithms">Çizge algoritmaları</a>
+          <a class="button button-outline" href="#network-optimization">Ağ optimizasyonu</a>
+        </nav>
+      </div>
+    </section>
+
+    <div class="container section research-detail-grid">
+      <section class="research-detail-card theme-amber" id="structural-graph-theory" aria-labelledby="structure-title">
+        <div class="research-detail-copy">
+          <h2 id="structure-title">Yapısal çizge kuramı</h2>
+          <p>Çizge sınıflarını renklendirme, baskın küme ve eşleme özelliklerine göre karakterize ediyoruz. Paketleme renklendirmesinde <i>i</i> rengine boyanan iki köşe arasındaki uzaklık <i>i</i>’den büyük olmalıdır. Kritiklik çalışmalarımızda, hangi çizgelerde bir kenar ya da köşe silindiğinde gereken renk sayısının azaldığını araştırıyoruz.</p>
+          <p>Ayrıca hangi çizgelerde bütün maksimal eşlemelerin aynı büyüklükte olduğunu ve benzer bir eşitliğin minimal baskın kümeler için ne zaman geçerli olduğunu inceliyoruz. Bu sorular yerel komşuluk ilişkileriyle çizgenin genel yapısı arasında bağlantı kurar.</p>
+          <div class="project-links">
+            <a class="text-link" href="publications.html?topic=graph-theory">Çizge kuramı yayınları</a>
+            <a class="text-link" href="https://doi.org/10.1016/j.dam.2026.01.024">S-packing chromatic critical graphs</a>
+            <a class="text-link" href="projects/124F114.html">Paketleme renklendirmesi projesi</a>
+          </div>
+        </div>
+        <figure class="research-graph">
+          <canvas data-graph-motion="structure" width="480" height="280" aria-hidden="true"></canvas>
+          <figcaption>
+            <span>Sekiz köşeli döngüde paketleme renklendirmesi</span>
+            <button type="button" class="graph-replay" data-graph-replay hidden>Animasyonu oynat</button>
+          </figcaption>
+        </figure>
+      </section>
+
+      <section class="research-detail-card theme-peach" id="graph-algorithms" aria-labelledby="algorithms-title">
+        <div class="research-detail-copy">
+          <h2 id="algorithms-title">Çizge algoritmaları</h2>
+          <p>Hangi çizge problemlerinin belirli sınıflarda verimli biçimde çözülebildiğini ve hangilerinin hesaplama açısından zor kaldığını araştırıyoruz. Probleme göre kesin çözüm veren algoritmalar, yaklaşım garantileri veya yüksek hesaplama maliyetini küçük bir parametreyle sınırlayan algoritmalar geliştiriyoruz.</p>
+          <p>En düşük yeniden yükleme maliyetli çevrim örtüsü buna bir örnektir. Çevrimler birlikte her köşeden tam olarak bir kez geçer ve geçiş maliyeti ardışık kenarların renklerine bağlıdır. Bu problemin genellemesi olan çizge faktörü problemi bazı kısıtlar altında verimli biçimde çözülebilirken bazı kısıtlar altında NP-zor kalır.</p>
+          <div class="project-links">
+            <a class="text-link" href="https://doi.org/10.1007/s00224-020-10012-x">Minimum reload cost graph factors</a>
+            <a class="text-link" href="projects.html">Desteklenen projeler</a>
+          </div>
+        </div>
+        <figure class="research-graph">
+          <canvas data-graph-motion="algorithm" width="480" height="280" aria-hidden="true"></canvas>
+          <figcaption>
+            <span>Bir başlangıç köşesinden genişlik öncelikli arama</span>
+            <button type="button" class="graph-replay" data-graph-replay hidden>Animasyonu oynat</button>
+          </figcaption>
+        </figure>
+      </section>
+
+      <section class="research-detail-card theme-olive" id="network-optimization" aria-labelledby="networks-title">
+        <div class="research-detail-copy">
+          <h2 id="networks-title">Ağ optimizasyonu</h2>
+          <p>İletişim ağlarında yönlendirme, kanal çizelgeleme ve kaynak tahsisi problemlerini ayrık optimizasyonla inceliyoruz. Örneğin enerji verimli bir güzergâhın seçimi, bağlantıları ve aktarma düğümlerini etkinleştirme maliyetine ve bunları paylaşan trafik taleplerine bağlı olabilir.</p>
+          <p>COVER projesi, kombinatorik optimizasyonu kentsel hareketlilik, hizmetlere erişim ve afetlere hazırlık problemlerine uyguluyor. Bu alanlarda amaçların ve kısıtların seçimi, çözümün uygulamada ne ölçüde işe yarayacağını belirler.</p>
+          <div class="project-links">
+            <a class="text-link" href="publications.html?topic=network-optimization">Ağ optimizasyonu yayınları</a>
+            <a class="text-link" href="projects/cover.html">COVER projesi hakkında</a>
+          </div>
+        </div>
+        <figure class="research-graph">
+          <canvas data-graph-motion="network" width="480" height="280" aria-hidden="true"></canvas>
+          <figcaption>
+            <span>Ağırlıklı bir ağda en kısa yol</span>
+            <button type="button" class="graph-replay" data-graph-replay hidden>Animasyonu oynat</button>
+          </figcaption>
+        </figure>
+      </section>
+    </div>
+  </main>
