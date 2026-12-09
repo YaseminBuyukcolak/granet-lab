@@ -66,8 +66,31 @@ p { margin: 0; }
 .hero-name-fragment { color: var(--rust); text-transform: uppercase; }
 .hero-description { max-width: 31rem; margin-top: clamp(1.2rem, 2.4vw, 2rem); color: var(--muted); font-size: clamp(1.035rem, 1.65vw, 1.24rem); }
 .hero-actions { display: flex; flex-wrap: wrap; gap: .65rem; margin-top: 1.65rem; }
+.hero-announcements { display: inline-flex; min-height: 44px; align-items: center; padding-inline: .45rem; }
 .hero-art { position: relative; overflow: hidden; aspect-ratio: 1.27; border-radius: 1.25rem; background: #c6633a; box-shadow: 0 12px 27px rgb(94 44 20 / 12%); }
 .hero-art img { width: 100%; height: 100%; object-fit: cover; }
+
+.announcement-band { margin-bottom: clamp(1.25rem, 3vw, 2.75rem); padding-block: clamp(2rem, 5vw, 4.25rem); background: #f3e7d9; }
+.announcement-band .section-heading { margin-bottom: clamp(1rem, 3vw, 1.75rem); }
+.announcement-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; gap: 1rem; }
+.announcement-stream { overflow: hidden; border: 1px solid #dfcdbb; border-radius: .9rem; background: var(--surface); }
+.announcement-stream-header { padding: 1.05rem clamp(1rem, 2.7vw, 1.7rem); background: #f4ddbe; }
+#wgt-updates .announcement-stream-header { background: #e8e8cf; }
+.announcement-stream-header h3 { font-size: clamp(1.55rem, 3vw, 2.15rem); }
+.announcement-list { list-style: none; margin: 0; padding: 0 clamp(1rem, 2.7vw, 1.7rem); }
+.announcement-list li { padding-block: 1rem; }
+.announcement-list li + li { border-top: 1px solid var(--line); }
+.announcement-date { margin-bottom: .25rem; color: var(--rust-dark); font-size: .9rem; font-weight: 750; }
+.announcement-list h4 { margin: 0; font-size: 1.13rem; line-height: 1.28; }
+.announcement-summary { margin-top: .35rem; color: var(--muted); }
+.announcement-links { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 1rem; margin-top: .3rem; }
+.announcement-links a { display: inline-flex; min-height: 32px; align-items: center; color: var(--rust-dark); font-size: .91rem; font-weight: 750; }
+.announcement-jumps { display: none; }
+
+@media (max-width: 720px) {
+  .announcement-grid { grid-template-columns: minmax(0, 1fr); }
+  .announcement-jumps { display: flex; }
+}
 
 .research { padding-top: 1.8rem; }
 .research-grid, .team-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }

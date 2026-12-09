@@ -1,0 +1,157 @@
+[
+  {
+    "id": "cover",
+    "title": "COVER",
+    "links": [
+      {
+        "label": { "en": "COVER on LinkedIn", "tr": "COVER LinkedIn sayfası" },
+        "url": "https://www.linkedin.com/company/msca-se-cover/"
+      },
+      {
+        "label": { "en": "Project news", "tr": "Proje haberleri" },
+        "url": "https://horizoncover.eu/news/"
+      }
+    ],
+    "items": [
+      {
+        "date": "2026-11-17",
+        "title": { "en": "Training on location optimization at GTU", "tr": "GTÜ’de yer seçimi optimizasyonu eğitimi" },
+        "summary": {
+          "en": "Figen Öztoprak showed how Lagrangian methods can be used to solve facility location problems in continuous and discrete optimization.",
+          "tr": "Figen Öztoprak, sürekli ve ayrık optimizasyonda tesis yer seçimi problemlerinin Lagrange temelli yöntemlerle nasıl çözülebileceğini anlattı."
+        },
+        "links": [
+          {
+            "label": { "en": "Training recap and photos · LinkedIn", "tr": "Eğitim özeti ve fotoğraflar · LinkedIn" },
+            "url": "https://www.linkedin.com/posts/msca-se-cover_horizoneurope-msca-mscactions-activity-7528748167438241792-oxmu"
+          }
+        ]
+      },
+      {
+        "date": "2026-11-16",
+        "title": { "en": "COVER researchers visit GRANET", "tr": "COVER araştırmacıları GRANET’i ziyaret etti" },
+        "summary": {
+          "en": "GRANET welcomed six researchers from the University of Gdańsk and Gdańsk University of Technology to a workshop at GTU on current results in packing coloring.",
+          "tr": "GRANET, Gdańsk Üniversitesi ve Gdańsk Teknoloji Üniversitesi’nden altı araştırmacıyı GTÜ’de ağırladı. Çalıştayda paketleme renklendirmesi üzerine yeni sonuçlar paylaşıldı."
+        },
+        "links": [
+          {
+            "label": { "en": "GTU recap and photos · LinkedIn", "tr": "GTÜ paylaşımı ve fotoğraflar · LinkedIn" },
+            "url": "https://www.linkedin.com/posts/gtu-cse_today-we-held-an-internal-mini-workshop-activity-7528176091488980995-Fu9f"
+          }
+        ]
+      },
+      {
+        "date": "2026-11-13",
+        "end": "2026-11-14",
+        "title": { "en": "COVER research at KolKom in Berlin", "tr": "COVER araştırması Berlin’deki KolKom’da sunuldu" },
+        "summary": {
+          "en": "Piotr Lange presented joint work with Joanna Raczek and Didem Gözüpek on using graph domination to plan access to essential services in post-disaster shelter camps.",
+          "tr": "Piotr Lange, Joanna Raczek ve Didem Gözüpek ile yürüttüğü çalışmayı sundu. Çalışma, afet sonrası barınma alanlarında temel hizmetlere erişimi çizgelerde baskınlık kavramıyla modelliyor."
+        },
+        "links": [
+          {
+            "label": { "en": "COVER recap · LinkedIn", "tr": "COVER paylaşımı · LinkedIn" },
+            "url": "https://www.linkedin.com/posts/msca-se-cover_a-graph-theoretic-approach-to-spatial-modeling-activity-7528165782833434625-USn7"
+          },
+          {
+            "label": { "en": "Read the preprint", "tr": "Ön baskıyı okuyun" },
+            "url": "https://arxiv.org/abs/2609.39682"
+          }
+        ]
+      },
+      {
+        "date": "2026-09-07",
+        "end": "2026-09-11",
+        "title": { "en": "COVER workshop in Algeciras", "tr": "Algeciras’ta COVER çalıştayı" },
+        "summary": {
+          "en": "At a workshop hosted by the University of Cádiz, consortium teams presented work on public transport, disaster preparedness and micromobility, and held two training sessions.",
+          "tr": "Cádiz Üniversitesi’nin ev sahipliğinde, proje ekipleri toplu taşıma, afet hazırlığı ve mikromobilite çalışmalarını paylaştı. Programda iki eğitim oturumu da yer aldı."
+        },
+        "links": [
+          {
+            "label": { "en": "News from the host university", "tr": "Ev sahibi üniversitenin haberi" },
+            "url": "https://www.uca.es/noticia/la-etsia-acoge-un-encuentro-internacional-sobre-optimizacion-matematica-y-retos-urbanos/"
+          },
+          {
+            "label": { "en": "Workshop photos · LinkedIn", "tr": "Çalıştay fotoğrafları · LinkedIn" },
+            "url": "https://www.linkedin.com/posts/msca-se-cover_horizoneurope-msca-smartcities-activity-7506079193865224193-oI6d"
+          }
+        ]
+      },
+      {
+        "date": "2025-11-02",
+        "end": "2025-11-18",
+        "title": { "en": "Research secondments at Stellenbosch University", "tr": "Stellenbosch Üniversitesi’nde araştırma ziyaretleri" },
+        "summary": {
+          "en": "Didem Gözüpek and Sibel Özkan joined the first group of COVER visitors to South Africa. The team studied graph domination and isolation, with applications to micromobility.",
+          "tr": "Didem Gözüpek ve Sibel Özkan, COVER’ın Güney Afrika’ya giden ilk araştırmacı grubunda yer aldı. Ekip, çizgelerde baskınlık ve yalıtım ile bunların mikromobilite uygulamaları üzerinde çalıştı."
+        },
+        "links": [
+          {
+            "label": { "en": "Visit recap and photos · LinkedIn", "tr": "Ziyaret özeti ve fotoğraflar · LinkedIn" },
+            "url": "https://www.linkedin.com/posts/didemgozupek_so-happy-to-repost-this-i-was-part-of-this-activity-7400623134258823169-Skvr"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wgt",
+    "title": "WGT",
+    "links": [
+      {
+        "label": { "en": "Didem Gözüpek on LinkedIn", "tr": "Didem Gözüpek’in LinkedIn profili" },
+        "url": "https://www.linkedin.com/in/didemgozupek/"
+      }
+    ],
+    "items": [
+      {
+        "date": "2026-10-16",
+        "end": "2026-10-17",
+        "title": { "en": "WGT-XIII at Boğaziçi University", "tr": "Boğaziçi Üniversitesi’nde WGT-XIII" },
+        "summary": {
+          "en": "At the 13th Workshop on Graph Theory and Its Applications, Hanna Furmańczyk spoke on graph coloring and Miklós Krész on spreading processes on networks. COVER supported the invited talks.",
+          "tr": "Çizge Kuramı ve Uygulamaları Çalıştayı’nın 13. buluşmasında Hanna Furmańczyk çizge renklendirmesini, Miklós Krész ağlarda yayılım süreçlerini ele aldı. Davetli konuşmaları COVER destekledi."
+        },
+        "links": [
+          {
+            "label": { "en": "Workshop site", "tr": "Çalıştay sayfası" },
+            "url": "https://bilmuh.gtu.edu.tr/~dgozupek/wgt2026/"
+          },
+          {
+            "label": { "en": "Program (PDF)", "tr": "Program (PDF)" },
+            "url": "https://bilmuh.gtu.edu.tr/~dgozupek/wgt2026/Program-WGT-2026.pdf"
+          },
+          {
+            "label": { "en": "Workshop photos · LinkedIn", "tr": "Çalıştay fotoğrafları · LinkedIn" },
+            "url": "https://www.linkedin.com/posts/msca-se-cover_we-are-delighted-that-for-the-second-consecutive-activity-7521130388598177792-Eyyd"
+          }
+        ]
+      },
+      {
+        "date": "2025-10-24",
+        "end": "2025-10-25",
+        "title": { "en": "WGT-XII at Boğaziçi University", "tr": "Boğaziçi Üniversitesi’nde WGT-XII" },
+        "summary": {
+          "en": "The 12th edition featured invited talks by Balázs Dávid on public transport optimization and Clément Dallard on the maximum-weight independent set problem.",
+          "tr": "12. çalıştayda Balázs Dávid toplu taşıma ağlarında optimizasyonu, Clément Dallard ise maksimum ağırlıklı bağımsız küme problemini anlattı."
+        },
+        "links": [
+          {
+            "label": { "en": "Workshop site", "tr": "Çalıştay sayfası" },
+            "url": "https://bilmuh.gtu.edu.tr/~dgozupek/wgt2025/"
+          },
+          {
+            "label": { "en": "Abstract booklet (PDF)", "tr": "Bildiri özetleri (PDF)" },
+            "url": "https://bilmuh.gtu.edu.tr/~dgozupek/wgt2025/AbstractBooklet-WGT-2025.pdf"
+          },
+          {
+            "label": { "en": "Organizer’s announcement · LinkedIn", "tr": "Düzenleyicinin duyurusu · LinkedIn" },
+            "url": "https://www.linkedin.com/posts/t%C4%B1naz-ekim-054789346_wgt-workshop-on-graph-theory-and-its-applications-xii-activity-7386473842212425728-yVO3"
+          }
+        ]
+      }
+    ]
+  }
+]

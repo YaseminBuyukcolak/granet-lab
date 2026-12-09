@@ -14,7 +14,7 @@ const labels = {
     language: 'Site language', contact: 'Contact', contactTitle: 'Contact GRANET',
     contactBlurb: 'I’m Prof. Dr. Didem Gözüpek, the director of GRANET. You can email me about research collaboration or graduate study.',
     email: 'Email the lab', department: 'Department of Computer Engineering', university: 'Gebze Technical University',
-    research: 'Research', projects: 'Projects', publications: 'Publications', people: 'People',
+    research: 'Research', projects: 'Projects', publications: 'Publications', people: 'People', announcements: 'Announcements',
     projectNavigation: 'Project navigation', allProjects: 'All projects', onPage: 'On this page',
     projectTeam: 'Project team', projectOutputs: 'Publications and presentations', projectInformation: 'Project information',
     projectNumber: 'Project number', noNumber: 'Not stated in the public record', funding: 'Funding program',
@@ -29,7 +29,7 @@ const labels = {
     language: 'Site dili', contact: 'İletişim', contactTitle: 'GRANET ile iletişim',
     contactBlurb: 'Ben Prof. Dr. Didem Gözüpek, GRANET’in yürütücüsüyüm. Araştırma iş birlikleri veya lisansüstü çalışmalar için bana e-posta gönderebilirsiniz.',
     email: 'E-posta gönder', department: 'Bilgisayar Mühendisliği Bölümü', university: 'Gebze Teknik Üniversitesi',
-    research: 'Araştırma', projects: 'Projeler', publications: 'Yayınlar', people: 'Ekip',
+    research: 'Araştırma', projects: 'Projeler', publications: 'Yayınlar', people: 'Ekip', announcements: 'Duyurular',
     projectNavigation: 'Proje menüsü', allProjects: 'Tüm projeler', onPage: 'Bu sayfada',
     projectTeam: 'Proje ekibi', projectOutputs: 'Yayınlar ve bildiriler', projectInformation: 'Proje bilgileri',
     projectNumber: 'Proje numarası', noNumber: 'Kamuya açık kayıtta belirtilmemiş', funding: 'Destek programı',
@@ -413,6 +413,49 @@ function leadContent(main, page, lang) {
     .replace(/(<nav class="page-jumps"[^>]*>)/, `$1\n          <a class="button button-outline" href="#lab-director">${t.director}</a>`);
 }
 
+function insertAnnouncements(main, groups, lang, heading) {
+  const formatter = new Intl.DateTimeFormat(lang === 'tr' ? 'tr-TR' : 'en-GB', {
+    day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC'
+  });
+  const atMidnight = date => new Date(`${date}T00:00:00Z`);
+  const links = entries => entries.map(entry => anchor(entry.label[lang], entry.url)).join(' ');
+  const streams = groups.map(group => {
+    const items = [...group.items].sort((a, b) => b.date.localeCompare(a.date)).map(item => {
+      const date = atMidnight(item.date);
+      const dates = item.end ? formatter.formatRange(date, atMidnight(item.end)) : formatter.format(date);
+      return `            <li>
+              <p class="announcement-date"><time datetime="${escapeHtml(item.date)}">${escapeHtml(dates)}</time></p>
+              <h4>${escapeHtml(item.title[lang])}</h4>
+              <p class="announcement-summary">${escapeHtml(item.summary[lang])}</p>
+              <div class="announcement-links">${links(item.links)}</div>
+            </li>`;
+    }).join('\n');
+    const id = escapeHtml(group.id);
+    return `        <section class="announcement-stream" id="${id}-updates" aria-labelledby="${id}-updates-title">
+          <div class="announcement-stream-header">
+            <h3 id="${id}-updates-title">${escapeHtml(group.title)}</h3>
+            <div class="announcement-links">${links(group.links)}</div>
+          </div>
+          <ul class="announcement-list">
+${items}
+          </ul>
+        </section>`;
+  }).join('\n');
+  return main.replace(/<!-- announcements:start -->[\s\S]*?<!-- announcements:end -->/, `<!-- announcements:start -->
+    <section class="announcement-band" id="announcements" aria-labelledby="announcements-title">
+      <div class="container">
+        <div class="section-heading section-toolbar">
+          <h2 id="announcements-title">${heading}</h2>
+          <nav class="announcement-links announcement-jumps" aria-label="${heading}">${groups.map(group => anchor(group.title, `#${group.id}-updates`)).join(' ')}</nav>
+        </div>
+        <div class="announcement-grid">
+${streams}
+        </div>
+      </div>
+    </section>
+    <!-- announcements:end -->`);
+}
+
 async function loadMain(page, lang) {
   const path = lang === 'en' ? `dist/${page}.html` : `translations/${page}.html`;
   const html = await readFile(new URL(path, source), 'utf8');
@@ -423,6 +466,7 @@ async function loadMain(page, lang) {
 }
 
 const profiles = JSON.parse(await readFile(new URL('./profiles.json', source), 'utf8'));
+const announcements = JSON.parse(await readFile(new URL('./announcements.json', source), 'utf8'));
 const projectsByLanguage = {
   en: JSON.parse(await readFile(new URL('project-details.json', source), 'utf8')),
   tr: JSON.parse(await readFile(new URL('translations/project-details.json', source), 'utf8'))
@@ -438,6 +482,7 @@ for (const lang of languages) {
   const projectInfo = new Map(projects.map(project => [`projects/${project.slug}.html`, project]));
   for (const page of mainPages) {
     let main = await loadMain(page, lang);
+    if (page === 'index') main = insertAnnouncements(main, announcements, lang, t.announcements);
     if (page === 'projects') main = insertProjectCards(main, projects, t.groups);
     const [title, description] = titleAndDescription[lang][page];
     const scripts = page === 'people' || page === 'publications' ? [`${page}.js`, 'app.js'] : [];
