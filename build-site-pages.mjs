@@ -17,11 +17,11 @@ const labels = {
     projectNavigation: 'Project navigation', allProjects: 'All projects', onPage: 'On this page',
     projectTeam: 'Project team', projectOutputs: 'Publications and presentations', projectInformation: 'Project information',
     projectNumber: 'Project number', noNumber: 'Not stated in the public record', funding: 'Funding program',
-    period: 'Project period', projectRecords: 'Project records', overview: 'Overview',
+    period: 'Project period', overview: 'Overview',
     noOutputs: 'No publications or presentations are listed in the available project records.',
     groups: { active: 'Active lab projects', 'collaborator-led': 'Collaborator-led projects', completed: 'Completed lab projects' },
     profileNavigation: 'Profile navigation', researchCollaborators: 'Research collaborators',
-    researchAreas: 'Research areas', selectedPublications: 'Selected publications', director: 'Lab director'
+    researchAreas: 'Research areas', director: 'Lab director'
   },
   tr: {
     siteTitle: 'GRANET Laboratuvarı', home: 'GRANET ana sayfası', brandLab: 'Lab', mainNav: 'Ana menü', skip: 'İçeriğe geç',
@@ -32,11 +32,11 @@ const labels = {
     projectNavigation: 'Proje menüsü', allProjects: 'Tüm projeler', onPage: 'Bu sayfada',
     projectTeam: 'Proje ekibi', projectOutputs: 'Yayınlar ve bildiriler', projectInformation: 'Proje bilgileri',
     projectNumber: 'Proje numarası', noNumber: 'Kamuya açık kayıtta belirtilmemiş', funding: 'Destek programı',
-    period: 'Proje dönemi', projectRecords: 'Proje kayıtları', overview: 'Proje özeti',
+    period: 'Proje dönemi', overview: 'Proje özeti',
     noOutputs: 'Erişilebilir proje kayıtlarında yayın veya bildiri bilgisi yer almıyor.',
     groups: { active: 'Süren laboratuvar projeleri', 'collaborator-led': 'İş birlikçilerinin yürüttüğü projeler', completed: 'Tamamlanan laboratuvar projeleri' },
     profileNavigation: 'Profil menüsü', researchCollaborators: 'Araştırma iş birlikçileri',
-    researchAreas: 'Araştırma alanları', selectedPublications: 'Seçili yayınlar', director: 'Laboratuvar yürütücüsü'
+    researchAreas: 'Araştırma alanları', director: 'Laboratuvar yürütücüsü'
   }
 };
 
@@ -159,7 +159,9 @@ function personRow(person) {
 
 function outputRow(output) {
   const citation = [output.type, output.venue, output.year].filter(Boolean).join(' · ');
-  return `<li>${anchor(output.title, output.url)}<span>${escapeHtml(citation)}</span></li>`;
+  const title = output.url ? anchor(output.title, output.url) : `<strong>${escapeHtml(output.title)}</strong>`;
+  const references = output.related?.map(item => anchor(item.label, item.url)).join(' ');
+  return `<li>${title}${citation ? `<span>${escapeHtml(citation)}</span>` : ''}${references ? `<div class="profile-output-related">${references}</div>` : ''}</li>`;
 }
 
 const projectCovers = {
@@ -219,12 +221,6 @@ function projectMain(project, lang, t) {
           </ul>${project.teamNote ? `
           <p>${escapeHtml(project.teamNote)}</p>` : ''}
         </section>
-        <section class="grant-sources" aria-labelledby="grant-sources-title">
-          <h2 id="grant-sources-title">${t.projectRecords}</h2>
-          <ul>
-            ${project.sources.map(source => `<li>${anchor(source.label, source.url)}</li>`).join('\n            ')}
-          </ul>
-        </section>
       </aside>
 
       <div class="grant-main">
@@ -280,6 +276,7 @@ function profileLink(url) {
 }
 
 function profileMain(profile, lang, t) {
+  const assetRoot = lang === 'tr' ? '../../' : '../';
   const local = value => typeof value === 'string' ? value : value[lang];
   const initials = local(profile.name).split(' ').slice(-2).map(word => word[0]).join('');
   const externalLinks = profile.external.map(entry => anchor(local(entry.label), local(entry.url))).join('\n          ');
@@ -292,7 +289,8 @@ function profileMain(profile, lang, t) {
     : anchor(t.researchCollaborators, '../people.html#research-collaborators');
   const publications = profile.publications.map(publication => outputRow({
     ...publication,
-    type: publication.type && local(publication.type)
+    type: publication.type && local(publication.type),
+    related: publication.related?.map(reference => ({ label: local(reference.label), url: reference.url }))
   })).join('\n          ');
   const projects = profile.projects.map(project => {
     const role = escapeHtml(local(project.role));
@@ -304,6 +302,7 @@ function profileMain(profile, lang, t) {
 
   return `  <main id="main" tabindex="-1">
     <section class="page-intro profile-intro" aria-labelledby="profile-name">
+      <img class="profile-hero-photo" src="${assetRoot}assets/profile-covers/${escapeHtml(profile.id)}.webp" alt="" fetchpriority="high">
       <div class="container">
         <nav class="grant-breadcrumb" aria-label="${t.profileNavigation}">
           ${directoryLink}
@@ -347,7 +346,7 @@ function profileMain(profile, lang, t) {
         </section>
       </div>
       <section aria-labelledby="profile-publications">
-        <h2 id="profile-publications">${t.selectedPublications}</h2>
+        <h2 id="profile-publications">${t.publications}</h2>
         <ul class="grant-output-list">
           ${publications}
         </ul>

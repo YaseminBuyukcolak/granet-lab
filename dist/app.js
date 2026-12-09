@@ -119,11 +119,11 @@ function setupPublications(publications) {
 const collaboratorLinks = {
   'yasemin-buyukcolak': [
     [isTurkish ? 'Desteklenen projeler' : 'Funded projects', 'projects.html#collaborator-led'],
-    [isTurkish ? 'Seçili yayınlar' : 'Selected publications', 'publications.html?q=buyukcolak']
+    [isTurkish ? 'Yayınlar' : 'Publications', 'people/yasemin-buyukcolak.html#profile-publications']
   ],
   'fatih-yetgin': [
     [isTurkish ? 'Hamilton yolları projesi' : 'Hamiltonian paths project', 'projects/124F435.html'],
-    [isTurkish ? 'Seçili yayınlar' : 'Selected publications', 'publications.html?q=yetgin']
+    [isTurkish ? 'Yayınlar' : 'Publications', 'people/fatih-yetgin.html#profile-publications']
   ]
 };
 
