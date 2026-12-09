@@ -70,6 +70,18 @@
         "url": "https://isco2026.com.tr/ISCO2026_BookofExtendedAbstracts.pdf#page=39"
       },
       {
+        "title": "A Graph Theoretic Approach to Spatial Modeling of Post Disaster Shelter Camps Using Rainbow and Roman Domination Parameters",
+        "venue": "arXiv · 2026",
+        "url": "https://arxiv.org/abs/2609.39682",
+        "type": "Preprint"
+      },
+      {
+        "title": "Optimization of Shelter Placement in Post-Disaster Management",
+        "venue": "ISCO 2026",
+        "url": "https://isco2026.com.tr/ISCO2026_BookofExtendedAbstracts.pdf#page=167",
+        "type": "Conference extended abstract"
+      },
+      {
         "title": "GTU research presentations on infrastructure planning, patrol zoning, battery swapping, and graph domination",
         "type": "Workshop presentations",
         "venue": "Third COVER workshop, University of Cádiz, 7–11 September 2026",
@@ -117,7 +129,7 @@
     ],
     "team": [
       {
-        "name": "Dr. Gülnaz Boruzanlı Ekinci",
+        "name": "Assoc. Prof. Dr. Gülnaz Boruzanlı Ekinci",
         "role": "Researcher · Ege University",
         "url": "https://unisis.ege.edu.tr/researcher=gulnaz.boruzanli"
       },
@@ -152,6 +164,12 @@
         "type": "Preprint",
         "venue": "arXiv, 2026",
         "url": "https://arxiv.org/abs/2605.03912"
+      },
+      {
+        "title": "On the Packing Coloring Gap of Graphs",
+        "venue": "arXiv · 2026",
+        "url": "https://arxiv.org/abs/2605.16680v2",
+        "type": "Preprint"
       },
       {
         "title": "Packing coloring of graphs with long paths",
@@ -214,17 +232,9 @@
         "name": "Assoc. Prof. Dr. Kirsti Kuenzel",
         "role": "International researcher · Trinity College",
         "url": "https://internet3.trincoll.edu/facProfiles/Default.aspx?fid=1480039"
-      },
-      {
-        "name": "Hatice Şanlı Ağbaht",
-        "role": "Graduate student contributor · Ege University"
-      },
-      {
-        "name": "Bahtınur Şener",
-        "role": "Graduate student contributor · Ege University"
       }
     ],
-    "teamNote": "The GTU announcement identifies the two researchers. The principal investigator’s project listing identifies the graduate student contributors.",
+    "teamNote": "The project team is listed in Gebze Technical University’s award announcement.",
     "outputs": [
       {
         "title": "Well-VE-Dominated Graphs",
@@ -445,6 +455,12 @@
         "venue": "ACM Communications in Computer Algebra",
         "year": 2024,
         "type": "Related software article"
+      },
+      {
+        "title": "A symbolic-numeric method for certified eigenvalue localization",
+        "venue": "Applications of Computer Algebra (ACA) · 2025",
+        "url": "https://aca2025.github.io/assets/abstract/12_4.pdf",
+        "type": "Conference abstract"
       }
     ],
     "sources": [
@@ -533,24 +549,29 @@
     ],
     "team": [
       {
+        "name": "Prof. Dr. Tınaz Ekim",
+        "role": "Researcher · Boğaziçi University",
+        "url": "https://academics.bogazici.edu.tr/public/tinaz.ekim/grants-and-awards"
+      },
+      {
         "name": "Dr. Yasemin Büyükçolak",
         "role": "Project scholarship recipient",
         "url": "../people.html#yasemin-buyukcolak"
       }
     ],
-    "teamNote": "The public project listing gives the principal investigator. The scholarship role is recorded in Yasemin Büyükçolak’s project history.",
+    "teamNote": "The principal investigator, researcher, and scholarship roles are documented in university and researcher project listings.",
     "outputs": [
       {
         "title": "Equimatchable bipartite graphs",
         "type": "Journal article",
         "venue": "Discussiones Mathematicae Graph Theory · 2023",
-        "url": "https://doi.org/10.7151/dmgt.2356"
-      },
-      {
-        "title": "Edge-Critical Equimatchable Bipartite Graphs",
-        "type": "Conference paper",
-        "venue": "MACIS 2019 · preliminary version of Equimatchable bipartite graphs",
-        "url": "https://doi.org/10.1007/978-3-030-43120-4_21"
+        "url": "https://doi.org/10.7151/dmgt.2356",
+        "related": [
+          {
+            "label": "Edge-Critical Equimatchable Bipartite Graphs · MACIS 2019 paper",
+            "url": "https://doi.org/10.1007/978-3-030-43120-4_21"
+          }
+        ]
       },
       {
         "title": "Defensive domination in proper interval graphs",
@@ -563,6 +584,18 @@
         "type": "Journal article",
         "venue": "Journal of Graph Theory · 2022",
         "url": "https://doi.org/10.1002/jgt.22750"
+      },
+      {
+        "title": "(C₃, C₄, C₅, C₇)-free almost well-dominated graphs",
+        "venue": "Discussiones Mathematicae Graph Theory · 2022",
+        "url": "https://doi.org/10.7151/dmgt.2331",
+        "type": "Journal article"
+      },
+      {
+        "title": "Paired domination versus domination and packing number in graphs",
+        "type": "Journal article",
+        "venue": "Journal of Combinatorial Optimization · 2022",
+        "url": "https://doi.org/10.1007/s10878-022-00873-y"
       },
       {
         "title": "On graphs all of whose total dominating sequences have the same length",
@@ -587,6 +620,12 @@
         "type": "Journal article",
         "venue": "Discrete Mathematics & Theoretical Computer Science · 2021",
         "url": "https://dmtcs.episciences.org/8823"
+      },
+      {
+        "title": "An algorithm to check the equality of total domination number and double of domination number in graphs",
+        "type": "Journal article",
+        "venue": "Turkish Journal of Mathematics · 2020",
+        "url": "https://journals.tubitak.gov.tr/math/vol44/iss5/13/"
       }
     ],
     "sources": [
@@ -597,6 +636,10 @@
       {
         "label": "Principal investigator’s project list",
         "url": "https://bilmuh.gtu.edu.tr/~dgozupek/projects.html"
+      },
+      {
+        "label": "Tınaz Ekim’s academic grant record",
+        "url": "https://academics.bogazici.edu.tr/public/tinaz.ekim/grants-and-awards"
       }
     ]
   },

@@ -20,7 +20,7 @@ window.granetPeople = {
       "affiliation": "Gebze Technical University",
       "focus": "Packing colorings of graphs.",
       "url": "https://www.gtu.edu.tr/personel/573/58293051/display.aspx",
-      "photo": "https://bilmuh.gtu.edu.tr/granet/people/aslihan_gur.jpg",
+      "photo": "https://abl.gtu.edu.tr/resimler/219/t_58293051.jpg",
       "tr": {
         "role": "Doktora öğrencisi",
         "affiliation": "Gebze Teknik Üniversitesi",
@@ -88,12 +88,12 @@ window.granetPeople = {
       "role": "Collaborator",
       "affiliation": "Department of Computer Engineering, Gebze Technical University",
       "focus": "Symbolic-numeric computation, cryptography, and optimization.",
-      "photo": "https://bilmuh.gtu.edu.tr/granet/people/tulay_ayyildiz.jpg",
+      "photo": "https://abl.gtu.edu.tr/resimler/104/t_59823069.jpg",
       "tr": {
         "name": "Dr. Öğr. Üyesi Tülay Ayyıldız",
         "role": "GRANET araştırma iş birlikçisi",
         "affiliation": "Gebze Teknik Üniversitesi, Bilgisayar Mühendisliği Bölümü",
-        "focus": "Sembolik-sayısal hesaplama, algoritma tasarımı ve optimizasyon."
+        "focus": "Sembolik-sayısal hesaplama, kriptografi ve optimizasyon."
       }
     }
   ],

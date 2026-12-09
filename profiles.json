@@ -211,10 +211,10 @@
           "tr": "NeTS-NR: Hizmet vektörleriyle hizmet kalitesi genişletilmiş ağlar"
         },
         "role": {
-          "en": "Researcher · National Science Foundation · 0435250 · 2004–2005",
-          "tr": "Araştırmacı · ABD Ulusal Bilim Vakfı · 0435250 · 2004–2005"
+          "en": "Researcher, 2004–2005 · National Science Foundation (NSF) · 0435250",
+          "tr": "Araştırmacı, 2004–2005 · ABD Ulusal Bilim Vakfı (NSF) · 0435250"
         },
-        "url": "https://www.researchwithnj.com/en/projects/nets-nr-networks-with-extended-quality-of-service-using-service-v-4/"
+        "url": "https://www.nsf.gov/awardsearch/show-award/?AWD_ID=0435250"
       }
     ],
     "publications": [
@@ -241,7 +241,7 @@
       {
         "title": "S-packing chromatic critical paths and cycles",
         "year": 2026,
-        "venue": "Discrete Applied Mathematics · arXiv",
+        "venue": "Discrete Applied Mathematics",
         "url": "https://arxiv.org/abs/2604.02267",
         "type": {
           "en": "Accepted manuscript",
@@ -372,7 +372,7 @@
         "title": "Well-Indumatched Pseudoforests",
         "year": 2022,
         "venue": "27th International Conference on Applications of Computer Algebra (ACA)",
-        "url": "https://www.math.unm.edu/~aca/ACA/2022/scale.gtu.edu.tr/files/aca_book.pdf#page=99",
+        "url": "https://web.archive.org/web/20221208102332id_/https://scale.gtu.edu.tr/files/aca_book.pdf#page=99",
         "type": {
           "en": "Conference abstract",
           "tr": "Konferans özeti"
@@ -992,28 +992,35 @@
     "topics": [
       {
         "en": "Structural and algorithmic graph theory",
-        "tr": "Yapısal ve algoritmik çizge kuramı"
+        "tr": "Yapısal ve algoritmik çizge kuramı",
+        "url": "research.html#structural-graph-theory"
       },
       {
         "en": "Vertex–edge domination and graph isolation",
-        "tr": "Köşe–kenar baskınlığı ve çizgelerde yalıtım"
+        "tr": "Köşe–kenar baskınlığı ve çizgelerde yalıtım",
+        "url": "projects/126F284.html"
       },
       {
         "en": "Equimatchability and induced matchings",
-        "tr": "Eş büyüklükte maksimal eşlemeler ve indüklenmiş eşlemeler"
+        "tr": "Eş büyüklükte maksimal eşlemeler ve indüklenmiş eşlemeler",
+        "url": "projects/118E799.html"
       },
       {
         "en": "Edge colorings and Hamiltonian paths",
-        "tr": "Kenar renklendirmeleri ve Hamilton yolları"
+        "tr": "Kenar renklendirmeleri ve Hamilton yolları",
+        "url": "projects/124F435.html"
       }
     ],
     "external": [
       {
         "label": {
-          "en": "GTU faculty profile",
+          "en": "GTU academic profile",
           "tr": "GTÜ akademik profili"
         },
-        "url": "https://www.gtu.edu.tr/en/personel/573/14219019/display.aspx"
+        "url": {
+          "en": "https://www.gtu.edu.tr/en/personel/573/14219019/display.aspx",
+          "tr": "https://www.gtu.edu.tr/personel/573/14219019/display.aspx"
+        }
       },
       {
         "label": {
@@ -1034,7 +1041,7 @@
       {
         "title": {
           "en": "A structural and algorithmic study of vertex–edge domination in graphs",
-          "tr": "Çizgelerde köşe–kenar baskınlığının yapısal ve algoritmik incelenmesi"
+          "tr": "Çizgelerde köşe-kenar baskınlığının yapısal ve algoritmik incelenmesi"
         },
         "role": {
           "en": "Principal investigator · TÜBİTAK 3501 · 126F284",
@@ -1044,8 +1051,8 @@
       },
       {
         "title": {
-          "en": "Partial conflict-free open-neighborhood coloring on convex bipartite graphs",
-          "tr": "Konveks iki parçalı çizgelerde kısmi çatışmasız açık komşuluk renklendirmesi"
+          "en": "Partial conflict-free open-neighborhood coloring in convex bipartite graphs",
+          "tr": "Dışbükey iki parçalı çizgelerde kısmi çakışmasız açık komşuluk renklendirmesi"
         },
         "role": {
           "en": "Principal investigator · TÜBİTAK 1002-A · 126F399",
@@ -1056,7 +1063,7 @@
       {
         "title": {
           "en": "Properly colored Hamiltonian paths in edge-colored complete bipartite graphs",
-          "tr": "Kenar renklendirilmiş tam iki parçalı çizgelerde düzgün renklendirilmiş Hamilton yolları"
+          "tr": "Kenarları renkli iki parçalı tam çizgelerde düzgün renklendirilmiş Hamilton yolları"
         },
         "role": {
           "en": "Principal investigator · TÜBİTAK 1002 · 124F435",
@@ -1067,7 +1074,7 @@
       {
         "title": {
           "en": "Domination and total domination in graphs",
-          "tr": "Çizgelerde baskınlık ve toplam baskınlık"
+          "tr": "Çizgelerde baskınlık ve tam baskınlık"
         },
         "role": {
           "en": "Project scholarship recipient · TÜBİTAK 1001 · 118E799",
@@ -1099,8 +1106,8 @@
       },
       {
         "title": {
-          "en": "Reload cost in graph theory: A combinatorial analysis",
-          "tr": "Çizge kuramında yeniden yükleme maliyeti kavramı ve kombinatorik analizi"
+          "en": "Reload cost concept in graph theory: A combinatorial analysis",
+          "tr": "Çizge kuramında yeniden yükleme maliyeti kavramı: Kombinatorik bir analiz"
         },
         "role": {
           "en": "Coauthor of grant-supported articles · TÜBİTAK–CNRS · 114E731",
@@ -1358,19 +1365,23 @@
     "topics": [
       {
         "en": "Graph theory and combinatorial design",
-        "tr": "Çizge kuramı ve kombinatorik tasarım"
+        "tr": "Çizge kuramı ve kombinatorik tasarım",
+        "url": "research.html#structural-graph-theory"
       },
       {
         "en": "Directed cycle decompositions and the Hamilton–Waterloo problem",
-        "tr": "Yönlü döngü ayrıştırmaları ve Hamilton–Waterloo problemi"
+        "tr": "Yönlü çevrim ayrışımları ve Hamilton–Waterloo problemi",
+        "url": "https://doi.org/10.7151/dmgt.2549"
       },
       {
         "en": "Hamiltonian paths in edge-colored graphs",
-        "tr": "Kenarları renklendirilmiş çizgelerde Hamilton yolları"
+        "tr": "Kenarları renklendirilmiş çizgelerde Hamilton yolları",
+        "url": "projects/124F435.html"
       },
       {
         "en": "Graph isolation",
-        "tr": "Çizgelerde izolasyon"
+        "tr": "Çizgelerde yalıtım",
+        "url": "https://arxiv.org/abs/2611.39474"
       }
     ],
     "external": [
@@ -1379,7 +1390,10 @@
           "en": "GTU academic profile",
           "tr": "GTÜ akademik profili"
         },
-        "url": "https://www.gtu.edu.tr/en/personel/573/172192003/display.aspx"
+        "url": {
+          "en": "https://www.gtu.edu.tr/en/personel/573/172192003/display.aspx",
+          "tr": "https://www.gtu.edu.tr/personel/573/172192003/display.aspx"
+        }
       },
       {
         "label": {
@@ -1500,7 +1514,7 @@
           "en": "Conference abstract",
           "tr": "Bildiri özeti"
         },
-        "url": "https://us.ticmeet.com/assets/archivos/094a99f2-2acc-435d-8458-7a375432b449/Book_of_Abstracts.pdf#page=61"
+        "url": "https://gestioneventos.us.es/codesco24/participants#:~:text=Fatih%20Yetgin"
       },
       {
         "title": "On the Directed Hamilton-Waterloo Problem with Two Cycle Sizes",
@@ -1540,7 +1554,7 @@
           "en": "Conference abstract",
           "tr": "Bildiri özeti"
         },
-        "url": "https://www.math.unm.edu/~aca/ACA/2022/scale.gtu.edu.tr/files/aca_book.pdf#page=101"
+        "url": "https://web.archive.org/web/20221208102332id_/https://scale.gtu.edu.tr/files/aca_book.pdf#page=101"
       },
       {
         "title": "On a Directed Cycle Factorization Problem",
@@ -1570,7 +1584,7 @@
           "en": "Conference abstract",
           "tr": "Bildiri özeti"
         },
-        "url": "https://theicmme.org/docs/Abstracts_Book/ICMME-2018_Book_of_Abstracts.pdf#page=187"
+        "url": "https://acikerisim.bartin.edu.tr/server/api/core/bitstreams/556bd4d2-a33f-4a8c-bdc1-2ef4ca2274e9/content#page=187"
       },
       {
         "title": "A Study on General Integral Inequalities for Functions Whose First Derivatives in Absolute Value at Certain Powers are Quasi-Convex",
@@ -1580,7 +1594,7 @@
           "en": "Conference abstract",
           "tr": "Bildiri özeti"
         },
-        "url": "https://costas2019.omu.edu.tr/assets/costas-abstract-book.pdf#page=240"
+        "url": "https://www.acarindex.com/symposia/papers/a-study-on-general-integral-inequalities-for-functions-whose-first-derivatives-in-absolute-value-at-certain-powers-are-quasi-convex-72c6ed209bf1"
       },
       {
         "title": "On New General Inequalities for Differentiable Convex Function via Fractional Integrals",
@@ -1652,32 +1666,39 @@
       "en": "I am an applied mathematician who develops algorithms that combine symbolic and numerical computation. I work on certifying polynomial roots, computational methods for optimization, and cryptography. At GRANET, I work with Prof. Dr. Didem Gözüpek on graph problems and optimization, including how integer linear programming can be used in packing coloring.",
       "tr": "Uygulamalı matematik alanında çalışıyorum ve sembolik hesaplama ile sayısal hesaplamayı birleştiren algoritmalar geliştiriyorum. Polinom köklerinin doğrulanması, optimizasyon için hesaplama yöntemleri ve kriptografi üzerine çalışıyorum. GRANET’te Prof. Dr. Didem Gözüpek ile çizge problemleri ve optimizasyon üzerine çalışıyor, paketleme renklendirmesinde tamsayılı doğrusal programlamanın kullanımını inceliyorum."
     },
-    "photo": "https://bilmuh.gtu.edu.tr/granet/people/tulay_ayyildiz.jpg",
+    "photo": "https://abl.gtu.edu.tr/resimler/104/t_59823069.jpg",
     "topics": [
       {
         "en": "Symbolic–numeric computation",
-        "tr": "Sembolik ve sayısal hesaplama"
+        "tr": "Sembolik ve sayısal hesaplama",
+        "url": "https://alcyon-lab.github.io/"
       },
       {
         "en": "Polynomial root and eigenvalue certification",
-        "tr": "Polinom köklerinin ve özdeğerlerin doğrulanması"
+        "tr": "Polinom köklerinin ve özdeğerlerin doğrulanması",
+        "url": "https://arxiv.org/abs/2601.14491"
       },
       {
         "en": "Polyhedral methods and integer optimization",
-        "tr": "Çokyüzlü yöntemler ve tamsayılı optimizasyon"
+        "tr": "Çokyüzlü yöntemler ve tamsayılı optimizasyon",
+        "url": "projects/122F138.html"
       },
       {
         "en": "Cryptography",
-        "tr": "Kriptografi"
+        "tr": "Kriptografi",
+        "url": "https://sites.google.com/view/tayyildiz/research"
       }
     ],
     "external": [
       {
         "label": {
-          "en": "GTU faculty profile",
+          "en": "GTU academic profile",
           "tr": "GTÜ akademik profili"
         },
-        "url": "https://www.gtu.edu.tr/en/personel/98/59823069/display.aspx"
+        "url": {
+          "en": "https://www.gtu.edu.tr/en/personel/98/59823069/display.aspx",
+          "tr": "https://www.gtu.edu.tr/personel/98/59823069/display.aspx"
+        }
       },
       {
         "label": {
@@ -1720,7 +1741,7 @@
       {
         "title": {
           "en": "Intelligent detection and defense systems against phishing attacks (OSATES)",
-          "tr": "Oltalama saldırılarına karşı akıllı tespit ve savunma sistemi (OSATES)"
+          "tr": "Oltalama saldırılarına karşı akıllı tespit ve savunma sistemleri (OSATES)"
         },
         "role": {
           "en": "Principal investigator · NISLAB · YÖK ADEP 2025-A-113-13 · 2025–2028",
@@ -1778,8 +1799,8 @@
           "tr": "Sembolik ve Sayısal Hesaplamada Gevşetme Teknikleri"
         },
         "role": {
-          "en": "Research assistant · NSF CCF-1217557 · Principal investigator Agnes Szanto · 2014–2017",
-          "tr": "Araştırma asistanı · NSF CCF-1217557 · Yürütücü Agnes Szanto · 2014–2017"
+          "en": "Research assistant, 2014–2017 · NSF CCF-1217557 · Principal investigator Agnes Szanto",
+          "tr": "Araştırma asistanı, 2014–2017 · NSF CCF-1217557 · Yürütücü Agnes Szanto"
         },
         "url": "https://www.nsf.gov/awardsearch/show-award/?AWD_ID=1217557"
       },
@@ -1925,7 +1946,16 @@
         "type": {
           "en": "Conference paper",
           "tr": "Konferans bildirisi"
-        }
+        },
+        "related": [
+          {
+            "label": {
+              "en": "Open-access preprint",
+              "tr": "Açık erişimli ön baskı"
+            },
+            "url": "https://arxiv.org/abs/2601.14491"
+          }
+        ]
       },
       {
         "title": "A symbolic-numeric method for certified eigenvalue localization",
@@ -1965,7 +1995,7 @@
           "en": "Conference abstract",
           "tr": "Konferans bildiri özeti"
         },
-        "url": "https://www.math.unm.edu/~aca/ACA/2022/scale.gtu.edu.tr/files/aca_book.pdf#page=200"
+        "url": "https://web.archive.org/web/20221208102332id_/https://scale.gtu.edu.tr/files/aca_book.pdf#page=200"
       },
       {
         "title": "Certified Hermite Matrices from Approximate Roots - Univariate Case",
@@ -2015,7 +2045,7 @@
           "en": "Conference abstract",
           "tr": "Konferans bildiri özeti"
         },
-        "url": "https://jointmathematicsmeetings.org/amsmtgs/2180_abstracts/1125-15-2428.pdf"
+        "url": "https://avesis.ktu.edu.tr/publication/details/c9003176-b8f3-4128-af92-3c0cf25dc16d/constructing-exact-hermite-matrices-using-approximate-roots"
       },
       {
         "title": "Certifying Solutions of Polynomial Systems",

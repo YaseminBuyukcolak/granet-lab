@@ -34,8 +34,8 @@ const labels = {
     projectNumber: 'Proje numarası', noNumber: 'Kamuya açık kayıtta belirtilmemiş', funding: 'Destek programı',
     period: 'Proje dönemi', overview: 'Proje özeti',
     noOutputs: 'Erişilebilir proje kayıtlarında yayın veya bildiri bilgisi yer almıyor.',
-    groups: { active: 'Süren laboratuvar projeleri', 'collaborator-led': 'İş birlikçilerinin yürüttüğü projeler', completed: 'Tamamlanan laboratuvar projeleri' },
-    profileNavigation: 'Profil menüsü', researchCollaborators: 'Araştırma iş birlikçileri',
+    groups: { active: 'Süren laboratuvar projeleri', 'collaborator-led': 'İş birliği yaptığımız araştırmacıların projeleri', completed: 'Tamamlanan laboratuvar projeleri' },
+    profileNavigation: 'Profil menüsü', researchCollaborators: 'İş birliği yaptığımız araştırmacılar',
     researchAreas: 'Araştırma alanları', director: 'Laboratuvar yürütücüsü'
   }
 };
@@ -44,14 +44,14 @@ const titleAndDescription = {
   en: {
     index: ['Graph Theory & Network Optimization', 'The Graph Theory and Network Optimization Research Lab at Gebze Technical University, led by Prof. Dr. Didem Gözüpek.'],
     research: ['Research', 'Research in structural graph theory, graph algorithms and network optimization at GRANET Lab.'],
-    projects: ['Projects', 'Funded projects at GRANET Lab and research led by its collaborators, with grant records and research outputs.'],
+    projects: ['Projects', 'Funded projects at GRANET Lab and research led by its collaborators, with funding information and research outputs.'],
     publications: ['Publications', 'Selected publications from GRANET Lab and outputs of projects led by its collaborators.'],
     people: ['People', 'Meet director Prof. Dr. Didem Gözüpek, the lab team and GRANET research collaborators.']
   },
   tr: {
     index: ['Çizge Kuramı ve Ağ Optimizasyonu', 'Gebze Teknik Üniversitesi bünyesinde Prof. Dr. Didem Gözüpek’in yürüttüğü Çizge Kuramı ve Ağ Optimizasyonu Araştırma Laboratuvarı.'],
     research: ['Araştırma', 'GRANET Laboratuvarı’nda yapısal çizge kuramı, çizge algoritmaları ve ağ optimizasyonu.'],
-    projects: ['Projeler', 'GRANET’in ve araştırma iş birlikçilerinin desteklenen projeleri, proje kayıtları ve araştırma çıktıları.'],
+    projects: ['Projeler', 'GRANET’in ve iş birliği yaptığı araştırmacıların projeleri, destek bilgileri ve araştırma çıktıları.'],
     publications: ['Yayınlar', 'GRANET’in seçili yayınları ve araştırma iş birlikçilerinin yürüttüğü projelerin çıktıları.'],
     people: ['Ekip', 'Laboratuvar yürütücüsü Prof. Dr. Didem Gözüpek, GRANET ekibi ve araştırma iş birlikçileri.']
   }

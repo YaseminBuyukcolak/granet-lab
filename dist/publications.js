@@ -3,10 +3,19 @@ window.granetPublications = [
     title: "S-packing chromatic critical paths and cycles",
     authors: "G. Boruzanlı Ekinci, C. Bujtás, D. Gözüpek, A. Gür",
     year: 2026,
-    venue: "Accepted for publication · arXiv",
+    venue: "Discrete Applied Mathematics · Accepted for publication",
     topic: "Graph theory",
     url: "https://arxiv.org/abs/2604.02267",
     project: "124F114"
+  },
+  {
+    title: "A Graph Theoretic Approach to Spatial Modeling of Post Disaster Shelter Camps Using Rainbow and Roman Domination Parameters",
+    authors: "D. Gözüpek, P. Lange, J. Raczek",
+    year: 2026,
+    venue: "arXiv preprint",
+    topic: "Graph theory",
+    url: "https://arxiv.org/abs/2609.39682",
+    project: "cover"
   },
   {
     title: "S-packing chromatic critical graphs",

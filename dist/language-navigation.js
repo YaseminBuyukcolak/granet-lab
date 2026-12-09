@@ -11,4 +11,5 @@ if (languageLink) {
 
   updateLanguageLink();
   window.addEventListener('hashchange', updateLanguageLink);
+  window.addEventListener('publication-filters-changed', updateLanguageLink);
 }

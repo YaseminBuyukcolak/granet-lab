@@ -1,7 +1,7 @@
 const isTurkish = document.documentElement.lang === 'tr';
 
 const venueInTurkish = {
-  'Accepted for publication · arXiv': 'Yayıma kabul edildi · arXiv',
+  'Discrete Applied Mathematics · Accepted for publication': 'Discrete Applied Mathematics · Yayıma kabul edildi',
   'arXiv preprint': 'arXiv ön baskısı',
   'arXiv preprint · Revised in 2026': 'arXiv ön baskısı · 2026’da güncellendi',
   'Hacettepe Journal of Mathematics and Statistics · Online first': 'Hacettepe Journal of Mathematics and Statistics · Erken görünüm'
@@ -35,7 +35,8 @@ function publicationRow(publication) {
     element('p', 'publication-venue', isTurkish ? venueInTurkish[publication.venue] ?? publication.venue : publication.venue)
   );
   if (publication.project) {
-    details.append(link(`${isTurkish ? 'Proje' : 'Project'} ${publication.project}`, `projects/${publication.project}.html`, 'publication-project'));
+    const projectName = publication.project === 'cover' ? 'COVER' : publication.project;
+    details.append(link(`${isTurkish ? 'Proje' : 'Project'} ${projectName}`, `projects/${publication.project}.html`, 'publication-project'));
   }
   item.append(element('span', 'publication-year', String(publication.year)), details);
   return item;
@@ -94,6 +95,21 @@ function setupPublications(publications) {
 
   function resetResults() {
     visibleCount = pageSize;
+    const url = new URL(location.href);
+    const topicParameter = [...topics].find(([, label]) => label === topic)?.[0];
+    const filters = {
+      q: search.value.trim(),
+      topic: topicParameter,
+      collection: collection.value === 'all' ? '' : collection.value
+    };
+    for (const [key, value] of Object.entries(filters)) {
+      if (value) url.searchParams.set(key, value);
+      else url.searchParams.delete(key);
+    }
+    if (url.href !== location.href) {
+      history.replaceState(history.state, '', url);
+      window.dispatchEvent(new Event('publication-filters-changed'));
+    }
     render();
   }
 
@@ -118,7 +134,7 @@ function setupPublications(publications) {
 
 const collaboratorLinks = {
   'yasemin-buyukcolak': [
-    [isTurkish ? 'Desteklenen projeler' : 'Funded projects', 'projects.html#collaborator-led'],
+    [isTurkish ? 'Projeler' : 'Projects', 'people/yasemin-buyukcolak.html#profile-projects'],
     [isTurkish ? 'Yayınlar' : 'Publications', 'people/yasemin-buyukcolak.html#profile-publications']
   ],
   'fatih-yetgin': [
