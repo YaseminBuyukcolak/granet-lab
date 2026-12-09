@@ -360,6 +360,13 @@ p { margin: 0; }
   .language-switch :is(a, span) { min-width: 1.7rem; }
   .director-card { grid-template-columns: minmax(0, 1fr); }
 }
+@media (max-width: 360px) {
+  .header-inner { column-gap: .35rem; }
+  .brand { gap: .33rem; font-size: 1.1rem; }
+  .header-actions { gap: .35rem; }
+  .header-inner > nav { gap: .2rem; }
+  .header-inner > nav a { font-size: .8rem; }
+}
 
 .research-detail-card {
   display: grid;

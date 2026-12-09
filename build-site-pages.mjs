@@ -14,7 +14,8 @@ const labels = {
     language: 'Site language', contact: 'Contact', contactTitle: 'Contact GRANET',
     contactBlurb: 'I’m Prof. Dr. Didem Gözüpek, the director of GRANET. You can email me about research collaboration or graduate study.',
     email: 'Email the lab', department: 'Department of Computer Engineering', university: 'Gebze Technical University',
-    research: 'Research', projects: 'Projects', publications: 'Publications', people: 'People', announcements: 'Announcements',
+    research: 'Research', projects: 'Projects', publications: 'Publications', people: 'People',
+    announcements: 'Announcements', navAnnouncements: 'News',
     projectNavigation: 'Project navigation', allProjects: 'All projects', onPage: 'On this page',
     projectTeam: 'Project team', projectOutputs: 'Publications and presentations', projectInformation: 'Project information',
     projectNumber: 'Project number', noNumber: 'Not stated in the public record', funding: 'Funding program',
@@ -29,7 +30,8 @@ const labels = {
     language: 'Site dili', contact: 'İletişim', contactTitle: 'GRANET ile iletişim',
     contactBlurb: 'Ben Prof. Dr. Didem Gözüpek, GRANET’in yürütücüsüyüm. Araştırma iş birlikleri veya lisansüstü çalışmalar için bana e-posta gönderebilirsiniz.',
     email: 'E-posta gönder', department: 'Bilgisayar Mühendisliği Bölümü', university: 'Gebze Teknik Üniversitesi',
-    research: 'Araştırma', projects: 'Projeler', publications: 'Yayınlar', people: 'Ekip', announcements: 'Duyurular',
+    research: 'Araştırma', projects: 'Projeler', publications: 'Yayınlar', people: 'Ekip',
+    announcements: 'Duyurular', navAnnouncements: 'Duyurular',
     projectNavigation: 'Proje menüsü', allProjects: 'Tüm projeler', onPage: 'Bu sayfada',
     projectTeam: 'Proje ekibi', projectOutputs: 'Yayınlar ve bildiriler', projectInformation: 'Proje bilgileri',
     projectNumber: 'Proje numarası', noNumber: 'Kamuya açık kayıtta belirtilmemiş', funding: 'Destek programı',
@@ -74,7 +76,7 @@ function renderPage({ lang, path, title, description, main, scripts = [] }) {
   const shared = lang === 'tr' ? `${directory}../` : directory;
   const alternate = lang === 'tr' ? `${shared}${path}` : `${directory}tr/${path}`;
   const current = path.split('/')[0].replace('.html', '');
-  const contact = path === 'index.html' ? '#contact' : `${directory}index.html#contact`;
+  const homePath = path === 'index.html' ? '' : `${directory}index.html`;
   const targeting = path.includes('/') ? 'location' : 'page';
   const gtu = lang === 'tr' ? 'https://www.gtu.edu.tr/' : 'https://www.gtu.edu.tr/en';
   const department = `${gtu.replace(/\/$/, '')}/kategori/91/3/computer-engineering.aspx`;
@@ -115,10 +117,11 @@ ${scripts.map(script => `  <script src="${shared}${script}" defer></script>\n`).
       </a>
       <nav aria-label="${t.mainNav}">
 ${menu}
+        <a href="${homePath}#announcements">${t.navAnnouncements}</a>
       </nav>
       <div class="header-actions">
         <div class="language-switch" role="group" aria-label="${t.language}">${switcher}</div>
-        <a class="button button-outline contact-nav" href="${contact}">${t.contact}</a>
+        <a class="button button-outline contact-nav" href="${homePath}#contact">${t.contact}</a>
       </div>
     </div>
   </header>
