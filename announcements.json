@@ -23,7 +23,11 @@
         "links": [
           {
             "label": { "en": "Training recap and photos · LinkedIn", "tr": "Eğitim özeti ve fotoğraflar · LinkedIn" },
-            "url": "https://www.linkedin.com/posts/msca-se-cover_horizoneurope-msca-mscactions-activity-7528748167438241792-oxmu"
+            "url": "https://www.linkedin.com/posts/msca-se-cover_horizoneurope-msca-mscactions-activity-7528748167438241792-oxmu",
+            "preview": {
+              "src": "https://media.licdn.com/dms/image/v2/D4D22AQFW2Unwa_Nt1A/feedshare-shrink_800/B4DaHt8jzyKYAg-/0/1794993438455?e=2147483647&v=beta&t=z7ZzbjWGT36tkBytWQHn2Y33rxHGCQ-AsrHCAFG3VC8",
+              "alt": { "en": "The COVER training session at Gebze Technical University", "tr": "Gebze Teknik Üniversitesi’ndeki COVER eğitiminden bir kare" }
+            }
           }
         ]
       },
@@ -37,7 +41,11 @@
         "links": [
           {
             "label": { "en": "GTU recap and photos · LinkedIn", "tr": "GTÜ paylaşımı ve fotoğraflar · LinkedIn" },
-            "url": "https://www.linkedin.com/posts/gtu-cse_today-we-held-an-internal-mini-workshop-activity-7528176091488980995-Fu9f"
+            "url": "https://www.linkedin.com/posts/gtu-cse_today-we-held-an-internal-mini-workshop-activity-7528176091488980995-Fu9f",
+            "preview": {
+              "src": "https://media.licdn.com/dms/image/v2/D4D22AQFSqy-Eerv-aQ/feedshare-shrink_800/B4DaHl0QnBI4Ag-/0/1794857044861?e=2147483647&v=beta&t=0wRHwSK624f94QgMItK_vIKxmWGbTaAxIAJj-pt90Kc",
+              "alt": { "en": "Participants in the GRANET workshop on packing coloring", "tr": "GRANET paketleme renklendirmesi çalıştayının katılımcıları" }
+            }
           }
         ]
       },
@@ -52,7 +60,11 @@
         "links": [
           {
             "label": { "en": "COVER recap · LinkedIn", "tr": "COVER paylaşımı · LinkedIn" },
-            "url": "https://www.linkedin.com/posts/msca-se-cover_a-graph-theoretic-approach-to-spatial-modeling-activity-7528165782833434625-USn7"
+            "url": "https://www.linkedin.com/posts/msca-se-cover_a-graph-theoretic-approach-to-spatial-modeling-activity-7528165782833434625-USn7",
+            "preview": {
+              "src": "https://media.licdn.com/dms/image/v2/D4D22AQGdLKxvxxpUIw/feedshare-shrink_800/B4DaHlq162H8Ao-/0/1794854576311?e=2147483647&v=beta&t=p0LIDoobshbqIjgZUuLxa_scIwqWcNZHouxgapUk2UU",
+              "alt": { "en": "Research preview from the COVER post about KolKom 2026", "tr": "KolKom 2026 hakkındaki COVER paylaşımının araştırma önizlemesi" }
+            }
           },
           {
             "label": { "en": "Read the preprint", "tr": "Ön baskıyı okuyun" },
@@ -75,7 +87,11 @@
           },
           {
             "label": { "en": "Workshop photos · LinkedIn", "tr": "Çalıştay fotoğrafları · LinkedIn" },
-            "url": "https://www.linkedin.com/posts/msca-se-cover_horizoneurope-msca-smartcities-activity-7506079193865224193-oI6d"
+            "url": "https://www.linkedin.com/posts/msca-se-cover_horizoneurope-msca-smartcities-activity-7506079193865224193-oI6d",
+            "preview": {
+              "src": "https://media.licdn.com/dms/image/v2/D4D22AQGubQObTSt4nA/feedshare-shrink_800/B4DaCrzPrXLAAc-/0/1789588733144?e=2147483647&v=beta&t=HLvPS1TWBw43BGVqwB6wfrTVCeXd8WcXaeHh-ZtlEJc",
+              "alt": { "en": "COVER workshop in Algeciras, hosted by the University of Cádiz", "tr": "Cádiz Üniversitesi’nin Algeciras’ta düzenlediği COVER çalıştayı" }
+            }
           }
         ]
       },
@@ -90,7 +106,11 @@
         "links": [
           {
             "label": { "en": "Visit recap and photos · LinkedIn", "tr": "Ziyaret özeti ve fotoğraflar · LinkedIn" },
-            "url": "https://www.linkedin.com/posts/didemgozupek_so-happy-to-repost-this-i-was-part-of-this-activity-7400623134258823169-Skvr"
+            "url": "https://www.linkedin.com/posts/didemgozupek_so-happy-to-repost-this-i-was-part-of-this-activity-7400623134258823169-Skvr",
+            "preview": {
+              "src": "https://media.licdn.com/dms/image/v2/D4D22AQE3hYy6fjr2wg/feedshare-image-high-res/B4DZrRHs5eHsAo-/0/1764445050874?e=2147483647&v=beta&t=yQW9ZNYVu3b4cCMGumm6vo70pRRWKaqOpLFmXguSlk4",
+              "alt": { "en": "COVER research visit to Stellenbosch University", "tr": "COVER ekibinin Stellenbosch Üniversitesi araştırma ziyareti" }
+            }
           }
         ]
       }
@@ -125,7 +145,11 @@
           },
           {
             "label": { "en": "Workshop photos · LinkedIn", "tr": "Çalıştay fotoğrafları · LinkedIn" },
-            "url": "https://www.linkedin.com/posts/msca-se-cover_we-are-delighted-that-for-the-second-consecutive-activity-7521130388598177792-Eyyd"
+            "url": "https://www.linkedin.com/posts/msca-se-cover_we-are-delighted-that-for-the-second-consecutive-activity-7521130388598177792-Eyyd",
+            "preview": {
+              "src": "https://media.licdn.com/dms/image/v2/D4D22AQHWz2mD0PL3uA/feedshare-shrink_800/B4DaGBqj_AH8Ac-/0/1793176781017?e=2147483647&v=beta&t=EitxFH6AuuvURh3FBAJvvm_TI5QqV-qCe_rGPHgm6Zw",
+              "alt": { "en": "Photograph from WGT-XIII at Boğaziçi University", "tr": "Boğaziçi Üniversitesi’ndeki WGT-XIII çalıştayından bir kare" }
+            }
           }
         ]
       },
@@ -148,7 +172,11 @@
           },
           {
             "label": { "en": "Organizer’s announcement · LinkedIn", "tr": "Düzenleyicinin duyurusu · LinkedIn" },
-            "url": "https://www.linkedin.com/posts/t%C4%B1naz-ekim-054789346_wgt-workshop-on-graph-theory-and-its-applications-xii-activity-7386473842212425728-yVO3"
+            "url": "https://www.linkedin.com/posts/t%C4%B1naz-ekim-054789346_wgt-workshop-on-graph-theory-and-its-applications-xii-activity-7386473842212425728-yVO3",
+            "preview": {
+              "src": "https://media.licdn.com/dms/image/sync/v2/D4D27AQFl10j6dayRcQ/articleshare-shrink_800/B4DZmfropqJMAI-/0/1759320643662?e=2147483647&v=beta&t=Tk6yg7KRpnneiFEWIEOLkkP8MhOuaBB3a_9XXQ6ztlo",
+              "alt": { "en": "Boğaziçi University campus, where WGT-XII took place", "tr": "WGT-XII’nin düzenlendiği Boğaziçi Üniversitesi kampüsü" }
+            }
           }
         ]
       }

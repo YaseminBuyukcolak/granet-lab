@@ -419,13 +419,20 @@ function insertAnnouncements(main, groups, lang, heading) {
   });
   const atMidnight = date => new Date(`${date}T00:00:00Z`);
   const links = entries => entries.map(entry => anchor(entry.label[lang], entry.url)).join(' ');
+  const openPost = lang === 'tr' ? 'LinkedIn paylaşımını aç' : 'Open on LinkedIn';
   const streams = groups.map(group => {
     const items = [...group.items].sort((a, b) => b.date.localeCompare(a.date)).map(item => {
       const date = atMidnight(item.date);
       const dates = item.end ? formatter.formatRange(date, atMidnight(item.end)) : formatter.format(date);
-      return `            <li>
-              <p class="announcement-date"><time datetime="${escapeHtml(item.date)}">${escapeHtml(dates)}</time></p>
-              <h4>${escapeHtml(item.title[lang])}</h4>
+      const photo = item.links.find(entry => entry.preview);
+      return `            <li${photo ? ' class="announcement-with-preview"' : ''}>
+              <div>
+                <p class="announcement-date"><time datetime="${escapeHtml(item.date)}">${escapeHtml(dates)}</time></p>
+                <h4>${escapeHtml(item.title[lang])}</h4>
+              </div>${photo ? `
+              <a class="announcement-preview" href="${escapeHtml(photo.url)}" aria-label="${escapeHtml(`${item.title[lang]} · ${openPost}`)}">
+                <img src="${escapeHtml(photo.preview.src)}" alt="${escapeHtml(photo.preview.alt[lang])}" width="144" height="96" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+              </a>` : ''}
               <p class="announcement-summary">${escapeHtml(item.summary[lang])}</p>
               <div class="announcement-links">${links(item.links)}</div>
             </li>`;
